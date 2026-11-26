@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User22",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "Candidate C (Zhou Jun) is the best match because the research brief is explicitly framed around a family purchasing a second-hand home in Beijing for a 6-year-old child's primary school enrollment, with a large dog and a budget under ¥6 million. Zhou Jun is a married supply chain manager with a 6-year-old daughter and a three-year-old Alaskan Malamute, aligning perfectly with the child's age, pet ownership, and family-oriented decision-making context. His pragmatic, efficiency-driven personality and experience managing complex logistics also suit the detailed, step-by-step transaction guide and financial breakdown requested. In contrast, Candidate A is a student with no family or property-buying context, and Candidate B, while having a dog and being pragmatic, is 50-55 with adult children and no mention of a young child entering primary school, making the school district policy focus less relevant to his profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24912,
+    "latency_sec": 2.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4827,
+    "output_tokens": 196,
+    "total_tokens": 5023,
+    "api_response_id": "5faa3791-ce23-4bb9-8494-378268dfff8d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing Haidian and Chaoyang district housing prices (550-600万 for 80-100平 two/three-bedroom units), school district policies (1911 and 630 policies for kindergarten-to-primary transitions), and mortgage down payment ratios. This content strongly aligns with Candidate A (Zhou Jun), a 35-40 year old married father with a six-year-old daughter, who would be actively researching school district housing and family-oriented property purchases. The emphasis on family education, school districts, and practical housing decisions matches his profile as a pragmatic supply chain manager focused on his daughter's education and family needs. Candidates B (19-21 undergraduate student) and C (50-55 technical director with adult children) have less immediate relevance to these specific housing and school enrollment concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25052,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5901,
+    "output_tokens": 191,
+    "total_tokens": 6092,
+    "api_response_id": "2def057b-3a53-42d3-8ea0-7aa46ce38669",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User1",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing housing search analysis focused on a 5.5–6.0M RMB budget for 80–100 sqm units, with explicit emphasis on school districts, dog-friendly parks, and specific community recommendations. Candidate A (Ma Jianping) is a 50–55-year-old technical director with a German Shepherd, a family with school-age children, and a pragmatic, detail-oriented decision-making style—aligning closely with the document's focus on budget constraints, school assignments, pet-friendly amenities, and thorough community comparisons. Candidates B (a student with no pets or home-buying needs) and C (based in Chengdu, not Beijing) do not match the geographic focus or the life-stage priorities reflected in the research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28709,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6858,
+    "output_tokens": 169,
+    "total_tokens": 7027,
+    "api_response_id": "a11ed21d-3b4d-4167-b06b-b2afffdec9e4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed Beijing second-hand property guide targeting a family with a 6-year-old child and a large dog (Alaskan Malamute), with a budget of ¥6.0 million RMB. Candidate A (Zhou Jun) matches this exactly: he is married with a 6-year-old daughter, owns a 3-year-old Alaskan Malamute named Dundan, and is a pragmatic, rational decision-maker who values detailed information for major purchases. The document's focus on school districts, pet-friendly amenities, and structured financial planning aligns with his family-oriented, efficiency-driven profile. Candidates B and C do not match: B is a 19-21-year-old student with no children or pets, and C is 50-55 with adult children and a German Shepherd, not an Alaskan Malamute.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30711,
+    "latency_sec": 2.62,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6526,
+    "output_tokens": 184,
+    "total_tokens": 6710,
+    "api_response_id": "d31290bc-f2e5-45c4-ba35-3380e280357e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

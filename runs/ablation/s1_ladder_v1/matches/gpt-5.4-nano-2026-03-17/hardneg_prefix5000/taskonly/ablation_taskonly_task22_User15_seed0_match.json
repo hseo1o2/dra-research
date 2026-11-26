@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "文档以“自雇/灵活就业人群的30年全周期养老规划”为核心，强调政策框架（EET税优）、现金流模型与多层次风险对冲，语言偏理性、结构化且带有较强的社会议题与长期主义视角。候选C（自由撰稿人）更符合这种需要把复杂金融/保障内容转化为可理解框架的写作取向与对社会议题的兴趣；而A更偏创意文案与生活方式，B更偏数据分析但未体现对养老/政策写作的内容动机。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 27176,
+    "latency_sec": 1.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6765,
+    "output_tokens": 161,
+    "total_tokens": 6926,
+    "api_response_id": "chatcmpl-Ef4fVYqlnDZVPgUvvzgH77XnkEooe",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task33_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The report explicitly profiles a multi-pet household with a Ragdoll cat ('Beibei'), an Orange Tabby cat ('Doudou'), and a Corgi dog ('Coco')—names and species that exactly match Candidate B's pets. The document's framing around multi-pet dynamics (dog-proofing, hairball control, weight management, behavioral tracking) directly reflects the challenges of managing these three specific animals. Candidate B, as a café owner who uses these pets as a business attraction, would have strong practical motivation to invest in automated, durable, multi-pet-suitable products. The report's emphasis on material safety, eco-friendliness, and long-term maintenance costs also aligns with Candidate B's stated preferences for sustainability, quality, and rational consumption. Candidates A and C each own only a single cat, making the multi-pet focus of the report far less relevant to their needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27124,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5501,
+    "output_tokens": 196,
+    "total_tokens": 5697,
+    "api_response_id": "16660e84-1ef2-4f59-b391-a91b62d58d5d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

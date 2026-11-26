@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical compliance and architecture report focused on AI agent data governance, algorithmic regulations (CAC filings, TC260-0003), and engineering-level implementation details like consent management platforms and telemetry handling. Candidate B, an algorithm engineer with deep AI/ML background, would be the most natural audience for this content, as it directly relates to their work building and deploying AI systems across jurisdictions. Candidates A (data analyst) and C (marketing manager) would find the technical depth and AI-specific regulatory focus less aligned with their primary professional concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5506,
+    "output_tokens": 126,
+    "total_tokens": 5632,
+    "api_response_id": "22b36e9c-c1f1-442e-9202-38aedf637ad6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

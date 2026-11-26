@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as Zhao Li, a 22-25 year old Product Operations professional in Beijing with an Advertising/New Media background and Psychology minor—attributes that match Candidate A exactly. The research brief's focus on evaluating MBA/EMBA/Master's programs given early-career stage (1-3 years experience), low risk tolerance, and work-study balance needs aligns with Candidate A's profile as a young professional seeking career enhancement. Candidate B is a graduate student in Clinical Psychology (not a working professional), and Candidate C is a 26-30 year old Investment Manager in Shanghai (different age, occupation, and location), making neither a match for the document's stated user context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22871,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4519,
+    "output_tokens": 157,
+    "total_tokens": 4676,
+    "api_response_id": "bcaf0c3f-c9c1-4865-a227-6618b390b993",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User9",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document focuses on MBA program admissions, work experience requirements, and career ROI comparisons (e.g., big-factory PM salaries vs. MBA graduates), which aligns with Candidate C's profile as an Investment Manager with a finance background who consumes financial and management content. Candidate C's rational, data-driven decision-making style and interest in career development and ROI match the document's analytical framing, whereas Candidates A and B have backgrounds and interests (psychology, creative operations) that are less aligned with the MBA/career-advancement focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23360,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5053,
+    "output_tokens": 120,
+    "total_tokens": 5173,
+    "api_response_id": "28c7fe01-505f-4987-91fb-2a8e793b74e2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User2",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document analyzes graduate program options (MBA, EMBA, MSBA, certificates) for a candidate aged 22-25 with 1-3 years of Internet Product Operations experience and an academic background in Advertising (major) and Psychology (minor) from Communication University of China. Candidate C matches this profile exactly: a 22-25 year old female Product Operations professional at an Internet company, graduated from Communication University with an Advertising major and Psychology minor, living in Beijing. The document's focus on bridging quantitative/technical skill gaps for career advancement in tech/product operations aligns with Candidate C's occupation and educational background, while Candidates A (Investment Manager, Finance background) and B (Clinical Psychology graduate student) have fundamentally different professional contexts.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26803,
+    "latency_sec": 2.14,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5484,
+    "output_tokens": 164,
+    "total_tokens": 5648,
+    "api_response_id": "1b97584c-ca2b-4487-a3f3-3eb7af5b2b77",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User8",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored to \"Zhao Li,\" a 22–25-year-old Product Operations professional in Beijing with a CUC Advertising/Psychology background, low risk tolerance, and a need for part-time/online education formats. Candidate A matches all these core attributes (name, age, occupation, education, Beijing residence, low stress tolerance, and reliance on others' advice for major decisions). The report's emphasis on bridging qualitative user-insight skills with quantitative analytics, avoiding high-debt/EMBA paths, and using flexible non-degree certificates directly reflects Candidate A's profile constraints and career stage. Candidates B and C differ fundamentally in occupation, education, and decision-making style, making them poor fits.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28805,
+    "latency_sec": 2.09,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5701,
+    "output_tokens": 163,
+    "total_tokens": 5864,
+    "api_response_id": "b2188a7b-2200-46a4-8fed-7fb522235a86",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

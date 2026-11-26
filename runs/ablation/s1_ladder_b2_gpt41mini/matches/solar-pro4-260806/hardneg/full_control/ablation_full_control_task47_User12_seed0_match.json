@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task47_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed, evidence-based exercise plan for a 5-year-old girl, citing WHO, AAP, and ACSM guidelines with structured weekly schedules and family participation activities. Candidate B is the best match because he has a 5-year-old daughter, lives in Haidian District (Beijing) where such professional parenting resources are common, and his profile shows a strong orientation toward data-driven, structured approaches (AI entrepreneur, Tsinghua CS background, uses Notion/GitHub for task management). His exercise preferences (gym, running, rock climbing) and focus on health optimization align with the document's emphasis on scientific exercise guidelines, while his family-oriented lifestyle (reading bedtime stories, weekend family time) matches the document's family participation theme. Candidates A and C have children of different ages (8-year-old daughter and middle-school son respectively), making them less likely targets for a 5-year-old-specific exercise plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32527,
+    "latency_sec": 2.35,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6485,
+    "output_tokens": 199,
+    "total_tokens": 6684,
+    "api_response_id": "c5f93be9-6901-4696-92e3-52151c7dc6e6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

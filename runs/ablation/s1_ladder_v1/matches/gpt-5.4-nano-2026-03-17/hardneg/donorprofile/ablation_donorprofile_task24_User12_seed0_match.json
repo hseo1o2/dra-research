@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "文档以“厦门沿海购置住宅家庭财产保险选购与方案规划”为核心，强调家庭财产（家具家电电子设备）、预算区间、条款细解（免责陷阱、分项限额、折旧与凭证）以及理赔效率与增值服务，整体是面向有家庭资产管理需求的理性决策者。候选C为已婚、有两个孩子、偏务实且注重性价比与细节对比的营销管理从业者，更符合这种以家庭保障规划为导向、强调条款与落地步骤的写作视角；A更偏创意个人生活，B偏科技创业与智能家居但不如C贴合“家庭+购房+条款规划”的框架。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 30183,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8436,
+    "output_tokens": 197,
+    "total_tokens": 8633,
+    "api_response_id": "chatcmpl-Ef4RwkmclrMzvZqiZk61CakNS1TFK",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg"
+  }
+]

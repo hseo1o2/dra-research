@@ -1,0 +1,211 @@
+{
+  "model": "solar-pro4-260806",
+  "external_api_calls": 0,
+  "generation": {
+    "full_control": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 46,
+        "STOP": 14
+      }
+    },
+    "nobrief": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 38,
+        "STOP": 22
+      }
+    },
+    "otherbrief": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 45,
+        "STOP": 15
+      }
+    },
+    "taskonly": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 34,
+        "STOP": 26
+      }
+    },
+    "donorprofile": {
+      "n": 60,
+      "finish_reasons": {
+        "STOP": 18,
+        "MAX_TOKENS": 42
+      }
+    }
+  },
+  "hardneg": {
+    "n_paired": 60,
+    "tasks": 20,
+    "acc": {
+      "full_control": {
+        "value": 0.7833,
+        "ci95": [
+          0.6667,
+          0.9
+        ]
+      },
+      "nobrief": {
+        "value": 0.7667,
+        "ci95": [
+          0.6167,
+          0.9
+        ]
+      },
+      "otherbrief": {
+        "value": 0.4167,
+        "ci95": [
+          0.3,
+          0.5333
+        ]
+      },
+      "taskonly": {
+        "value": 0.6,
+        "ci95": [
+          0.4833,
+          0.7167
+        ]
+      },
+      "donorprofile": {
+        "value": 0.3833,
+        "ci95": [
+          0.3,
+          0.4667
+        ]
+      }
+    },
+    "diff_vs_full_control": {
+      "nobrief": {
+        "value": -0.0167,
+        "ci95": [
+          -0.0833,
+          0.05
+        ]
+      },
+      "otherbrief": {
+        "value": -0.3667,
+        "ci95": [
+          -0.5167,
+          -0.2167
+        ]
+      },
+      "taskonly": {
+        "value": -0.1833,
+        "ci95": [
+          -0.3,
+          -0.0667
+        ]
+      },
+      "donorprofile": {
+        "value": -0.4,
+        "ci95": [
+          -0.5167,
+          -0.2833
+        ]
+      }
+    },
+    "taskonly_minus_chance": {
+      "value": 0.2667,
+      "ci95": [
+        0.15,
+        0.3833
+      ]
+    }
+  },
+  "s4_by_original_compress": {
+    "compress_correct": {
+      "n": 39,
+      "full_control": 0.8974,
+      "nobrief": 0.8974,
+      "otherbrief": 0.5128,
+      "taskonly": 0.8205,
+      "donorprofile": 0.4872
+    },
+    "compress_wrong": {
+      "n": 21,
+      "full_control": 0.5714,
+      "nobrief": 0.5238,
+      "otherbrief": 0.2381,
+      "taskonly": 0.1905,
+      "donorprofile": 0.1905
+    }
+  },
+  "group": {
+    "full_control": {
+      "n": 60,
+      "own_rate": {
+        "value": 0.75,
+        "ci95": [
+          0.6167,
+          0.8833
+        ]
+      },
+      "donor_rate": {
+        "value": 0.1167,
+        "ci95": [
+          0.05,
+          0.1833
+        ]
+      },
+      "donor_minus_own": {
+        "value": -0.6333,
+        "ci95": [
+          -0.8167,
+          -0.4333
+        ]
+      }
+    },
+    "otherbrief": {
+      "n": 60,
+      "own_rate": {
+        "value": 0.1667,
+        "ci95": [
+          0.1,
+          0.2333
+        ]
+      },
+      "donor_rate": {
+        "value": 0.65,
+        "ci95": [
+          0.5167,
+          0.7833
+        ]
+      },
+      "donor_minus_own": {
+        "value": 0.4833,
+        "ci95": [
+          0.2833,
+          0.6833
+        ]
+      }
+    },
+    "donorprofile": {
+      "n": 60,
+      "own_rate": {
+        "value": 0.2333,
+        "ci95": [
+          0.15,
+          0.3167
+        ]
+      },
+      "donor_rate": {
+        "value": 0.5333,
+        "ci95": [
+          0.4167,
+          0.65
+        ]
+      },
+      "donor_minus_own": {
+        "value": 0.3,
+        "ci95": [
+          0.1,
+          0.4833
+        ]
+      }
+    }
+  }
+}

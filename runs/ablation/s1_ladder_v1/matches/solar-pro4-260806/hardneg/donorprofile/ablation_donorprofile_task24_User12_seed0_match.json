@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, pragmatic insurance planning guide focused on coastal property risk, budget allocation (¥3,000–¥5,000), and family asset protection, which aligns with Candidate C's profile as a pragmatic, detail-oriented marketing manager with a family, high-end property, and rational cost-effectiveness focus. Candidate A is a single creative professional in Shanghai with no coastal property or family insurance needs, and Candidate B is a tech entrepreneur in Beijing whose profile emphasizes tech/AI interests rather than the localized, family-oriented insurance planning detailed in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30183,
+    "latency_sec": 2.17,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9041,
+    "output_tokens": 128,
+    "total_tokens": 9169,
+    "api_response_id": "b34c53ba-4e86-4b25-82f4-ed6e64eeb3dc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task4_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The report is explicitly tailored for a 35-40-year-old Supply Chain Manager based in Chengdu with a bachelor's degree in Logistics Management from Southwest Jiaotong University. Candidate B matches all these attributes exactly: age 35-40, occupation Supply Chain Manager, education from Southwest Jiaotong University in Logistics Management, and permanent residence in Chengdu. The report's focus on balancing work with family responsibilities, regional program options (Sichuan University, UESTC), and career progression from middle management to senior roles aligns with Candidate B's profile as a married father with a daughter, pragmatic decision-making style, and career trajectory from entry-level to supply chain manager. Candidates A and C do not match the occupation, location, or educational background specified in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30637,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6115,
+    "output_tokens": 176,
+    "total_tokens": 6291,
+    "api_response_id": "ef700976-03c3-431a-bcec-d07dc4fac0b0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

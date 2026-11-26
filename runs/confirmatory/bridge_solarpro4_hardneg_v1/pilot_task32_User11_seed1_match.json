@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "plan",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed soft furnishing shopping plan for a newly renovated 89㎡ apartment with a ¥100,000 budget, emphasizing smart home connectivity, modern minimalist aesthetics, and family-oriented space planning. Candidate C (Liu Qiang) is the best match: he is married with two children, lives in a high-end Shanghai community, and has a pragmatic, quality-focused consumption style that prioritizes durable household items and family needs. His MBA background and marketing management role align with the structured, comparative, and detail-oriented framing of the brief, while his family context explains the emphasis on appliances, decor, and a well-planned living space. Candidates A and B are single, younger, and more focused on personal tech/finance or engineering interests, making them less likely to produce a comprehensive family apartment furnishing plan of this scope.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25081,
+    "latency_sec": 8.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4873,
+    "output_tokens": 189,
+    "total_tokens": 5062,
+    "api_response_id": "b8f4d698-7afd-4fcd-bdbc-c28db7074481",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "search",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User11",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on a 89-square-meter home renovation with a 100,000 RMB soft furnishing budget, emphasizing modern minimalist style, cost-effectiveness, and practical furniture brands (Lin Shi Wood Industry, Gujia Home, Xilinmen, Yuan Shi Wood Language) available on Taobao/Jingdong. Candidate A (Liu Qiang) is a married marketing manager with two children, living in Shanghai's Pudong New Area, who values quality of life, cost-effectiveness, and practical home furnishings for his family. His profile aligns with the renovation context (family-oriented, budget-conscious yet quality-focused), the emphasis on practical furniture choices, and the use of e-commerce platforms for purchasing home goods. Candidates B and C are single professionals (algorithm engineer and investment manager) who are more focused on tech products, financial investments, and personal development rather than family home renovation projects.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25647,
+    "latency_sec": 2.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6270,
+    "output_tokens": 193,
+    "total_tokens": 6463,
+    "api_response_id": "c5759304-347e-42e5-af70-57cca3e2d1ff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "compress",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, data-driven soft furnishing budget breakdown for an 89m² modern minimalist apartment, featuring itemized price ranges, specific brand/model references (e.g., 喜临门, 顾家家居, 源氏木语), and a strict 45/38/17 allocation formula. This framing strongly aligns with Candidate A (Li Zhuo), an algorithm engineer who is rational, cost-effectiveness-focused, recently began exploring smart home products, and uses Xiaohongshu for lifestyle suggestions—indicating a tech-minded, detail-oriented approach to home furnishing. Candidates B and C are finance and marketing professionals whose profiles emphasize investment, business content, or family/household management rather than the granular, spec-driven home renovation budgeting shown here.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29754,
+    "latency_sec": 9.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6895,
+    "output_tokens": 171,
+    "total_tokens": 7066,
+    "api_response_id": "ca4a67bd-ce65-4168-b4e5-560762376060",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven soft furnishing shopping plan with a strong emphasis on smart home ecosystems, technical specifications (e.g., flush-fit appliances, energy efficiency ratings, specific material grades), and rational budget allocation. Candidate C (Li Zhuo), an algorithm engineer with a background in AI and technical systems, aligns best with this framing. His profile shows a rational, cost-effective consumption style, recent interest in smart home products (smart speaker, lighting control), preference for online shopping with technical comparisons, and a logical, data-driven decision-making approach. The document's focus on cross-device automation networks, technical specs, and value optimization mirrors the interests and analytical mindset of a tech professional like Candidate C, whereas Candidates A and B have different priorities (finance/investments for A, family/quality-of-life for B) that are less directly reflected in this technical home furnishing plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31756,
+    "latency_sec": 3.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6858,
+    "output_tokens": 197,
+    "total_tokens": 7055,
+    "api_response_id": "b429a5ba-f234-4e85-80c7-e6e608a8286b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

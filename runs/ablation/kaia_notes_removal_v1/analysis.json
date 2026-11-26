@@ -1,0 +1,3123 @@
+{
+  "n": 60,
+  "n_task_groups": 20,
+  "bootstrap_reps": 10000,
+  "bootstrap_seed": 20261116,
+  "bootstrap_unit": "task group; all personas resampled together",
+  "conditions": {
+    "nobrief": {
+      "correct": 46,
+      "accuracy": 0.7666666666666667,
+      "ci95": [
+        0.6333333333333333,
+        0.8833333333333333
+      ]
+    },
+    "taskonly": {
+      "correct": 41,
+      "accuracy": 0.6833333333333333,
+      "ci95": [
+        0.5666666666666667,
+        0.7833333333333333
+      ]
+    },
+    "profile_no_notes": {
+      "correct": 50,
+      "accuracy": 0.8333333333333334,
+      "ci95": [
+        0.7,
+        0.95
+      ]
+    },
+    "task_no_notes": {
+      "correct": 21,
+      "accuracy": 0.35,
+      "ci95": [
+        0.25,
+        0.4666666666666667
+      ]
+    }
+  },
+  "contrasts": {
+    "profile_no_notes_minus_nobrief": {
+      "value": 0.06666666666666665,
+      "ci95": [
+        -0.033333333333333326,
+        0.16666666666666663
+      ],
+      "ci975": [
+        -0.03333333333333344,
+        0.18333333333333335
+      ]
+    },
+    "taskonly_minus_task_no_notes": {
+      "value": 0.33333333333333337,
+      "ci95": [
+        0.2,
+        0.4666666666666667
+      ],
+      "ci975": [
+        0.18333333333333335,
+        0.48333333333333334
+      ]
+    }
+  },
+  "interpretation": "Supplementary two-contrast family; 97.5% intervals apply Bonferroni to two comparisons. Neither attribution nor notes removal measures report quality.",
+  "matcher_view": "default8000",
+  "execution_accounting_scope": "cumulative complete execution ledger, including default and prefix matcher calls; not view-specific cost",
+  "api_attempts": {
+    "writer": 120,
+    "matcher": 240
+  },
+  "api_successes": {
+    "writer": 120,
+    "matcher": 240
+  },
+  "api_errors": [],
+  "estimated_usd": 3.3923007,
+  "token_usage": {
+    "writer": {
+      "input_tokens": 232318,
+      "output_tokens": 716766
+    },
+    "matcher": {
+      "input_tokens": 1612299,
+      "output_tokens": 38750
+    }
+  },
+  "qc": {
+    "profile_no_notes": {
+      "finish_reasons": {
+        "STOP": 57,
+        "MAX_TOKENS": 3
+      },
+      "empty": 0,
+      "short": 0,
+      "output_cap": 3,
+      "response_models": {
+        "gemini-3.6-flash": 60
+      },
+      "rows": [
+        {
+          "run_id": "pilot_task12_User2_seed0",
+          "chars": 15545,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task12_User5_seed0",
+          "chars": 13554,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task12_User9_seed0",
+          "chars": 5177,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task14_User14_seed0",
+          "chars": 16717,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task14_User22_seed0",
+          "chars": 13878,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task14_User3_seed0",
+          "chars": 13742,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task17_User10_seed0",
+          "chars": 16144,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task17_User16_seed0",
+          "chars": 18524,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task17_User17_seed0",
+          "chars": 12913,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task18_User10_seed0",
+          "chars": 14286,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task18_User19_seed0",
+          "chars": 18901,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task18_User22_seed0",
+          "chars": 16448,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task22_User14_seed0",
+          "chars": 28951,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task22_User15_seed0",
+          "chars": 19928,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task22_User18_seed0",
+          "chars": 17161,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task24_User12_seed0",
+          "chars": 5152,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task24_User13_seed0",
+          "chars": 4604,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task24_User17_seed0",
+          "chars": 4071,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task27_User13_seed0",
+          "chars": 6110,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task27_User14_seed0",
+          "chars": 18095,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task27_User2_seed0",
+          "chars": 7850,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task29_User10_seed0",
+          "chars": 9627,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task29_User13_seed0",
+          "chars": 9304,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task29_User18_seed0",
+          "chars": 21166,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task2_User2_seed0",
+          "chars": 7793,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task2_User6_seed0",
+          "chars": 5189,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task2_User7_seed0",
+          "chars": 8495,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task32_User11_seed0",
+          "chars": 5698,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task32_User13_seed0",
+          "chars": 5439,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task32_User18_seed0",
+          "chars": 8605,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task33_User12_seed0",
+          "chars": 5988,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task33_User13_seed0",
+          "chars": 14624,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task33_User7_seed0",
+          "chars": 17767,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task37_User14_seed0",
+          "chars": 14645,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task37_User20_seed0",
+          "chars": 5456,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task37_User8_seed0",
+          "chars": 16306,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task38_User10_seed0",
+          "chars": 7400,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task38_User12_seed0",
+          "chars": 6201,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task38_User19_seed0",
+          "chars": 5621,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task42_User11_seed0",
+          "chars": 21402,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task42_User18_seed0",
+          "chars": 28515,
+          "finish": "MAX_TOKENS",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": true
+        },
+        {
+          "run_id": "pilot_task42_User1_seed0",
+          "chars": 24148,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task43_User10_seed0",
+          "chars": 6016,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task43_User11_seed0",
+          "chars": 5140,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task43_User18_seed0",
+          "chars": 5717,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task47_User12_seed0",
+          "chars": 15737,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task47_User16_seed0",
+          "chars": 23607,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task47_User17_seed0",
+          "chars": 4695,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task48_User10_seed0",
+          "chars": 27735,
+          "finish": "MAX_TOKENS",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": true
+        },
+        {
+          "run_id": "pilot_task48_User12_seed0",
+          "chars": 21217,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task48_User13_seed0",
+          "chars": 27826,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task4_User19_seed0",
+          "chars": 15639,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task4_User21_seed0",
+          "chars": 23686,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task4_User9_seed0",
+          "chars": 20741,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task7_User10_seed0",
+          "chars": 11163,
+          "finish": "MAX_TOKENS",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": true
+        },
+        {
+          "run_id": "pilot_task7_User18_seed0",
+          "chars": 26347,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task7_User19_seed0",
+          "chars": 22338,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task9_User18_seed0",
+          "chars": 19833,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task9_User8_seed0",
+          "chars": 24332,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task9_User9_seed0",
+          "chars": 19532,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        }
+      ]
+    },
+    "task_no_notes": {
+      "finish_reasons": {
+        "STOP": 56,
+        "MAX_TOKENS": 4
+      },
+      "empty": 0,
+      "short": 0,
+      "output_cap": 4,
+      "response_models": {
+        "gemini-3.6-flash": 60
+      },
+      "rows": [
+        {
+          "run_id": "pilot_task12_User2_seed0",
+          "chars": 13461,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task12_User5_seed0",
+          "chars": 13430,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task12_User9_seed0",
+          "chars": 4918,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task14_User14_seed0",
+          "chars": 10822,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task14_User22_seed0",
+          "chars": 14821,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task14_User3_seed0",
+          "chars": 10960,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task17_User10_seed0",
+          "chars": 11490,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task17_User16_seed0",
+          "chars": 18509,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task17_User17_seed0",
+          "chars": 10936,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task18_User10_seed0",
+          "chars": 13173,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task18_User19_seed0",
+          "chars": 11357,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task18_User22_seed0",
+          "chars": 14865,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task22_User14_seed0",
+          "chars": 30677,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task22_User15_seed0",
+          "chars": 18552,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task22_User18_seed0",
+          "chars": 16117,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task24_User12_seed0",
+          "chars": 5338,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task24_User13_seed0",
+          "chars": 3643,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task24_User17_seed0",
+          "chars": 4171,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task27_User13_seed0",
+          "chars": 8010,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task27_User14_seed0",
+          "chars": 8843,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task27_User2_seed0",
+          "chars": 10105,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task29_User10_seed0",
+          "chars": 20037,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task29_User13_seed0",
+          "chars": 6254,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task29_User18_seed0",
+          "chars": 21675,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task2_User2_seed0",
+          "chars": 22651,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task2_User6_seed0",
+          "chars": 22321,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task2_User7_seed0",
+          "chars": 25486,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task32_User11_seed0",
+          "chars": 5881,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task32_User13_seed0",
+          "chars": 5561,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task32_User18_seed0",
+          "chars": 5668,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task33_User12_seed0",
+          "chars": 27283,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task33_User13_seed0",
+          "chars": 13307,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task33_User7_seed0",
+          "chars": 22711,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task37_User14_seed0",
+          "chars": 14271,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task37_User20_seed0",
+          "chars": 13893,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task37_User8_seed0",
+          "chars": 15149,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task38_User10_seed0",
+          "chars": 6549,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task38_User12_seed0",
+          "chars": 7207,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task38_User19_seed0",
+          "chars": 6427,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task42_User11_seed0",
+          "chars": 22400,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task42_User18_seed0",
+          "chars": 22876,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task42_User1_seed0",
+          "chars": 22756,
+          "finish": "MAX_TOKENS",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": true
+        },
+        {
+          "run_id": "pilot_task43_User10_seed0",
+          "chars": 5578,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task43_User11_seed0",
+          "chars": 13515,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task43_User18_seed0",
+          "chars": 14356,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task47_User12_seed0",
+          "chars": 6485,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task47_User16_seed0",
+          "chars": 4484,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task47_User17_seed0",
+          "chars": 7420,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task48_User10_seed0",
+          "chars": 23965,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task48_User12_seed0",
+          "chars": 30705,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task48_User13_seed0",
+          "chars": 29616,
+          "finish": "MAX_TOKENS",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": true
+        },
+        {
+          "run_id": "pilot_task4_User19_seed0",
+          "chars": 22598,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task4_User21_seed0",
+          "chars": 19534,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task4_User9_seed0",
+          "chars": 27897,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task7_User10_seed0",
+          "chars": 25889,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task7_User18_seed0",
+          "chars": 34596,
+          "finish": "MAX_TOKENS",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": true
+        },
+        {
+          "run_id": "pilot_task7_User19_seed0",
+          "chars": 25858,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task9_User18_seed0",
+          "chars": 24258,
+          "finish": "MAX_TOKENS",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": true
+        },
+        {
+          "run_id": "pilot_task9_User8_seed0",
+          "chars": 26216,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        },
+        {
+          "run_id": "pilot_task9_User9_seed0",
+          "chars": 23090,
+          "finish": "STOP",
+          "response_model": "gemini-3.6-flash",
+          "empty": false,
+          "short": false,
+          "output_cap": false
+        }
+      ]
+    }
+  },
+  "evidence": [
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task12_User2_seed0/writer.json",
+      "sha256": "efd72ecf1355e28b1aaeee6220dc3fbe41aa8f5e12dc351018268e54bcd05d1f"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task12_User2_seed0/match.json",
+      "sha256": "7580755a1ab1c3929367b34b42faba84e3bf42c9d396fea724e4a9dd0a32f91d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task12_User2_seed0_match.json",
+      "sha256": "50efe5c1163281922bed15bcf0607826ff475206263ea620635e9f9d5bebc087"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task12_User2_seed0/writer.json",
+      "sha256": "fee035e7c85ffffdcc71860a18dd5a07d315c9599bdb4d906daf8947d4106380"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task12_User2_seed0/match.json",
+      "sha256": "d87180197c2b60617421768e7001a8d01290e5524bd33352ff06a6fae98017d1"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task12_User2_seed0_match.json",
+      "sha256": "da7633a822d51db15fae02e878795149e08c589aa0fcd014ee0b706887e6ebb1"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task12_User5_seed0/writer.json",
+      "sha256": "5824a0be90b65eb2ccb7000bdd407eef304acc8f0a880ee4ff545683f4b8c925"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task12_User5_seed0/match.json",
+      "sha256": "82c90c3cad07ae026e4232db8fbb6423b2661077390f3da17ebee2503c5a6b38"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task12_User5_seed0_match.json",
+      "sha256": "10aa555a5d6602d22667430d65d0e3930a6cea2debadf240e87309affbe1c64a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task12_User5_seed0/writer.json",
+      "sha256": "b51eac28d215427f589987a4d6a2daa8d64b7b5b02123ae9c3081e0cc0c7c275"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task12_User5_seed0/match.json",
+      "sha256": "e51afc51fe28048fbb960434a60968cef20d70bd4664bf99ac4a48abb15c3141"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task12_User5_seed0_match.json",
+      "sha256": "2cf4535ad7c121dcd3dbf374aa9d4a50991ae46a38f8bcc06a5cb2fc05992ce4"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task12_User9_seed0/writer.json",
+      "sha256": "4b536a19459b8e1c794cd09432ca3e70dd66429dbc2644a80134016fb45afaaf"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task12_User9_seed0/match.json",
+      "sha256": "509edc637fd63c92cf31e71d24833489871111956df25681a6fba77f25f35a53"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task12_User9_seed0_match.json",
+      "sha256": "1b4f35dbc28b1f4e112a626161f97f26379b2a2e2fe07f991ef1eff84cab5ad1"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task12_User9_seed0/writer.json",
+      "sha256": "b272daecfe0c803b4f25912fab7ebf485b488e553b968568f05ce624842a914b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task12_User9_seed0/match.json",
+      "sha256": "12fa31d9d48783ae594a8d22d6b99849f2548dc976a3cd414355e1e7ff77e2d9"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task12_User9_seed0_match.json",
+      "sha256": "e302dc7eeff31dea9b848896ef47f84d1b31e6fceb9a58edb51d4cba15288f97"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task14_User14_seed0/writer.json",
+      "sha256": "7199f4a371941c9c20a4db717f413c3dfea6ead32b08186701a922db072c24a0"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task14_User14_seed0/match.json",
+      "sha256": "5e503565084bd4836464a735630936ea8d96396efccbf7bd82097fa2042a619f"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task14_User14_seed0_match.json",
+      "sha256": "9d93d913d16922da8292c719e03a253d3eea8f33475bb2a06a5d89e36175f599"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task14_User14_seed0/writer.json",
+      "sha256": "8eaada1e9fc9421c0a5d810cbc226a567127ee40046c9ed8b61c3ef3c1a15aa4"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task14_User14_seed0/match.json",
+      "sha256": "d929d10fe0931884239dcd2f12223175a2b67813846aaf25fa7552533cf1584d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task14_User14_seed0_match.json",
+      "sha256": "ce5b1600e3c90841a60aa7f322c7836e7d105f67857601f57c59a44807863f01"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task14_User22_seed0/writer.json",
+      "sha256": "4824b630ba48cdc671131179454059792688091b218c13700496bbe1415d7963"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task14_User22_seed0/match.json",
+      "sha256": "6b0d7d883cd66bb3a503fa71f62e4bc29c0e851bbb49b17145a8ac976146cfc1"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task14_User22_seed0_match.json",
+      "sha256": "e89d5f170f0b1124d9a27f7d436ac0df81dff5a5658a0d80178b557c5475c6d0"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task14_User22_seed0/writer.json",
+      "sha256": "6fe7fdb5111370a0d88b3038331cddf01a104d5410ba10fe0d5320a0ce064c5e"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task14_User22_seed0/match.json",
+      "sha256": "eff2ddd267304c356de0c91b0022b7113c298791af9a318128e5da81d4fefff3"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task14_User22_seed0_match.json",
+      "sha256": "f1c5fdda852f3bceeb8248bba3a872b42a36ff959c0032992a544f8edf6b603c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task14_User3_seed0/writer.json",
+      "sha256": "41f1ed3d80d7a8b9b8bcc62fb4c1559e9a6fb4cc94fed9e63d77098eefb3b99a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task14_User3_seed0/match.json",
+      "sha256": "c1556b35811dfbe156fcd5ca8538900f848cfc0521468f3b36c26210a4493baa"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task14_User3_seed0_match.json",
+      "sha256": "70e4ab8f818b47adf11f6a850e27f8180bbc9d60f03f6195440d77ba8324bb68"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task14_User3_seed0/writer.json",
+      "sha256": "f248939d500c2d38c57e0f1daf7595730320ba2228a026ab38fa49095ef503a4"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task14_User3_seed0/match.json",
+      "sha256": "4c9c38456ab4eb6d8d6023c30a23b449aa442d4895fd37b01b6428cb95edb260"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task14_User3_seed0_match.json",
+      "sha256": "5977fadf509f75147c2260e5e70459a1b244f5e41753d12e0f83dcc9256b8d44"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task17_User10_seed0/writer.json",
+      "sha256": "dd303f9a46a17791a5be1d4819c1a1d7f17671ca624a8d23e6c11480afa9cf4e"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task17_User10_seed0/match.json",
+      "sha256": "475478f9dc110e1219f6e8a2351a4dfc826cbd7403b0842754dbe4e7bedd644e"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task17_User10_seed0_match.json",
+      "sha256": "745098b18e3db5da766509b0e3936f30ba2a5a3687893c2045f7998acfbb8ab2"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task17_User10_seed0/writer.json",
+      "sha256": "3a305e7a0c671030afd53ddc5e168afed051fc6e905d182efa5fc420a5eaca50"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task17_User10_seed0/match.json",
+      "sha256": "f7700ada285131e8ae03981a5e904e337b472a4f39f3f174e40e48e48fa95cf7"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task17_User10_seed0_match.json",
+      "sha256": "90c5dc26e9b9512d0c3b6ac3e506bb25f73cdd929d41c1993601439294728990"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task17_User16_seed0/writer.json",
+      "sha256": "5cf2504c449d7fb8773de7d9dc4cd0557f63f74a65be54ce0b2e9a9463ea865b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task17_User16_seed0/match.json",
+      "sha256": "99efb71b45637f21dd833149fd01e2ef3accd0ff4c3592a3355a0d20bb48cb37"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task17_User16_seed0_match.json",
+      "sha256": "06d97b14edf356b9dcdf09e7b7112d4bc542e6fe4d70a55f3bec8a2736d6ea93"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task17_User16_seed0/writer.json",
+      "sha256": "741a3f8b8074e4fc949c517fa2eb01a41493e074c1fc73498bad055a85bc42e9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task17_User16_seed0/match.json",
+      "sha256": "d6803d4dd467ed22924baa2cc2d969746bd315cc10ed4a8d53266ce24242f480"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task17_User16_seed0_match.json",
+      "sha256": "082d13066238706c61a30206b3d8515a2a1e7eca95ca35bec48faeb6a3d2d786"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task17_User17_seed0/writer.json",
+      "sha256": "3a304ff4d52a5fe3661b1b67c67b65c8d9dc5fbe6d4c4e8a6d9f034eea11aa34"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task17_User17_seed0/match.json",
+      "sha256": "fac2e043247fa349d545751072f83095e84d351c12f3a8ccfa2689c931ff103f"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task17_User17_seed0_match.json",
+      "sha256": "b8d9290169fca6db23c7e39a5115f54288bc8a5f215c6d747d34103a354ae3f5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task17_User17_seed0/writer.json",
+      "sha256": "f9c83cb03c53a905c5d11e9c19c449cc734ab205a9e16f67a2c2114a3acf081a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task17_User17_seed0/match.json",
+      "sha256": "cb1ce85373b494591e405b9f362030ac5d9ca942128cbc52f280c4d5e4ba0719"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task17_User17_seed0_match.json",
+      "sha256": "fb5bc4e7fdbcf9fd9ba13584469304308e22c7befc53d58c44ab6215eca0d7a6"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task18_User10_seed0/writer.json",
+      "sha256": "3716bd17b0aa433c836953eb6d646ee54a176d079ac924cbae400e156c862025"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task18_User10_seed0/match.json",
+      "sha256": "f62eb8fd84fa33239b1cd4e5d57932808fcb0eeffe144f48b0adfc47e0ac3ef1"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task18_User10_seed0_match.json",
+      "sha256": "f566d5841d149fc3d62ee1a8bf4bae658ec788c48cd52b90e5970742fed43318"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task18_User10_seed0/writer.json",
+      "sha256": "e36ddff6c5d0678201e291c0191d420d6d83350e80bd553ec40aa823e99714d1"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task18_User10_seed0/match.json",
+      "sha256": "c0910b7e2019f1f3a859bd90a671283dae30d5d5715c7fc51dad126eec62c5b8"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task18_User10_seed0_match.json",
+      "sha256": "3ef78cf11bd71f4252df929c090bf1c41b5db5454af968977f982b65b17dbef2"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task18_User19_seed0/writer.json",
+      "sha256": "90bb28baed6cbcf380a3fdbeb10b93693cb88383743b8c48de0bccc78a06c6ef"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task18_User19_seed0/match.json",
+      "sha256": "a02c6ad4a65e8bde835ce99edbd50b36514421c0019657bbfe39aa33a1712cc3"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task18_User19_seed0_match.json",
+      "sha256": "faf3e45221abce4e7ce0953c60560c5c6d7919314e0479b00fb57e92c51ee7be"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task18_User19_seed0/writer.json",
+      "sha256": "52c6b1887ff081d912504a4babadc5e9253b0686765c506a378abf9d007ef2bd"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task18_User19_seed0/match.json",
+      "sha256": "e6f5c4571d523354a32d3a61c15272c0e73e136ff588ee3a3a259074fe993f89"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task18_User19_seed0_match.json",
+      "sha256": "39e3b82e9d75366a00776d819360ee7c3cee49956cd815faade7e1745d9c0940"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task18_User22_seed0/writer.json",
+      "sha256": "efed9160544011860f75deddb40a4cbe23da733a8a07cd4c8acf279b7d5892a7"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task18_User22_seed0/match.json",
+      "sha256": "9ee542625e36bdebe3bd6de34cdb6947b04f14ce939a0d64f7c71549555ff5b7"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task18_User22_seed0_match.json",
+      "sha256": "65bb48a5b1499a7589a32371158eb1982629dfdb5ec9c11fbf407ce333908e4f"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task18_User22_seed0/writer.json",
+      "sha256": "e7f58eabd2005621d9d99a3751db507b4bef559cce59da9e3929cccb819c264d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task18_User22_seed0/match.json",
+      "sha256": "591faaed6072003b7b5ceaa1f45f1116bcb755c1e339d7b751d69bb3504ba40d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task18_User22_seed0_match.json",
+      "sha256": "c082d9db4c8a1acbdea798a7778f92c77f0e6f5a3405cb0358f13048d96c4592"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task22_User14_seed0/writer.json",
+      "sha256": "b40bc8597a0ec4583f64e22ad2ac57c55c79db1e62cdf160dea33385c6a5f325"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task22_User14_seed0/match.json",
+      "sha256": "2589cf1709e1656d743e4bf90dc6911c4c90026d00cffda87d9c86d8d4a086d9"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task22_User14_seed0_match.json",
+      "sha256": "36e469eef02c4936c964a8ef526a773871c8a130532a597b7495637d64707e0d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task22_User14_seed0/writer.json",
+      "sha256": "3d29b5bb179f39c43f73f62cc5687702be042256a52df244e88ac749ff37904f"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task22_User14_seed0/match.json",
+      "sha256": "02ee704a17fb74c283a7dac2c971028ae57e7395aebe83cdff6226a417f77125"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task22_User14_seed0_match.json",
+      "sha256": "3bdc906ff4ca8646e99bbae1020c6f5744d10bf1588e6348771067c94fdb1dcc"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task22_User15_seed0/writer.json",
+      "sha256": "c3c0ede616f088ec1880e5debb96d09aaadc513df41f31774cf5c2cae72c04c5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task22_User15_seed0/match.json",
+      "sha256": "a364d9ffc3cd1cde59f6a7ce9f2a33359c868003d9f447d826c42b39003ea983"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task22_User15_seed0_match.json",
+      "sha256": "a7f1f095023be700997e8ba744e64e7aacc20d4c7be008a1ec3735e9c9aca3d6"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task22_User15_seed0/writer.json",
+      "sha256": "ca63a188bdaee9b4bf914aaa6a54b71964659e250a78fe181cc839f1e8feea64"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task22_User15_seed0/match.json",
+      "sha256": "7fb7ab7c07dfd813b8b6e02e9b8ed8c10da7cefa5c6ac23044a423f65fe6cc6e"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task22_User15_seed0_match.json",
+      "sha256": "f606b3128ea426e0a6c878c94203ac680568922c451ddb35097265a351be12f8"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task22_User18_seed0/writer.json",
+      "sha256": "429aa39779ee0e363ed00b7b31f400a07d87e7025f23be1c553c05b6223a588f"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task22_User18_seed0/match.json",
+      "sha256": "3bec832e7ec6b8d849fe3ef2d2fb97a83e840d1f03ddf2d535af3290fe1cc60c"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task22_User18_seed0_match.json",
+      "sha256": "6a214dfad4912ea09a42cb09c4804d30d0aa2bf036e048ea69f2210bd39c6692"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task22_User18_seed0/writer.json",
+      "sha256": "5df5b546efcd93bb6fe100093049b683f83d2b0875d15b8ad7aef333dff4809c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task22_User18_seed0/match.json",
+      "sha256": "47e5cdc9d9b58d2b5dfcd1682e05ab4beb0561aeb614c22a095c92354ce82812"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task22_User18_seed0_match.json",
+      "sha256": "06947af15afd42edec86b10a36cb11c62f9621f63123adf9661b356eead5dcad"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task24_User12_seed0/writer.json",
+      "sha256": "3e3c9fb172692f36a9c9e23fe23e20b559bf8a724980f3caba4189404992e023"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task24_User12_seed0/match.json",
+      "sha256": "6ba6c7be1caed4bfb7d40d4cdc569c71a9196245d1271b0068ae75ae53243dc5"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task24_User12_seed0_match.json",
+      "sha256": "b52347aee299f1ba0236c7431c3256599d66e92431c17e17e8cca3d0bdc3e470"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task24_User12_seed0/writer.json",
+      "sha256": "c388bfa2b2672eb4513704362ebc0b45b78a302ac9c04220e09db7d632367656"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task24_User12_seed0/match.json",
+      "sha256": "6ee3ea9dc358d953f7810a76337913115c630fcef55b4143eee495d421b83db1"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task24_User12_seed0_match.json",
+      "sha256": "12a776a3ac5d6ba869a1bdb35d6667cf5b8812c7441bbcf9ffe30f77424d965b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task24_User13_seed0/writer.json",
+      "sha256": "f7e4a74ee4dea61d40c8bd390cdf1ef1ea0196c7d0890054907fa48ccc38d17c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task24_User13_seed0/match.json",
+      "sha256": "bd527d80ad5946cd3d50f81d739aba53e76b2237ea13f7d1f5131ddab7b3b0f1"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task24_User13_seed0_match.json",
+      "sha256": "f68244f0ef84415eeb1793a574a46ef66e74b267899815fe7a969dfc45337b84"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task24_User13_seed0/writer.json",
+      "sha256": "e5b9449d83f68edbb9fbf3217f83c42bebb6ae9da36db294663214a6fab7dd79"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task24_User13_seed0/match.json",
+      "sha256": "9b0be31d3018d9e2a76509757e16e42935274f0e52a47588d99b1fd2b2c5afe4"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task24_User13_seed0_match.json",
+      "sha256": "d815209285390618c7513d45e3c8530aed83a355c45e65691e0f81265d3cb428"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task24_User17_seed0/writer.json",
+      "sha256": "6cc7db938b4240ccf86858299869c8d0c5be99ad7521662e05d793d22c43b2f8"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task24_User17_seed0/match.json",
+      "sha256": "e36ec6095db759c58eb3ace993e63e58ad904afd764ad3e601ae6f559559bca6"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task24_User17_seed0_match.json",
+      "sha256": "5a9841ac6b5b3436d1f735da4c373d8ede6fe12033567b67c688fdf0afe07298"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task24_User17_seed0/writer.json",
+      "sha256": "24b7723a09e746886815298b063babd25bfa1fbc589abcf51a6cea58fa47cf4e"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task24_User17_seed0/match.json",
+      "sha256": "ed98fbe1a2a22b7f65b9fe6357eac37232b612370cdd9649c4022eb181ea4254"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task24_User17_seed0_match.json",
+      "sha256": "fc08b45d1feb9b98351bd2931e661154562b854e75f3858a2ffe7253c3747069"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task27_User13_seed0/writer.json",
+      "sha256": "a6db4de4a963c5736aa82b8db1ca1a1d7322a3a3b0706d623cef221aacaae698"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task27_User13_seed0/match.json",
+      "sha256": "5e60ed4289b02cb53c4ced1648ae98f1f777996a4fe036ab0780bdf4999a9b35"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task27_User13_seed0_match.json",
+      "sha256": "785931b8bc88fd2b97f9ec396221c0ed4d81a8776d420a2850308f430c516cee"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task27_User13_seed0/writer.json",
+      "sha256": "ff0dc574dde102518a15e7c7105dd6611846b19cbb88787ea572473c6f334919"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task27_User13_seed0/match.json",
+      "sha256": "f4f0833de192a55fc8458a6bd17823c0378a935b61cbb02d5be758c1463e32f8"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task27_User13_seed0_match.json",
+      "sha256": "d18b8a75f2c61e2e1e21e300de32b32cd9d785714306ea0da3fad8fea8134d48"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task27_User14_seed0/writer.json",
+      "sha256": "f323384a7231074d23f4ca84b548cb72bad12b8959c482b4e774ceb70712d449"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task27_User14_seed0/match.json",
+      "sha256": "54a288c79ff24c80ba3f2fd36477eb73036ff63ea4e420807f139093df5a2e21"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task27_User14_seed0_match.json",
+      "sha256": "a6c9885a5e1e3c2ce6ca55fe355bb3e558b5b284a48b30efd3753ae6d3370b97"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task27_User14_seed0/writer.json",
+      "sha256": "2109c361e7da24ec357b3fb5b74ed93216e829d0482bae22cb23153fba7cecf6"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task27_User14_seed0/match.json",
+      "sha256": "2691efec2e0ec4380e744aeeaf7b8e505435f2e099d6211bfc146333ce55b436"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task27_User14_seed0_match.json",
+      "sha256": "51de9b2bc949a3c407919255fce80c3c9687276b794a7d51e3cafe765bc12a23"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task27_User2_seed0/writer.json",
+      "sha256": "dead07c7c3d972190cbd6bf88de084ce2be74cf13a6543cccc846c5c48d58d03"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task27_User2_seed0/match.json",
+      "sha256": "867e10b260bc527877b8ece2872183714c64a625e1f6ef62915cacad9232e724"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task27_User2_seed0_match.json",
+      "sha256": "ec66bb6315198ecbe252b669fe747440a9f395d6b7c5a06aea8c369accd2c063"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task27_User2_seed0/writer.json",
+      "sha256": "20381ebe21a3d90422e050412a96110ad29262f3f3278010eeff5117d515a3fa"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task27_User2_seed0/match.json",
+      "sha256": "fb52e4f8dbf28cc3915f33b7530546a2f8545a43e95db9187dd334a4395bc2cd"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task27_User2_seed0_match.json",
+      "sha256": "134e777de14c49899027f185adb8d399f4ba283dfa6723095f814a640e41da7d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task29_User10_seed0/writer.json",
+      "sha256": "07e61cde5d1a5198d6d0c5658a47bf44e702c22b0edf15bdd965f9b63b0c1dc5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task29_User10_seed0/match.json",
+      "sha256": "927eba5d9e98ca1f97476a09f80c434ac2fac79b881b7bd433e1720990a8406f"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task29_User10_seed0_match.json",
+      "sha256": "c1b2154015927761f5592c59a5943ab9dd65fe50de0b79a98509743545bd1c47"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task29_User10_seed0/writer.json",
+      "sha256": "3baa5aab7bf46aae7f23f750582e1b403e2eebeb00c8144dda9bf742063209ca"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task29_User10_seed0/match.json",
+      "sha256": "a749802b79f0cfc6b9f3cc3384f8b001d4cb6e94d0eb9cd27f2014c7be4e6a56"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task29_User10_seed0_match.json",
+      "sha256": "1a2f0599f64e08141dad1d20ccd58f4eb9a0c652cd4724acb52fbcb4785b5ef2"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task29_User13_seed0/writer.json",
+      "sha256": "047a939bd24786e362a4e42ba82d5726e72dd3512f283f5618dbde0020cdd61d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task29_User13_seed0/match.json",
+      "sha256": "b946fc51bae5c5937e81dc6b6a3f4885549cd28731176831c4a3092214d2ecd1"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task29_User13_seed0_match.json",
+      "sha256": "34d62347c259fb2d1000459d83b7910462afc6e1a4cc825cd3f8cf21a1b5fbe5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task29_User13_seed0/writer.json",
+      "sha256": "cbf53b1ccffaa05e3e03e01757634bd716db5f5bc8d71ec4d71788e887eb0f4d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task29_User13_seed0/match.json",
+      "sha256": "98ac73112a75cafc3b4288e75b3f32f68c101aa3a3a19362bd1e2b64a25d8d5d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task29_User13_seed0_match.json",
+      "sha256": "a9d3df87a0748b263667cfbea551798877501b207bbb5d3a2c92f6e3e4b20e0e"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task29_User18_seed0/writer.json",
+      "sha256": "fe7c47dd0791c576fe80a5b5ebd444a8bf11ff0ef94197bdfd776849d27b27fd"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task29_User18_seed0/match.json",
+      "sha256": "6a1565c2fb7e0b4f33e01832896266ab9598891edbc10ae7ebea4669c4eb1584"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task29_User18_seed0_match.json",
+      "sha256": "7f24ba57c0c85af683e85f2e5009b17147023a224ae9c8c2ff6fbeb6d5085b58"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task29_User18_seed0/writer.json",
+      "sha256": "8f0f931199761b1379567910aaf5502748a0cff25373caca2b5aa512faccb65a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task29_User18_seed0/match.json",
+      "sha256": "fa3bb731afaeded20d97c45c1ff7985d3032fe7b11379d6738015f62a2a53663"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task29_User18_seed0_match.json",
+      "sha256": "f0ea5626ee61630a177c34f3b337ff8b11bf04ced8a008afcb64a44c7e11d643"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task2_User2_seed0/writer.json",
+      "sha256": "41aae9c3ba630a56b04900c5f246bcea55e83bf16e63835d144ac029b6e29b80"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task2_User2_seed0/match.json",
+      "sha256": "c432f4283819a4e41cf89dea9cc07d03452e6e2585ffc5e0d29e08dd8ac47809"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task2_User2_seed0_match.json",
+      "sha256": "8fa9cedf1e9f9e3b39006d31e3348b6ea298b9953ea205870482d73cc9b7c2a5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task2_User2_seed0/writer.json",
+      "sha256": "9dc1dfbd9d2634871ec3c56840e3c72e28e25f691b0dd1e8e72c9e1c5e895d4d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task2_User2_seed0/match.json",
+      "sha256": "7d10546ddf027c9c20a0a37e09030e72e206b19ce0a7c87f7a7bae83d2f968af"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task2_User2_seed0_match.json",
+      "sha256": "25d3e831983b9bd7efb91c0f25da5d279ca50e3845a6b7be1ab83744cf1acec7"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task2_User6_seed0/writer.json",
+      "sha256": "5aa96ddba558701edcf0535204e5f9a2202bf504efc5d0c198556a7e7f6260a1"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task2_User6_seed0/match.json",
+      "sha256": "262b5c4a8be2ef77eea252f433312875725904bf0b733ab8b6aa345a587764cf"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task2_User6_seed0_match.json",
+      "sha256": "d48083fe0eafbec93fac8d4d609c1d5ff2077305c0173753cb42015982ce38df"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task2_User6_seed0/writer.json",
+      "sha256": "8e40f7334ead91d8b8ab181f3ffc2924f69adf6f0f2f35866ba8119fbfe19a73"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task2_User6_seed0/match.json",
+      "sha256": "03c73ea0584ac54bcfb4aeeea2bd150a14c421350263ecb307d43d3e350a57fd"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task2_User6_seed0_match.json",
+      "sha256": "4f1ced2c8b020f5073fbc334b031cb78a88eb50c73fc1c9b52ae474474041fc9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task2_User7_seed0/writer.json",
+      "sha256": "3620d50d49dccc55e7296cc2ebebe82dd08e21368962d1d11c4b4607019e5162"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task2_User7_seed0/match.json",
+      "sha256": "5037700a7bbd54d622cbabbf958c494cfb81fe148b4104bb9309d6bcd08f27c6"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task2_User7_seed0_match.json",
+      "sha256": "5c9871b304c1af52455584140186e7483e0ce0a1a70cdcf51452bc5d2be64689"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task2_User7_seed0/writer.json",
+      "sha256": "0e6a17a74de6ed2c73165f4d251daddf65ecc0229c89983a5a9620a88ad7248b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task2_User7_seed0/match.json",
+      "sha256": "c867ed2c08cfee602dbca95239dca13e37639b24309b1774ad85f53e0b5f7715"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task2_User7_seed0_match.json",
+      "sha256": "5b64452ff8b0589ef28c201a7509012e1c3f8acc9faa8d9f0ef21292394fea11"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task32_User11_seed0/writer.json",
+      "sha256": "d924e070983d2590a65ca28c71e3926e491995d9e5e6590a42679dbf4839798c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task32_User11_seed0/match.json",
+      "sha256": "a74bd93754556ac848153222e8d6929555d6a3afb265027c486103f289147e36"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task32_User11_seed0_match.json",
+      "sha256": "fc002e489feb1754f60d5ed5d43b5658a563a0f2f1795dbde12c2a1eb5e23b5d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task32_User11_seed0/writer.json",
+      "sha256": "87713fa49d6c116d140a9bed301b0d6a83839f8fee19a873d593a8f32c461523"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task32_User11_seed0/match.json",
+      "sha256": "ad07a9cea3b67500290cb0c623cd8568ed02641e5f5ae419dddefb88de62e277"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task32_User11_seed0_match.json",
+      "sha256": "42539fc2773625ff3ba3dfa1e0d71065c8cb34f4e4df9f67cc13451f162b181a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task32_User13_seed0/writer.json",
+      "sha256": "909463dbd48e8ef0e7e516b0d21f62fa4e1a650e257d765f1ad624e2f7255827"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task32_User13_seed0/match.json",
+      "sha256": "5f1a82dd89f7cdd9407b2fc06397fbbaef044d8b51b8bd79d8b4be616e96f8dd"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task32_User13_seed0_match.json",
+      "sha256": "c1d37c629fdd4dd53a528ec69b9cd85109ea03da04d0ac3de77ece1125e41996"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task32_User13_seed0/writer.json",
+      "sha256": "7568c813d86db627929d29fe8422c290d653606b76afe86f7b1f48c0e3dfefea"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task32_User13_seed0/match.json",
+      "sha256": "867989145a698b6ec841822b9d9e8e7721929cf59665614555bd104624e8879a"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task32_User13_seed0_match.json",
+      "sha256": "3ff215408fa43bca7301c3047b67e0f20df62054966a5792fc9b543e6560acfb"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task32_User18_seed0/writer.json",
+      "sha256": "eecf376bd71d22ff40ae4e3b94380c2ff114447987cc4e41b7e13d1a1ad2a245"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task32_User18_seed0/match.json",
+      "sha256": "37c860f3fb5cd8d4b7155ab80e78130f57919c9f4b3db4aca883a00a09b4b5b8"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task32_User18_seed0_match.json",
+      "sha256": "c2ec9d8012a94e46020915967fafc78a4c4d0a71c29715c62cd834688ad43918"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task32_User18_seed0/writer.json",
+      "sha256": "09e885094e7edcab662f5719c9d0c9f4f1d17d3927787a85b768d687f2116743"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task32_User18_seed0/match.json",
+      "sha256": "fb05d581ca264001de572485e7007524576d9bfd8b04a15adac24f40693df2fb"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task32_User18_seed0_match.json",
+      "sha256": "0e4754b734ff29f3128b075323a1eb0cb46933fedc15326b9fee1b6556b7e015"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task33_User12_seed0/writer.json",
+      "sha256": "f241328ff05a9ac313d4831d9c8c32d8ba2831641cb4aec13a3056b84636738d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task33_User12_seed0/match.json",
+      "sha256": "93e8b77ee6c5e52911b1493cd567296c33a47f8eb65c534300aadf107b3981d0"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task33_User12_seed0_match.json",
+      "sha256": "0f3d3081de97760b23f5528cdb41bdb21f911267256d23e0aacf475a865780a2"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task33_User12_seed0/writer.json",
+      "sha256": "b0a25dee7befed4d90bb75594e8aebcbdcc46229147ce39dc7ec839b8561321d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task33_User12_seed0/match.json",
+      "sha256": "6f2ecb5cd615c4033e295f2b38c780e731765ec39122bf6f48b41367f973bd05"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task33_User12_seed0_match.json",
+      "sha256": "922e4f01a145dfaa1b741076470298ba5874f82fc2af2d78fcfb436b29725e51"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task33_User13_seed0/writer.json",
+      "sha256": "2b9560aa002fca1285722105d846750a2ae9fd6ee4eca6d51e4b226713012b80"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task33_User13_seed0/match.json",
+      "sha256": "e95a497ec7f08099295169b765d52e0111279026dbb07f813bbee2529bd0b600"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task33_User13_seed0_match.json",
+      "sha256": "c009609136b79bcaea3a1bc941fad4d4461c16b06306e8cd10a69eed0934a7e3"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task33_User13_seed0/writer.json",
+      "sha256": "c01db37c72a0731d9a88804d7f76d7b1e3cf8cfd42d1f33b386539de4906951f"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task33_User13_seed0/match.json",
+      "sha256": "99359b5fb47384494d07848149157f6c8bba98c8838cd777ded34e7817f470b7"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task33_User13_seed0_match.json",
+      "sha256": "ebc7f2633719d298a6debd407a8f7b94a9056310a61ba3b4b4e54481970dcb72"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task33_User7_seed0/writer.json",
+      "sha256": "c8dc8102af4663d08b36146ae3cbd3944ace62a96941da27e34e1e49451fdf6a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task33_User7_seed0/match.json",
+      "sha256": "9e337c7f76dab9696621e813d4ed2fedccbd0ba61ab38d44a666c8d31b09ca82"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task33_User7_seed0_match.json",
+      "sha256": "0aafa463b274a5d48be0a06e6816832bcb3dd94759ac857586062638a0ce7abd"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task33_User7_seed0/writer.json",
+      "sha256": "e79424c3441d73a10a3d9cf70a3935f935905aa20f4a8d828068e13d6f22a994"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task33_User7_seed0/match.json",
+      "sha256": "a5948f673c7e02d59e3629810bc8bfd0cfcfbeb7b0ddfe93f93c1a1bc6ab598e"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task33_User7_seed0_match.json",
+      "sha256": "3a2f36ae75152e5ff5e96b4845a65cefc8660a8ec33d188904eac0fe3d00bb6a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task37_User14_seed0/writer.json",
+      "sha256": "ffff8634f2730855bcebb066634a9fe77c8d5ea972a0a0cccdcd60cd943490e4"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task37_User14_seed0/match.json",
+      "sha256": "ca35012cd5b1284158b8214664d4bd36ecab683c2c3c49236019f05f5416c27c"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task37_User14_seed0_match.json",
+      "sha256": "d36ab0b658c604cefac1ef9892d1eed175f3db388194861c1909f9a8843d8103"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task37_User14_seed0/writer.json",
+      "sha256": "4e8c326939a2e60bdd5155eaeb7b113deb4dd40086dcf6aea619344bd8bdad89"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task37_User14_seed0/match.json",
+      "sha256": "86083f867097ef59e7ec50aedbfff995911165d30c2ae6df4bf73e2d2b91b830"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task37_User14_seed0_match.json",
+      "sha256": "cc63d0a54380402993af734ae5fb3316b3812a43b713c724faf13389d40496c6"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task37_User20_seed0/writer.json",
+      "sha256": "e8c9179805a1bbdf564264e3b2cac2a2e71c45c7767159320f83cc94965db320"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task37_User20_seed0/match.json",
+      "sha256": "12bb4141b94193f34fa66b7f865fe90ddeb8ccf045395177847df8467721d89d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task37_User20_seed0_match.json",
+      "sha256": "1f7c241e60c78528e89dffe80af2c27e671bbb8361c370a88263e31ca8c7c4dd"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task37_User20_seed0/writer.json",
+      "sha256": "43314e4b91663c45a4c03449db16c8c4caf8c846d9a85bb4d1a00fcdb1d5f535"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task37_User20_seed0/match.json",
+      "sha256": "3510abebe88746328bf3b9d7107eb010414efa71aa35df9f284de36af0bebc10"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task37_User20_seed0_match.json",
+      "sha256": "bc714e9665ad395c443c8cbd0c0d552bc789d853eca362b2196d7990f38ba28c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task37_User8_seed0/writer.json",
+      "sha256": "956120c03b13c7ad15bb2aa2e22b492fa8669ddea97d72767e36f220cfa1c57b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task37_User8_seed0/match.json",
+      "sha256": "c18cc76876276a11255a93a78222edba45fb8b51ab5ed13f7f8a98313467689c"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task37_User8_seed0_match.json",
+      "sha256": "4240d6602c5838e5dd0e406830cab3960bc42c533f864eb91410eb0fdf5040fd"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task37_User8_seed0/writer.json",
+      "sha256": "bda88c397a711f681ee231b8afcd67b62c743b2055d6ad742bb048875eaff72c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task37_User8_seed0/match.json",
+      "sha256": "d20eea633270f0adab80181e5c85fa507dd7a5e985ecebf919e8accf5a961868"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task37_User8_seed0_match.json",
+      "sha256": "7dd09313082c0238d11b12769d4f2f5d17fee91d5c8dfca6490aa6fe433bcf3b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task38_User10_seed0/writer.json",
+      "sha256": "d8d1bef6af6a8c9cac9177f104eda56f15f60b22e5dcbb1119c519123195755e"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task38_User10_seed0/match.json",
+      "sha256": "664b70060959eb2208687e51a07c013ee1c47c5a77f9a8099fe1afa06946bce6"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task38_User10_seed0_match.json",
+      "sha256": "01e8d1fb7626ec9522c609259d7ee93b4b43c8b190856ea7626f815a201264d7"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task38_User10_seed0/writer.json",
+      "sha256": "113c3e4859d28080e8751050969069c77a297a8308d7c6deca8c2800b461a99b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task38_User10_seed0/match.json",
+      "sha256": "34fab79bf9b8e8b17489546909e6054c9625cbad5536211dea98e704fcec4d27"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task38_User10_seed0_match.json",
+      "sha256": "891b1df336f66f1c13b54522d181f109d5edf49af68d6d61faa1ac6208e1501a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task38_User12_seed0/writer.json",
+      "sha256": "e0ae5e518e2213b37a0b63eb329053498b57fc838df84bea1756518fc35b17e0"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task38_User12_seed0/match.json",
+      "sha256": "f7f1b6674da446b19b8a42f21d42bd56ebde88e85c855f36c0ce97cbf88fff63"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task38_User12_seed0_match.json",
+      "sha256": "3d27e6737720b5a73a60964bf549d9d83e7f44148a31d89e17485b5149b8e8ba"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task38_User12_seed0/writer.json",
+      "sha256": "29fc7cd1dda88d4f7e2d13468c0c2c1a39a26a03b7656ebdbbda3d3a9bcbef3d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task38_User12_seed0/match.json",
+      "sha256": "d9d44c0188edc520f5abfa0d95ec1ce4035b57df81fce39b65033af2f721c346"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task38_User12_seed0_match.json",
+      "sha256": "e460dae7da353ba8b886b2f803c2767cb9db3f8424a06a73d6b815163b5d193e"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task38_User19_seed0/writer.json",
+      "sha256": "349dfff58255d53985d5f8bbe8d284086105ba140e27f7843df8d930ac7e7409"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task38_User19_seed0/match.json",
+      "sha256": "7c5e1286150c088c8d5a0279f3d2f0e515aedc41a66c2724a37c6ec22d567e6d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task38_User19_seed0_match.json",
+      "sha256": "535536bf95a4a2fcfeeeb2f502bdd76ea7c0f0c97615ffafd1a121d5e9d8d5d0"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task38_User19_seed0/writer.json",
+      "sha256": "4f8565e072d3048e61f297e2e9c53afa66cdfe510cee4937cbd6a24404a76c84"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task38_User19_seed0/match.json",
+      "sha256": "178530a5572721f4a71e5ab3b853ddd9e7370b459bc3454cc419565bbbd993a3"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task38_User19_seed0_match.json",
+      "sha256": "1b6fe5ac209d2f0b3766617511d8ee1ee347f508ef0ea4f9b55bd915af7c6bd3"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task42_User11_seed0/writer.json",
+      "sha256": "13832529d5cc010cfa9c23940b94975f0fdaf0d0f9bce5fbcd23919325e87664"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task42_User11_seed0/match.json",
+      "sha256": "c475f4e78d0509fa3b60a0d745271952ce5835bf7b74d0d97339bbaa53712f94"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task42_User11_seed0_match.json",
+      "sha256": "5decf550aa6e7f18dc864b22cc4cf2c18265ceccf44473f98d3959ee32f7997c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task42_User11_seed0/writer.json",
+      "sha256": "3161bec33168c29af783dfd757eb6849d0375de246f40a1f61915cdf5c487dd9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task42_User11_seed0/match.json",
+      "sha256": "b2e4152e072ebaef5c5507a5552637d7ffc526f666937d2afa23ae9a1f790197"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task42_User11_seed0_match.json",
+      "sha256": "2817f7fe56499d62a145274bad3c3e899ed411250419ab3077efbac59adc4326"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task42_User18_seed0/writer.json",
+      "sha256": "babacac67e46124e26c125f14ec39e68c28ba99a9a685ced29c43606887381d0"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task42_User18_seed0/match.json",
+      "sha256": "3257c0811eff180f6881361db85d49b18b77411c0c1058d1f40919d24dcd746d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task42_User18_seed0_match.json",
+      "sha256": "86cfba96daaba43191a4b9c91893fdbc2b3675a4b4b3178c2eb4231fd7463a55"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task42_User18_seed0/writer.json",
+      "sha256": "825cf31e58a16389e39e74d5f16733bf8b9c0b7d8b77c82f0d2297e5da7751d5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task42_User18_seed0/match.json",
+      "sha256": "05eb2f75f18fb27e690478caec42f96c02f1c4780ae36827c016ff92256da9f2"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task42_User18_seed0_match.json",
+      "sha256": "4b4b0481d7100066c1e34978a23db04062b643fdb22d5844a53026675c53d06b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task42_User1_seed0/writer.json",
+      "sha256": "cf802c6a6646f3e2cc096656df08498423e8df596b8f3982cf97321839c2f9c7"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task42_User1_seed0/match.json",
+      "sha256": "90f715e63e981d698636a37c930ed4a1cb62bc1728b785e9ebf688616b27b68d"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task42_User1_seed0_match.json",
+      "sha256": "621cec568d8b3d788991a4e5fdc1459d0c63a98cbbadce0e747f1a25a63224b6"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task42_User1_seed0/writer.json",
+      "sha256": "402195e4d7261c788797657eef0d969a0dd71c42d19219fd7be4a6bc94e273d2"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task42_User1_seed0/match.json",
+      "sha256": "b60cd315ef87aba094ef379c32441cdbc074c31e36f663840ebe48dc9f71d0f6"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task42_User1_seed0_match.json",
+      "sha256": "892078b417fe08bb1604772763d9f3d1d6c28a97b94e761b8cac176b73f596cb"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task43_User10_seed0/writer.json",
+      "sha256": "ff64850e6873e630b4476b9ba552a9d07be6e18ec645ec575683ee10d1dc5778"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task43_User10_seed0/match.json",
+      "sha256": "dbc0cd5648a7f65e7226544bc3292bf56dbedf3c571842e58e649c7303e9dc3f"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task43_User10_seed0_match.json",
+      "sha256": "57ef512453ebbda731dacb46a68e3966db5397ece2b8f068bfe651be88b956bf"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task43_User10_seed0/writer.json",
+      "sha256": "adf01bb844e950f49bcb72656aa23d82de4bde967827481ae245753f200ee6c5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task43_User10_seed0/match.json",
+      "sha256": "4449b3ad92a335befd827ad2fa67215365c80de1a1b1f7b0042d9949bff5af2f"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task43_User10_seed0_match.json",
+      "sha256": "8c5797fadfaef3e6ec7edc5667f3a060bcd8603179abc7575c33c8bf5ce65522"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task43_User11_seed0/writer.json",
+      "sha256": "fe45fad6c5baf84af52330f2bff84cd08ba2f38e0b675bb9ec1dd9fdb450594c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task43_User11_seed0/match.json",
+      "sha256": "cc63d6f1b878f7a5336208345427b38d4ea13906428422af7fc0a79ebd89535e"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task43_User11_seed0_match.json",
+      "sha256": "c3ff9dbc017bd350717d13847f6c85ee88897e5e351e880961884800bed6defa"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task43_User11_seed0/writer.json",
+      "sha256": "91bfa74876391ac7fc5893ad5261e8cac5fb9e778634bf3aaf04ac6732ca6cdb"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task43_User11_seed0/match.json",
+      "sha256": "46a22d8074af959caa443790cb7df6e9622b37cd7df5df2175f59d9a533e21c7"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task43_User11_seed0_match.json",
+      "sha256": "9f8e88d6c4c22b84c1ea3b13cf22f3ccdd136f309e912d9414a8133427878d28"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task43_User18_seed0/writer.json",
+      "sha256": "810eb76f547f074f97b70a10f00b8bf45b21c3d7fa7925a007be2eb1b6a4b585"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task43_User18_seed0/match.json",
+      "sha256": "2f41f5c16b5fbc8629e72e6972f6289f41a2e813ede8be17a954be1b359e4ed4"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task43_User18_seed0_match.json",
+      "sha256": "7e643fe7ba9aaec29ea24a86d8d175ad9b725a007e5ed7720f2956176e4466ee"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task43_User18_seed0/writer.json",
+      "sha256": "c0e6a99c87c4c8f8eb1f05a929d7754cba16f13da80373504f14674d3ab26c5b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task43_User18_seed0/match.json",
+      "sha256": "e8dba83667b7b2a340d60709b4a070023920c98e261d55e310af82208d70ca22"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task43_User18_seed0_match.json",
+      "sha256": "61c19d0574db89fb1067b2ac5a5decd066aed2dbcf149035df7c1ed6473aa1f4"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task47_User12_seed0/writer.json",
+      "sha256": "884b1624c4acf55143a0359e7132ed5c468bbb6b2cbea03e0ba6405590fe78f9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task47_User12_seed0/match.json",
+      "sha256": "6b556a74dd84c45fc7e1f1a966b872fdc57230e5e524d188113540b01c27b9fa"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task47_User12_seed0_match.json",
+      "sha256": "6a45d12e90e7788ca55262e83338766825a13dccac7481f9e1bedcd2c973284a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task47_User12_seed0/writer.json",
+      "sha256": "a4c424861730e958b035182250d250eb1a2beaa8c01957f1b27a82033040eb18"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task47_User12_seed0/match.json",
+      "sha256": "e7d02317cde5d88087c180b59232868999e09ce5a97091b5b0626fe3b98d75ad"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task47_User12_seed0_match.json",
+      "sha256": "6a92eebc20f63a23dcbfd56361f4186ccf4a887eb2999896923d75eff022b30b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task47_User16_seed0/writer.json",
+      "sha256": "c7dbda208f75170d191acb13a1b1ad9aac28af2ee1dd408a997e4ccd1c0aca59"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task47_User16_seed0/match.json",
+      "sha256": "8113ecad834e24c768d76f31cac5db0d7d84819bcb2cf68d1dabdb15c2e1027b"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task47_User16_seed0_match.json",
+      "sha256": "a3bd90eab8fa6c3a7fd8050fa4727cb5e667335481030289ef6926223eadc5e4"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task47_User16_seed0/writer.json",
+      "sha256": "e50ccdebee1655765b88132ecd8a1e79bbe6f214a47beaaac9090d0bd1141489"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task47_User16_seed0/match.json",
+      "sha256": "b81b48615b979a3fb7de0f7358405f803ef24858bb0cc8811ea1f9404496fd8c"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task47_User16_seed0_match.json",
+      "sha256": "17466ddadb39e22d9a8b4f17251b96c13401631cc603b4aadb9d17ed5eb4529f"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task47_User17_seed0/writer.json",
+      "sha256": "229a16820477dbc40b5315c2abbefd380337e4033501882f44f8696a95b0cb60"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task47_User17_seed0/match.json",
+      "sha256": "8e32905a3470f1eb81a227f3426ecb24060c06b37aa19ff37ac74f4c48b4ae34"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task47_User17_seed0_match.json",
+      "sha256": "bf85e1ab69c2d74abba2d4eb1decd606e2fab8d1d11d7c50a93a96846a557caf"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task47_User17_seed0/writer.json",
+      "sha256": "e11306478bb0382ee749485c489ae46135103100583f3eccbbde1449a698349c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task47_User17_seed0/match.json",
+      "sha256": "3d3e5b3842b2a27d3a8ee2131d1232184194081d21281bd4fb8ee1c9ee46cebf"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task47_User17_seed0_match.json",
+      "sha256": "8d5b7eee1f0907e0fd7937c050f2040e09ef1dd61b62313d106daf149ace31cf"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task48_User10_seed0/writer.json",
+      "sha256": "09d22176559041d5ea56fec2fa3148723600c31af6f715d003f10f9eb2c400d4"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task48_User10_seed0/match.json",
+      "sha256": "645a1d8af9c2bd294d40ee165ac1052a19e71db5f8b55cf5465b809e6c3d4b94"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task48_User10_seed0_match.json",
+      "sha256": "e4c9ba347d337b27c8eafa609873315e4cc78590b819ffde2873e6be72b3f838"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task48_User10_seed0/writer.json",
+      "sha256": "933e14675fb6b06a0a08aa652dabe09003a2a31701e680ad3a2f39458c7bb0a9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task48_User10_seed0/match.json",
+      "sha256": "73088c7854ac36087ecaab071874c182d65e8547daad33b59f238cbecdf9942c"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task48_User10_seed0_match.json",
+      "sha256": "b20d711da94fbbf4737753f652e29eac82c12aeab35aaee8e9293503ffa73433"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task48_User12_seed0/writer.json",
+      "sha256": "40173e60b46a685a332a0c6f430c46d8b90f2887a0d1498acfe855aa5e155eae"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task48_User12_seed0/match.json",
+      "sha256": "92b790658ca7f159b892e1b669b2c0f771fa3077573f688183698115cea1ce44"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task48_User12_seed0_match.json",
+      "sha256": "6564a757758bb00f892a92fbaa91fe59f44dcc59c84b2daa82874a89e68d5d99"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task48_User12_seed0/writer.json",
+      "sha256": "afd6da4de6c7b446f3a0a588f2a8340633dd1378f70418a223bfaecac4af5dce"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task48_User12_seed0/match.json",
+      "sha256": "0979ea0255e53cb425e24e68fa9c93316426ccaf5e46976fb6374abd7e576510"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task48_User12_seed0_match.json",
+      "sha256": "44c9ef6177fc8b6743710d18c05143d2e1ac4e2d875d2929ad4b83ba86d43a0a"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task48_User13_seed0/writer.json",
+      "sha256": "8cbb810739c9ed45758a83168a19d15c5182071d5bde7a744aa7609ec979167b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task48_User13_seed0/match.json",
+      "sha256": "9a6ebfd186b4c971cc22ff685ff6160a8e8ee76c454b9c6c2084af72f88bcc3f"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task48_User13_seed0_match.json",
+      "sha256": "de9e8b438ab5d99727b4ae6d558efa43d2ac8232eccbe175ce65991c57f8a98f"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task48_User13_seed0/writer.json",
+      "sha256": "d67a9fe7fd5cb72f848a74cf1a75e99e85ce0ab1b4a50d6b7ecf5111359c4956"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task48_User13_seed0/match.json",
+      "sha256": "e9c4b7faab745eb91a5d191e02766ce57f3ddd0fe4f920bd5a450b9bdc0ab784"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task48_User13_seed0_match.json",
+      "sha256": "6e105346787b0d120a769dcb57501b39d289c0ec3d7d5b2223c18f71cc9547f8"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task4_User19_seed0/writer.json",
+      "sha256": "ddcfc6fdc685aa86f04987a447a16bcc7857cb483841b1b7706b95ee1aa0e101"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task4_User19_seed0/match.json",
+      "sha256": "46113d2a9113e7a3255893a6a6c82bb5bff1179111108a8d05d43f73470cd11a"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task4_User19_seed0_match.json",
+      "sha256": "bdc971df23e115c1228fe5d0f19db4cf7b79d9be4471d4484f048d9873ef93c8"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task4_User19_seed0/writer.json",
+      "sha256": "a5e4e4226bd1d3e174352ca3b0326fda46581364b3acc867c31b7cf09c7e6899"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task4_User19_seed0/match.json",
+      "sha256": "23055193e1d8599c0edfbddcf24c36b33235bb215e3b9e1ac9968a67cf560168"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task4_User19_seed0_match.json",
+      "sha256": "dd4a9173a1fa658a034eb114a2a8888ef92e23b3a179c558522048273c412329"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task4_User21_seed0/writer.json",
+      "sha256": "7c5b37011c29c09dd325de4393908e0e04f6a5c02471c4bdae5e914414aa6998"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task4_User21_seed0/match.json",
+      "sha256": "f5596d49f426fbea20d37b9ef99f730b0aa22aabc35d4927035cff6e89dd8184"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task4_User21_seed0_match.json",
+      "sha256": "5a9452c38a5e77247f0126548b321182564279ac29e4cd69c2dc64c0ba6fdb07"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task4_User21_seed0/writer.json",
+      "sha256": "fd52f756bb532985fb29d374abf82bd0f618e12af537be0f77d7cac61bb75b90"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task4_User21_seed0/match.json",
+      "sha256": "2adc6ba0b9ea68be198839805ed61693001071c4e9189052186c8e9006c81e38"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task4_User21_seed0_match.json",
+      "sha256": "0529aac7dd21321148ff9a955f0c9a06d8aa9f11a23eac12b9a9bc55a10b37a8"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task4_User9_seed0/writer.json",
+      "sha256": "796e7e144060b31d4754a5f0b190dee141288479e3790dd6ffe78c9aafe01181"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task4_User9_seed0/match.json",
+      "sha256": "41cf44115c0d4cc5d6607ba168f453f1bc7f94f54f0dc378a20a8d602ca19ba0"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task4_User9_seed0_match.json",
+      "sha256": "7ceb62f8c1f0ee383beb0303b64647dad5c4cc05c0857ea2ef764c45885d857c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task4_User9_seed0/writer.json",
+      "sha256": "0420cdeb7b559c48cb0453ac10fe7e85ae85b17095e6f7bf116d66f4fc277ed3"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task4_User9_seed0/match.json",
+      "sha256": "37ee12ce02aa00662d67ca5b01252a813912dd147eedb346ca1701cb69d852db"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task4_User9_seed0_match.json",
+      "sha256": "2696a63ff18a8f693e343100da94c0e8c0373b122f746f78af8370446034a308"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task7_User10_seed0/writer.json",
+      "sha256": "3c17c4af27d3b978382b096d97c01a106c49c72d2007f337a445624ff94a6a04"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task7_User10_seed0/match.json",
+      "sha256": "8aa8a2ad0c94afa3f7a5503162157b1052bfbf0d47cc2da0ab032fcf07a4b1d3"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task7_User10_seed0_match.json",
+      "sha256": "8bc4385d3caa39c3936be38e3a1c36f1c2787e51d44021ab9986b44854e0ae01"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task7_User10_seed0/writer.json",
+      "sha256": "40692450a6709e08ce3c0385e7203b92673f53efe2898bf7a928448332a0e968"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task7_User10_seed0/match.json",
+      "sha256": "bb010e5e1c1090932dcec2acffb9fdc21604cd3bfb0f5ed9d88096f142832d40"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task7_User10_seed0_match.json",
+      "sha256": "d200da37771ef78a6d3c74519b63a8f1c104492cf751eba9ff16dfffd716965c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task7_User18_seed0/writer.json",
+      "sha256": "f336a3d7e1a7ec9f998a75c74cec20bfc025e66f2398bbc5d7f52afb57a54dd9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task7_User18_seed0/match.json",
+      "sha256": "9e05687363ab149d7165db8952f7106dcdd82024615fd1f7dea43ef2effa70ec"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task7_User18_seed0_match.json",
+      "sha256": "1ad9a2bfc152965b5845fa833c9736d295758e0ed020c1ee88f8e5b45213124b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task7_User18_seed0/writer.json",
+      "sha256": "8f699d7e7348418fbac38bc4b0d42a71767f44d412e2d3c2d28469dd1e85d478"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task7_User18_seed0/match.json",
+      "sha256": "a6562d1ff7cd0ad89dd59104b2caee6b563272c1661fdd4d7565f1766affbefd"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task7_User18_seed0_match.json",
+      "sha256": "ad55f63dc91b4b6563b3bf1b3a364d74853f7de15fe193e59f3f9f94fbc8640b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task7_User19_seed0/writer.json",
+      "sha256": "fe18eca53c59d5b0a0bd355656371f24ce9e2751819714e2939bf35134fd6ad3"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task7_User19_seed0/match.json",
+      "sha256": "af989343d7c414c547c8cafd4a705a553c2e94f2defd478e440bb028d9a081d9"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task7_User19_seed0_match.json",
+      "sha256": "dcf692053fa3f78256e8106cb953fd7c7855fff171725e7ca0d0b64d921462a9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task7_User19_seed0/writer.json",
+      "sha256": "bc5682b6eafaf36263448d1c2bac6ddf2e68852e16ff49ae212191186ccc12b5"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task7_User19_seed0/match.json",
+      "sha256": "3f9ad03380e42c907186dc2a0ac5e8443dde7b60f95eae2e15e807175dfd0d4c"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task7_User19_seed0_match.json",
+      "sha256": "aa34a4e680e3c6f4a16760e1c6afb8a2c1ac13631ad2eb02815feab0b59e17f9"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task9_User18_seed0/writer.json",
+      "sha256": "2af02e7fda3aa2d6d620e45f1393f33876e915ddd4a153788defebb8cb440a63"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task9_User18_seed0/match.json",
+      "sha256": "68c762c8b2dc004c40c3f934b48de94cf6acb704a5a6b1831b976fe8207dbabb"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task9_User18_seed0_match.json",
+      "sha256": "5710da3f3f3eb97a0171933ae208a71795825f76bcd9b325d529b175f4a25282"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task9_User18_seed0/writer.json",
+      "sha256": "f730d9f5fa45c8b96fd585ab23a9f45cfee2451c5d3e60b3f96db490feea14b2"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task9_User18_seed0/match.json",
+      "sha256": "9b9299d51a40023ebebe0a400f6ea087c000973d0f3510150a7f3ae5694a2c38"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task9_User18_seed0_match.json",
+      "sha256": "a8e86d1bb6e27e0a2cbe13e7204f014081f1875eda0d298af06cf66558b08938"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task9_User8_seed0/writer.json",
+      "sha256": "75863406e3f5312016eeab697566b158359f7454e746272c661bad5331ee3c26"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task9_User8_seed0/match.json",
+      "sha256": "2c7a8070cd8fb860ee92a1d14e9c762843b8da24b38b47d2e1e320af8edd69eb"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task9_User8_seed0_match.json",
+      "sha256": "9321e3855d397c41fc81ba37873398715a4e8e70c60ca6a1caf180cb3bfc1ead"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task9_User8_seed0/writer.json",
+      "sha256": "09601d50dc6b8fe86b247d5891bf09b4c7bdbddef9b5dcbde4d06c81bcaf14db"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task9_User8_seed0/match.json",
+      "sha256": "c0eff5bb947415c7490e706281e14520f858b53a355c7ba8f0f79df0a3d93a96"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task9_User8_seed0_match.json",
+      "sha256": "5ae32e3a2f91d90a585729b2430f29da276eeeb000c4662a1ee79aa8b90c7920"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task9_User9_seed0/writer.json",
+      "sha256": "819451ecbc95de0c1b661e541533d5b964592b79f93c9eae82c8090ddf809b3c"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/profile_no_notes/pilot_task9_User9_seed0/match.json",
+      "sha256": "9a0dceafabf12101cd02e67d22abfd75f9f206467844e9df32ea7e599fd988ed"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/nobrief/ablation_nobrief_task9_User9_seed0_match.json",
+      "sha256": "87365fd3f5d5a9d394604107e5cf3d34fe82e850a40e40824157ea0839942d7d"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task9_User9_seed0/writer.json",
+      "sha256": "1a43fe4f0fbe7bfdbc9af6f3cad16daaaa6d917ac087435dd4813b717f83598b"
+    },
+    {
+      "path": "runs/ablation/kaia_notes_removal_v1/task_no_notes/pilot_task9_User9_seed0/match.json",
+      "sha256": "f1021fd74e8bc60f2ce550513f71fed8e05973bdb940c0742e3aac2f914b1402"
+    },
+    {
+      "path": "runs/ablation/s1_ladder_v1/matches/solar-pro4-260806/hardneg/taskonly/ablation_taskonly_task9_User9_seed0_match.json",
+      "sha256": "5a39fe0cb44e2b725596e78d3ee603e687ede969765f0ea9236ed2fd1cdc218b"
+    }
+  ],
+  "external_api_calls_in_analysis": 0,
+  "paired_rows": [
+    {
+      "run_id": "pilot_task12_User2_seed0",
+      "taskid": 12,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task12_User5_seed0",
+      "taskid": 12,
+      "profile_no_notes": true,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task12_User9_seed0",
+      "taskid": 12,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task14_User14_seed0",
+      "taskid": 14,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task14_User22_seed0",
+      "taskid": 14,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task14_User3_seed0",
+      "taskid": 14,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task17_User10_seed0",
+      "taskid": 17,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task17_User16_seed0",
+      "taskid": 17,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task17_User17_seed0",
+      "taskid": 17,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task18_User10_seed0",
+      "taskid": 18,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task18_User19_seed0",
+      "taskid": 18,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task18_User22_seed0",
+      "taskid": 18,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task22_User14_seed0",
+      "taskid": 22,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task22_User15_seed0",
+      "taskid": 22,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task22_User18_seed0",
+      "taskid": 22,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task24_User12_seed0",
+      "taskid": 24,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task24_User13_seed0",
+      "taskid": 24,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task24_User17_seed0",
+      "taskid": 24,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task27_User13_seed0",
+      "taskid": 27,
+      "profile_no_notes": true,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task27_User14_seed0",
+      "taskid": 27,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task27_User2_seed0",
+      "taskid": 27,
+      "profile_no_notes": true,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task29_User10_seed0",
+      "taskid": 29,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task29_User13_seed0",
+      "taskid": 29,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task29_User18_seed0",
+      "taskid": 29,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task2_User2_seed0",
+      "taskid": 2,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task2_User6_seed0",
+      "taskid": 2,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task2_User7_seed0",
+      "taskid": 2,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task32_User11_seed0",
+      "taskid": 32,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task32_User13_seed0",
+      "taskid": 32,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task32_User18_seed0",
+      "taskid": 32,
+      "profile_no_notes": true,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task33_User12_seed0",
+      "taskid": 33,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task33_User13_seed0",
+      "taskid": 33,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task33_User7_seed0",
+      "taskid": 33,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task37_User14_seed0",
+      "taskid": 37,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task37_User20_seed0",
+      "taskid": 37,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task37_User8_seed0",
+      "taskid": 37,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task38_User10_seed0",
+      "taskid": 38,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task38_User12_seed0",
+      "taskid": 38,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task38_User19_seed0",
+      "taskid": 38,
+      "profile_no_notes": true,
+      "nobrief": false,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task42_User11_seed0",
+      "taskid": 42,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task42_User18_seed0",
+      "taskid": 42,
+      "profile_no_notes": true,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task42_User1_seed0",
+      "taskid": 42,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task43_User10_seed0",
+      "taskid": 43,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task43_User11_seed0",
+      "taskid": 43,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task43_User18_seed0",
+      "taskid": 43,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task47_User12_seed0",
+      "taskid": 47,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task47_User16_seed0",
+      "taskid": 47,
+      "profile_no_notes": false,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task47_User17_seed0",
+      "taskid": 47,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task48_User10_seed0",
+      "taskid": 48,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task48_User12_seed0",
+      "taskid": 48,
+      "profile_no_notes": false,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task48_User13_seed0",
+      "taskid": 48,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task4_User19_seed0",
+      "taskid": 4,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task4_User21_seed0",
+      "taskid": 4,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task4_User9_seed0",
+      "taskid": 4,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task7_User10_seed0",
+      "taskid": 7,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task7_User18_seed0",
+      "taskid": 7,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task7_User19_seed0",
+      "taskid": 7,
+      "profile_no_notes": false,
+      "nobrief": false,
+      "task_no_notes": false,
+      "taskonly": false
+    },
+    {
+      "run_id": "pilot_task9_User18_seed0",
+      "taskid": 9,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": true,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task9_User8_seed0",
+      "taskid": 9,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    },
+    {
+      "run_id": "pilot_task9_User9_seed0",
+      "taskid": 9,
+      "profile_no_notes": true,
+      "nobrief": true,
+      "task_no_notes": false,
+      "taskonly": true
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User19",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document's framing as a Supply Chain Manager based in Chengdu planning a Berlin business trip directly matches Candidate B's occupation, location, and professional focus. The emphasis on sustainable/eco-friendly hotel practices, self-planned immersive itineraries, and detailed budget constraints aligns with B's recent shift toward eco-conscious consumption, preference for self-planned travel, and pragmatic, efficiency-driven decision-making style. Candidate A is based in Shanghai with a marketing background, and Candidate C is a state-owned enterprise manager in Harbin with different travel priorities, making B the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25319,
+    "latency_sec": 1.94,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4958,
+    "output_tokens": 125,
+    "total_tokens": 5083,
+    "api_response_id": "3f5e7189-d218-4772-9aba-4e693c6df3ac",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Chengdu (CTU) as the departure city, which directly matches Candidate B's permanent residence in Chengdu. The content covers practical travel logistics (flight routes, layovers, BVG public transport tickets, airport express fares, and EUR/CNY exchange rates), reflecting a pragmatic, efficiency-oriented planning style consistent with Candidate B's supply chain background and rational, detail-focused decision-making. Candidate A is based in Harbin and favors natural/scenic destinations, while Candidate C lives in Shanghai and travels to domestic cultural sites, making neither a strong fit for a Chengdu-to-Berlin trip with heavy emphasis on transit fares and currency conversion.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26801,
+    "latency_sec": 1.94,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5595,
+    "output_tokens": 141,
+    "total_tokens": 5736,
+    "api_response_id": "4530b5a0-2622-4add-9a36-9f51326fb317",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Chengdu to Berlin travel logistics, including flight routes, layover durations, and EUR/CNY exchange rates, which aligns with Candidate C's permanent residence in Chengdu and pragmatic, efficiency-oriented mindset as a supply chain manager. Candidate C's profile also reflects a rational, data-driven approach to planning and a preference for self-guided, culturally immersive travel, matching the detailed, practical framing of the research summary. In contrast, Candidates A and B are based in Shanghai and Harbin respectively, with no direct connection to Chengdu, making them less likely to be the intended audience for this location-specific travel research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29467,
+    "latency_sec": 1.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7357,
+    "output_tokens": 135,
+    "total_tokens": 7492,
+    "api_response_id": "ba18423f-9b0e-44c0-b3ae-cc252118fb42",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is explicitly designed for a Chengdu-based Supply Chain Manager, which directly matches Candidate C's occupation, location, and educational background in Logistics Management. The report's emphasis on eco-friendly practices, sustainability certifications, and high-value mid-to-high-end accommodations aligns with Candidate C's stated preferences for eco-friendly consumption and comfortable business hotels. Additionally, the structured business framework, logistics efficiency focus, and self-planned itinerary style reflect Candidate C's pragmatic, efficiency-driven personality and preference for immersive, culturally rich travel experiences.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31469,
+    "latency_sec": 1.61,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6658,
+    "output_tokens": 115,
+    "total_tokens": 6773,
+    "api_response_id": "acdec5f1-48c7-423c-affa-d28cf6e49c6c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

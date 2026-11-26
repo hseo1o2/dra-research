@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task37_User20_seed0",
+    "stage": "write",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document is a detailed renovation guide for an 80㎡ two-bedroom apartment with a ¥150,000 budget, emphasizing open-plan kitchen design, eco-friendly materials (ENF/MDI standards), and Japandi/Scandinavian aesthetics. Candidate B (Guo Yuan, café owner) best matches this perspective: her professional focus on café design, sustainability, and aesthetic curation aligns with the document's emphasis on material quality, eco-standards, and warm design language. Her profile as a single mother with pets also fits the practical family-oriented renovation needs. Candidates A and C are single creatives in smaller apartments without the family/kitchen-centric focus that dominates this report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6200,
+    "output_tokens": 154,
+    "total_tokens": 6354,
+    "api_response_id": "c5c3123e-77c5-45c7-9964-f433f8ddfe86",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

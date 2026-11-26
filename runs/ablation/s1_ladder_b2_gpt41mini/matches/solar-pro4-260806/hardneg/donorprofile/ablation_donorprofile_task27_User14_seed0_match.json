@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task27_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document explicitly targets a female café owner in Shanghai aged 30-35 planning an indie pop/folk album, which directly matches Candidate C's profile (Guo Yuan: female, 30-35, café owner, Shanghai resident). The report's emphasis on combining visual art (illustration covers, Spotify Canvas) with music, budget-conscious equipment recommendations, and multi-platform promotion (Xiaohongshu, Instagram, Bilibili) aligns with Candidate C's artistic sensibility, café business context, and social media habits. The other candidates (freelance illustrator in Shanghai, freelance writer in Beijing) do not match the café owner identity or the specific demographic and occupational framing of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27174,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7520,
+    "output_tokens": 156,
+    "total_tokens": 7676,
+    "api_response_id": "aba173b7-5e80-4b24-bec5-2e06784be51a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task47_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User17",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed, evidence-based exercise plan for a 5-year-old girl, citing WHO, AAP, and ACSM guidelines, with structured weekly schedules and family participation activities. Candidate B (Zhang Yu) is the best match: he is a 30-35-year-old male entrepreneur with a 5-year-old daughter, lives in Haidian, Beijing, and demonstrates a data-driven, research-oriented approach to parenting and health. His profile aligns with the document's emphasis on structured activity, family bonding, and evidence-based guidelines, while his tech-savvy, efficiency-focused lifestyle matches the systematic presentation of the plan. Candidates A and C have children who are older (high school/college and middle school respectively), making a 5-year-old exercise plan less relevant to their current parenting stage.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31410,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6294,
+    "output_tokens": 184,
+    "total_tokens": 6478,
+    "api_response_id": "96e8fbca-46b9-431d-a475-5b973ddac2ad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

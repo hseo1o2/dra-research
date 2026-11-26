@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a retirement planning report explicitly designed for \"Liu Lu\" (25-30 years old, female, data analyst, living in Shanghai, conservative risk preference). Candidate B matches all these core attributes exactly: name (Liu Lu), age (25-30), gender (female), occupation (data analyst), location (Shanghai), and exhibits analytical, detail-oriented behavior consistent with the report's structured, data-driven approach to financial planning. Candidates A and C differ in name, occupation, and location, making them poor matches.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26760,
+    "latency_sec": 1.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7740,
+    "output_tokens": 130,
+    "total_tokens": 7870,
+    "api_response_id": "ac80b487-81fe-478d-b48e-be727464c701",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

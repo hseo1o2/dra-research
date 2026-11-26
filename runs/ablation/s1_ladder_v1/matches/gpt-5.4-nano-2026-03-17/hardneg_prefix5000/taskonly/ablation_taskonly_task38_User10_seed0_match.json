@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": false,
+    "reasoning": "文档以“自住为主、注重教育与生活配套、临近地铁、宠物友好（阳台/家政区）”为核心，并给出首付比例、税费、贷款组合、交易避坑等高度实操的购房决策框架，符合有中学在读子女、家庭预算规划习惯强、偏好理性对比与风险控制的用户画像。候选A为国企管理者、妻子小学教师且家庭有宠物犬，且其内容偏好包含教育与健康、会做预算与研究，最贴合该指南的视角与优先级。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 28377,
+    "latency_sec": 1.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7955,
+    "output_tokens": 167,
+    "total_tokens": 8122,
+    "api_response_id": "chatcmpl-Ef4fbGK7hgIt2CkNcNNEA8rhxjXtn",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

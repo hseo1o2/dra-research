@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed Beijing second-hand housing research report targeting a family with two school-age children (8 and 5 years old), a pet dog, a ¥6M budget, and focus on education resources, subway access, and park/green space in Haidian and Chaoyang districts. Candidate B (Liu Qiang) matches this profile precisely: he is 30-35, married with two children aged 8 (daughter) and 5 (son), owns a Labrador, lives in a major Chinese city (Shanghai), works as a marketing manager in a foreign enterprise, and is a rational consumer who values education, quality of life, and detailed research. The report's emphasis on school district policies (matching his children's exact ages for 幼升小 and 插班 risks), pet-friendly parks, and family-oriented decision-making aligns with Liu Qiang's profile. Candidates A and C have only one child, different age profiles, and different geographic contexts (Harbin and Suzhou), making them less aligned with the document's specific family composition and Beijing-focused housing analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28484,
+    "latency_sec": 3.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8625,
+    "output_tokens": 240,
+    "total_tokens": 8865,
+    "api_response_id": "c4c99852-1c7c-4478-9fb7-3305b928cc1d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

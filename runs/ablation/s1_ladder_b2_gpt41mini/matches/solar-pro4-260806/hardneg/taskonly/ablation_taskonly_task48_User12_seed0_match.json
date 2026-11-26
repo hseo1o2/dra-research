@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured six-month art education plan for a 5-year-old, emphasizing developmental milestones, pedagogical frameworks, and family interaction strategies. Candidate A (Liu Qiang) is a marketing manager with an MBA, married to a primary school teacher, and has a 5-year-old son and an 8-year-old daughter who enjoys painting and dancing. His profile shows a pragmatic, detail-oriented, planning-oriented personality, high investment in children's education, and a preference for in-depth, well-organized content. The report's systematic curriculum design, integration of Eastern and Western artistic influences (e.g., Wu Guanzhong, Qi Baishi alongside Monet and Matisse), and focus on family-based educational planning align closely with Liu Qiang's background, values, and content preferences. Candidates B and C have different family structures (B's daughter is 5 but he is an AI entrepreneur with a tech-focused profile; C has a middle-school son and no 5-year-old child), making A the strongest match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32527,
+    "latency_sec": 3.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6416,
+    "output_tokens": 219,
+    "total_tokens": 6635,
+    "api_response_id": "f808279a-1a40-4c16-9360-ac069ad9326a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

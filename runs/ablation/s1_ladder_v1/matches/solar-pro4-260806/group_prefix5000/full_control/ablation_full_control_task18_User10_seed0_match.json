@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is explicitly framed for a 'Business Manager / Marketing Executive' on a dual-purpose business-leisure trip, which directly matches Candidate B's profile as a Marketing Department Manager in a foreign enterprise. The content's emphasis on premium flight options, central Berlin business hotels, balancing corporate engagements with cultural exploration and culinary experiences, and the ¥30,000 RMB budget aligns with B's pragmatic yet quality-conscious, internationally-oriented professional lifestyle. Candidate A is a manufacturing technical director with no marketing/business travel framing, and Candidate C is a supply chain manager who prefers domestic/regional travel and has reduced international travel frequency, making B the clear best match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28271,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5855,
+    "output_tokens": 145,
+    "total_tokens": 6000,
+    "api_response_id": "31fa6632-0b0d-42ca-b9b4-50799658f379",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal research brief from a recently resigned Data Analyst in Shanghai seeking detailed analysis of non-compete clauses under Chinese Labor Contract Law. Candidate C matches this exactly: she is a 25-30 year old female Data Analyst working at a Shanghai internet company, with a Statistics background from Shanghai University of Finance and Economics. Her profile reflects the analytical, detail-oriented mindset and independent decision-making style that would drive someone to commission such a thorough legal research brief. Candidates A and B have completely different occupations (SOE manager and marketing manager), locations (Harbin and Shanghai but different professional contexts), and would not be the target audience for this specific employment law analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24426,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4764,
+    "output_tokens": 147,
+    "total_tokens": 4911,
+    "api_response_id": "86b99483-5b49-4673-988b-b99dba9cd8ea",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document focuses on PRC Labor Contract Law Articles 23/24, SPC Judicial Interpretations, and Shanghai court precedents regarding non-compete clauses, compensation, and trade secrets—all highly relevant to a data analyst in Shanghai concerned about employment contract terms and confidentiality obligations. Candidate A (Liu Lu) is a 25-30 year old data analyst working at an internet company in Shanghai, making her the most likely audience for this legal research on employee non-compete rights. Candidates B and C are managers in different industries and locations (marketing manager in Pudong, SOE manager in Harbin) with less direct relevance to the specific legal issues and Shanghai court focus of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25367,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5395,
+    "output_tokens": 149,
+    "total_tokens": 5544,
+    "api_response_id": "895fcb85-f9fe-4148-a3a6-92f791ff09ad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document excerpt is empty, but based on the task framing of a research report on marketing/business topics, Candidate A (Marketing Department Manager with MBA, focus on market trends, case studies, and business management content) is the most likely intended audience. His professional background in marketing, preference for in-depth business analysis, and habit of collecting market analysis reports align with the expected content priorities of a business research report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22756,
+    "latency_sec": 1.37,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4465,
+    "output_tokens": 96,
+    "total_tokens": 4561,
+    "api_response_id": "24e6e756-a137-4db4-8d2a-c3d8dd54b12c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically focused on non-compete agreements for data analysts in Shanghai's tech sector, detailing substantive review standards, compensation obligations, and termination procedures. Candidate B is a data analyst at a well-known internet company in Shanghai, making her the direct target audience for this employment law guidance. The document's emphasis on distinguishing between general and core data analyst roles, along with practical legal strategies for protecting one's rights, aligns with Candidate B's professional context and career development concerns. Candidates A and C have unrelated occupations (marketing manager and SOE manager) and would not be the primary audience for this specialized legal analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6032,
+    "output_tokens": 138,
+    "total_tokens": 6170,
+    "api_response_id": "094764f2-0c2d-4a9a-a140-fc0343f44c8b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

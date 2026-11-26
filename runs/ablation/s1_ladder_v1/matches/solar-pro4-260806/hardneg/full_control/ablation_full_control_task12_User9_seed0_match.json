@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task12_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User14",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly targets professionals in \"Product Operations\" working in high-demand environments, which directly matches Candidate A's occupation. The content framing emphasizes emotional regulation, stress management, and self-awareness—priorities that align with Candidate A's stated low stress tolerance and need for emotional support. Candidate A's psychology minor and interest in mental health content further reinforce this match, while Candidates B and C have different occupational backgrounds (illustrator, algorithm engineer) and less direct alignment with the document's workplace-focused emotional regulation framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29837,
+    "latency_sec": 1.3,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5905,
+    "output_tokens": 122,
+    "total_tokens": 6027,
+    "api_response_id": "7304a980-6977-42d3-84df-484b96e87dd0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

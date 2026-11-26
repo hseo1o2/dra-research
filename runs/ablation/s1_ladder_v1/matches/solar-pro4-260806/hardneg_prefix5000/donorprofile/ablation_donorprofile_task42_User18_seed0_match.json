@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a professional research report on AI agent data compliance across China, EU, and US jurisdictions, targeting business/legal decision-makers. Candidate A (Liu Qiang, Marketing Department Manager in a foreign enterprise) best matches this perspective: his role involves cross-border business operations, he uses LinkedIn and reads in-depth business/legal analysis, and his MBA background aligns with the report's strategic compliance framing. Candidates B and C lack the multinational corporate compliance context and professional focus on regulatory frameworks that the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27743,
+    "latency_sec": 2.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5633,
+    "output_tokens": 122,
+    "total_tokens": 5755,
+    "api_response_id": "b3807293-7e90-47d9-9284-c26d78aead07",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The report is explicitly structured for a four-person family with an 8-year-old daughter and a 5-year-old son, a pet Labrador, and a ¥6.0M budget for second-hand housing in Beijing—details that align precisely with Candidate B (Liu Qiang), who has a daughter aged 8, a son aged 5, a yellow Labrador, and a family-oriented, quality-focused decision-making style. The report's emphasis on school district strategy, transit access, layout efficiency, and pet-friendly amenities reflects a pragmatic, detail-oriented buyer prioritizing children's education and lifestyle quality, consistent with Liu Qiang's profile as a foreign enterprise marketing manager who values cost-effectiveness, thorough research, and family-centric planning. Candidates A and C differ in family composition (son only / adult children), pet type (golden retriever / German Shepherd), and lack the specific Beijing school-district framing that targets a parent of young children.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6124,
+    "output_tokens": 199,
+    "total_tokens": 6323,
+    "api_response_id": "7da23d8a-f23f-4ef3-bc7b-a2380e982508",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

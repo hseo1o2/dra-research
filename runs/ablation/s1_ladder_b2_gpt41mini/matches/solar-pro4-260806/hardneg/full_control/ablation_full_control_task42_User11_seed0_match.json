@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The report is a strategic compliance and risk management document for a Beijing-based startup launching a global AI Agent application, requiring cross-border data transfer expertise, legal/regulatory analysis (PIPL, GDPR, CCPA/CPRA), and operational planning within a budget. Candidate C (Liu Qiang), as a Marketing Department Manager in a foreign enterprise with an MBA from Shanghai Jiao Tong University, combines Eastern and Western management thinking, works with international business contexts, and focuses on strategic planning, compliance-aware decision-making, and multi-stakeholder coordination. His profile aligns with the report's framing: a manager-level perspective that balances legal compliance, operational feasibility, budget constraints, and global market considerations. Candidates A (data analyst) and B (algorithm engineer) are more technically focused and lack the managerial, cross-jurisdictional business compliance perspective that the report's audience would require.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6270,
+    "output_tokens": 187,
+    "total_tokens": 6457,
+    "api_response_id": "fe99dd55-a889-46c3-99d2-eac572f26c20",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

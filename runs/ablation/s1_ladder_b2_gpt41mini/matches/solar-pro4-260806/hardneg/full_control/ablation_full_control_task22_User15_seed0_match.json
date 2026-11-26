@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a \"26-30-year-old freelance writer in Beijing\" with variable income, no debt, low risk tolerance, and interest in ESG/sustainable investments. Candidate C (Qiu Wen) matches this exactly: she is a 26-30-year-old freelance writer living in Beijing's Chaoyang District, with a minimalist studio apartment, and her profile shows eco-friendly consumption habits, interest in environmental protection content, and a rational, detail-oriented approach to finances. The document's focus on flexible percentage-based allocation for irregular income, supplemental medical insurance (including Beijing's Puhui Jiankangbao), and ESG-focused pension funds aligns with the freelance writer's need for income volatility management and sustainable investment preferences. Candidates A and B do not match: A is a copywriter in Shanghai with stable employment, and B is a data analyst in Shanghai with a different occupational profile and risk profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30176,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5936,
+    "output_tokens": 207,
+    "total_tokens": 6143,
+    "api_response_id": "7cff2ee9-bc20-4c53-8858-55470327d1cd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

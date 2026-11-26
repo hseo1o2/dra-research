@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, customized multi-generational family travel plan targeting a household with an 8-year-old daughter and a 5-year-old son, which exactly matches Candidate A's children's ages and interests (painting/handcrafts for the daughter, building toys for the son). Candidate A is a pragmatic, detail-oriented manager who values quality, cost-effectiveness, and thorough planning for family trips, aligning with the report's structured analysis of destinations, accessibility, age-segmented activities, and hotel recommendations. Candidates B and C have different family structures (a teenage son or adult children) and do not match the specific child-focused, multi-generational vacation framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 1.64,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7629,
+    "output_tokens": 154,
+    "total_tokens": 7783,
+    "api_response_id": "65bc5471-0b07-43b5-bd90-b5c5e633e311",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

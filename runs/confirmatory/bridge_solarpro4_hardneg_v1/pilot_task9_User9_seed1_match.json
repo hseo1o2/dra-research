@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User9",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as 'Zhao Li,' a Product Operations specialist in Beijing with a background in New Media Communication and Psychology, which directly matches Candidate B's profile. The research brief's focus on skill gap analysis for transitioning into an AI PM role, hands-on practice projects using low-code/no-code tools, and networking strategies aligns with Candidate B's career stage (22-25, early-career professional seeking advancement) and her user behavior analysis background. Candidate A is an established AI entrepreneur with a technical background, and Candidate C is an algorithm engineer in Hangzhou—neither matches the stated identity, career goals, or geographic context of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25720,
+    "latency_sec": 2.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5063,
+    "output_tokens": 145,
+    "total_tokens": 5208,
+    "api_response_id": "80da01db-bc5a-4b67-9c8b-7613265b4f73",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User11",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document focuses on AI product management frameworks, PRD templates, hallucination mitigation, and Beijing-based AI startup hiring trends (Zhipu, Moonshot, ByteDance). Candidate A is an AI company entrepreneur based in Beijing's Haidian District with a technical background, active in startup ecosystems, and deeply engaged with AI industry trends and talent markets. This aligns closely with the document's emphasis on AI PM skills, responsible AI thinking, and the Beijing AI startup landscape. Candidates B (algorithm engineer in Hangzhou) and C (product operations with creative/content focus) lack the entrepreneurial AI product leadership perspective and Beijing startup ecosystem connection that the document's content priorities reflect.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26954,
+    "latency_sec": 3.34,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5496,
+    "output_tokens": 146,
+    "total_tokens": 5642,
+    "api_response_id": "300b0554-17d6-4c61-9b06-f909fbade046",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User12",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a skill gap analysis and transition framework specifically targeting professionals moving from Product Operations, New Media Communication, and User Psychology into AI Product Management. Candidate A (Li Zhuo) is an Algorithm Engineer with a strong technical background in AI and Computer Science, who actively engages with technical content on GitHub and Zhihu, and has content preferences focused on AI applications in social fields. This aligns with the document's technical depth (RAG architecture, evaluation metrics, fine-tuning concepts) and its audience of technically-minded professionals seeking to bridge into AI PM roles. Candidate B is an AI entrepreneur who likely already possesses this knowledge, while Candidate C is a Product Operations professional with a Communication/Psychology background but less technical depth, making A the best match for this technically rigorous transition guide.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29504,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5977,
+    "output_tokens": 167,
+    "total_tokens": 6144,
+    "api_response_id": "6097da17-d195-484d-9c0c-eef216cadbdf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is a career transition plan from Product Operations, New Media Communication, and User Psychology into AI Product Management, which directly mirrors Candidate A's background (Product Operations, Advertising/New Media, Psychology minor, user behavior analysis). The report's framing emphasizes transferable strengths like workflow optimization, audience engagement, and qualitative research, and addresses skill gaps such as prompt engineering and AI UX—topics that align with A's creative, communication-oriented profile rather than the engineering-heavy focus of B or the entrepreneurial/technical leadership of C. The document's practical, bridge-oriented approach suits a mid-career transitioner like A rather than an established AI practitioner.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31506,
+    "latency_sec": 1.97,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6134,
+    "output_tokens": 140,
+    "total_tokens": 6274,
+    "api_response_id": "7781822f-73d2-477b-a649-fbec4ae9f8af",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

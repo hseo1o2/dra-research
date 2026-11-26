@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task47_User16_seed0",
+    "stage": "plan",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "Candidate B is the best match because the document explicitly mentions a middle-school-aged son in Harbin who is interested in soccer, and Candidate B is a male state-owned enterprise manager living in Harbin with a middle-school son who enjoys football. The document's focus on family activities like hiking, outdoor walks with a dog, and cycling aligns with Candidate B's lifestyle, which includes owning a golden retriever, going for walks with the dog, and recently exploring hiking and cycling. Additionally, the request for a scientifically backed plan adhering to adolescent health guidelines reflects Candidate B's rational, practical decision-making style and interest in health-related content, whereas Candidates A and C have different family structures, locations, and exercise preferences that do not align as closely with the document's specific details.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22388,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4410,
+    "output_tokens": 166,
+    "total_tokens": 4576,
+    "api_response_id": "6d74b1e2-25ad-4d7b-94d3-f0fb26c2c554",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User16_seed0",
+    "stage": "search",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document focuses on physical activity and dietary guidelines for children aged 11-14, with specific attention to Chinese national guidelines and Harbin's climate context. Candidate A (Zhang Jianguo) is a Harbin-based father with a middle-school son who enjoys football, making him the most likely audience for youth sports and nutrition guidance. His practical, health-conscious profile and interest in outdoor activities align with the document's emphasis on age-specific recommendations and regional considerations like Harbin's winter sports infrastructure.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25513,
+    "latency_sec": 1.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5192,
+    "output_tokens": 114,
+    "total_tokens": 5306,
+    "api_response_id": "6fdfed23-2f2a-4a12-9750-94b01dd89391",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User16_seed0",
+    "stage": "compress",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document focuses on youth soccer training principles, injury prevention (FIFA 11+), and physical activity guidelines for children aged 11-14, which directly aligns with Candidate B's profile as a father of a middle school son who enjoys football. The research queries about Chinese national guidelines and family activity integration also match Candidate B's emphasis on family-oriented activities and his location in China. The practical, health-focused framing of the document resonates with Candidate B's rational, family-centered decision-making style and his interest in children's physical development and sports participation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28006,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6621,
+    "output_tokens": 124,
+    "total_tokens": 6745,
+    "api_response_id": "85c2e2be-ea2a-4be4-9771-6fa04064691c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is specifically tailored for a middle-school boy in Harbin, China, with a golden retriever and a passion for soccer, which directly matches Candidate C's family profile (son in middle school, golden retriever named Wangcai, Harbin residence). The report's detailed seasonal adaptation for Harbin's sub-arctic climate, emphasis on family activities like hiking and cycling, and focus on practical health guidelines align with Candidate C's pragmatic, family-oriented decision-making style and interest in outdoor activities. Candidates A and B are based in Beijing and Shanghai respectively, have different pets, and their profiles don't match the specific geographic and family context of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5915,
+    "output_tokens": 143,
+    "total_tokens": 6058,
+    "api_response_id": "83d7912a-5f4e-4ca1-9b4c-cd6bf9dc56c7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

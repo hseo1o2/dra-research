@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a detailed legal compliance guide covering PIPL, GDPR, and CCPA/CPRA with precise statutory citations and consent architecture analysis, which directly aligns with Candidate A's profile as a law student focused on legal frameworks, regulatory analysis, and case studies. Candidates B and C are technical/engineering profiles whose primary interests center on AI algorithms, manufacturing, and practical implementation rather than the multi-jurisdictional legal compliance framing that dominates this report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28147,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5469,
+    "output_tokens": 103,
+    "total_tokens": 5572,
+    "api_response_id": "7cb42dec-07a2-4db5-8fbe-98cbe4f678e1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

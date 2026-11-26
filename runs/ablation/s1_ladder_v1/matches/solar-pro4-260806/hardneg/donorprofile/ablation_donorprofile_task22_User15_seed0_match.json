@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a highly structured, data-driven financial planning report with specific figures, product comparisons, and lifecycle-based asset allocation strategies. Candidate B (Liu Lu), a data analyst with a statistics background, values rational decision-making, detailed research, and long-term planning—aligning closely with the report's analytical framing, quantitative emphasis, and systematic approach to risk management and wealth accumulation. The other candidates (A and C) are more creatively or culturally oriented, with less focus on structured financial planning and data-backed decision-making.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30176,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9702,
+    "output_tokens": 117,
+    "total_tokens": 9819,
+    "api_response_id": "bbe50ff9-f8ba-482e-89bb-0f39df2b4bd7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

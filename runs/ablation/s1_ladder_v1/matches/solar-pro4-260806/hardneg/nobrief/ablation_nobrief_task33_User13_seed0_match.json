@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task33_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The report explicitly names the pets 'Beibei' (Ragdoll), 'Doudou' (Orange Tabby), and 'Coco' (Corgi), which exactly matches Candidate B's pet roster. The document's framing around multi-pet household dynamics, dog-proofing, and café-relevant pet care aligns with B's identity as a café owner who uses pets as a customer attraction. B's consumption preferences for eco-friendly, design-conscious, and sustainable products also mirror the report's emphasis on material safety, eco-friendliness, and long-term value.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30124,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6245,
+    "output_tokens": 128,
+    "total_tokens": 6373,
+    "api_response_id": "c897f444-6cd3-42a0-a2a0-b4ce41000ec9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

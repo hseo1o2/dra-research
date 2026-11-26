@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task32_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on optimizing a modern 89㎡ apartment for a family-oriented, budget-conscious household with children and pets. It emphasizes practical, cost-effective solutions for furniture, appliances, and decor that balance functionality, warmth, and smart home integration. Candidate A, as a married father with two children and a pet, aligns with the document's family-centric priorities (e.g., child-friendly furniture, pet-friendly fabrics, budget allocation for family spaces). The document's emphasis on cost-effectiveness, durability, and smart home features (e.g., Xiaomi/MIJIA integration) also matches Candidate A's pragmatic, quality-focused consumption style and his role as a household decision-maker. Candidates B and C, both single professionals, lack the family/pet dynamics and budget constraints central to the document's framing.",
+    "model": "solar-pro",
+    "prompt_chars": 30141,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 11253,
+    "output_tokens": 185,
+    "total_tokens": 11438,
+    "api_response_id": "567dc074-bc14-4b9e-abe7-b87293761917",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

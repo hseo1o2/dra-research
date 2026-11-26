@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a legal analysis focused on post-employment non-compete obligations under PRC labor law, with particular emphasis on Shanghai judicial practice and the distinction between trade secrets and general professional skills. Candidate A (Liu Qiang) is a Marketing Department Manager at a foreign enterprise in Shanghai, making him directly relevant to the document's focus on senior management roles, Shanghai courts, and the practical enforceability of non-compete clauses. The document's framing around protecting legitimate business interests, geographic scope limitations, and compensation obligations aligns with the concerns of a mid-to-senior level manager in a foreign enterprise operating in Shanghai's competitive business environment. Candidates B and C are data analysts and algorithm engineers respectively, whose roles would more likely fall under the 'general professional skills' category that the document explicitly states does not automatically qualify for non-compete protection, making them less likely intended audiences for this legal analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 2.25,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5503,
+    "output_tokens": 186,
+    "total_tokens": 5689,
+    "api_response_id": "8ea5ff7a-0fb0-4829-a43c-c781e66ff526",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

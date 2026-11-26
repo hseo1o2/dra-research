@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive 30-year retirement security plan focused on China's insurance regulatory environment, tax optimization (Pillar 3 Individual Pension), and long-term care services, with specific references to Shanghai LTCI and Chinese tax brackets. Candidate A (Liu Qiang) is the best match because: (1) He is 30-35 years old with a family, making a 30-year retirement plan immediately relevant to his life stage; (2) His pragmatic, detail-oriented personality and MBA background align with the document's analytical, data-driven approach to financial planning; (3) His Shanghai residence (Pudong) and family-oriented values match the document's focus on local insurance products and care services for aging parents; (4) His rational, long-term decision-making style and emphasis on quality/cost-effectiveness mirror the document's strategic framework of balancing guaranteed income, health protection, and care services. Candidates B and C are single, younger, and more focused on short-term investment/tech interests rather than comprehensive multi-decade retirement planning with family considerations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.45,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6261,
+    "output_tokens": 237,
+    "total_tokens": 6498,
+    "api_response_id": "6a6d80ee-a366-4431-815b-bccfd5e131b9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

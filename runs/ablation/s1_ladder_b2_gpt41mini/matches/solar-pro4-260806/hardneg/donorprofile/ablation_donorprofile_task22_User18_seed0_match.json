@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive retirement planning report tailored for a 28-32-year-old male in Shanghai with a conservative risk preference, focusing on long-term financial security, medical coverage, and elder care. Candidate A (Liu Qiang) best matches this profile: he is a 30-35-year-old male living in Shanghai's Pudong area, married with children, and has aging parents in Suzhou—aligning with the report's emphasis on family-oriented medical and long-term care planning. His pragmatic, detail-oriented personality and preference for in-depth analysis suit the report's structured, data-driven approach. In contrast, Candidate B is a single investment manager with a more aggressive financial focus, and Candidate C is a single female data analyst with different life-stage priorities, making them less aligned with the report's family-centric, conservative retirement planning framework.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26904,
+    "latency_sec": 2.51,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7835,
+    "output_tokens": 185,
+    "total_tokens": 8020,
+    "api_response_id": "828ba8de-0ca0-4ae5-86e6-e45792bfd5f2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

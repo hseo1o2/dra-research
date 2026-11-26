@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User18",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a research planning brief requesting detailed compliance guidance for launching a global AI Agent application, covering GDPR, CCPA/CPRA, and China's PIPL, with specific infrastructure details (Beijing-based, servers in China/Singapore) and a budget of RMB 1 million. Candidate C (Zhang Yu) is an AI company entrepreneur based in Haidian, Beijing, with a Master's in Computer Science from Tsinghua University, who founded his own AI company after working as a technical lead. His profile directly matches the document's context: he operates an AI startup, deals with cross-border data compliance for global markets (China, EU, U.S.), and has the technical and entrepreneurial background to request such specialized legal and compliance research. The document's focus on AI Agent applications, data types (location, chat logs, usage behavior), and compliance frameworks aligns perfectly with an AI entrepreneur's priorities, whereas Candidates A (café owner) and B (data analyst) lack the relevant entrepreneurial and AI-specific context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24957,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4870,
+    "output_tokens": 225,
+    "total_tokens": 5095,
+    "api_response_id": "4e44986f-2b53-4c91-be92-377caaffdf8e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document focuses on AI regulatory compliance (PIPL, EU AI Act, generative AI interim measures) and cross-border data transfer requirements, which aligns directly with Candidate A's profile as an AI company entrepreneur who needs to navigate these regulations for their business. Candidate A's technical background, startup context, and focus on AI industry trends make them the most likely audience for this compliance-focused content, whereas Candidates B and C have no relevant professional connection to AI regulation or data protection law.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27298,
+    "latency_sec": 1.34,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5390,
+    "output_tokens": 115,
+    "total_tokens": 5505,
+    "api_response_id": "76e9bab5-bfb1-4a1a-87cc-4ed597a62b91",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User18",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a highly technical, compliance-focused research summary on China's AI and data regulations (PIPL, CAC, TC260), featuring precise legal citations, search query logs, and structured regulatory analysis. This aligns with Candidate A, an AI company entrepreneur with a strong technical background (Tsinghua CS master's, published papers, prior tech lead) who would need to understand regulatory requirements for deploying AI agents handling sensitive data. The document's framing—mapping legal obligations to specific AI service components (location data, chat logs, algorithm filing, security assessments)—reflects an entrepreneur's practical need to ensure compliance for a product launch, not an analyst's general interest (B) or a café owner's lifestyle/creative focus (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29791,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5928,
+    "output_tokens": 164,
+    "total_tokens": 6092,
+    "api_response_id": "e6f07e4b-e688-4dc6-aa72-2d5bc46ed63a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a technical compliance strategy for a Beijing-headquartered AI company operating across China, EU, and U.S., with specific infrastructure details (20-person team, dual servers in China/Singapore, RMB 1M budget). Candidate A (Zhang Yu) is an AI company entrepreneur based in Haidian, Beijing, with a technical background from Tsinghua, matching the document's perspective, location, and business context perfectly. The document's focus on multi-jurisdictional compliance, algorithm filing, and technical architecture aligns with an AI founder's operational priorities, whereas Candidates B (café owner) and C (data analyst) lack the relevant business context and technical leadership role.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31793,
+    "latency_sec": 1.97,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6286,
+    "output_tokens": 153,
+    "total_tokens": 6439,
+    "api_response_id": "a35f901e-37ca-4ad5-9231-251d9c196971",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

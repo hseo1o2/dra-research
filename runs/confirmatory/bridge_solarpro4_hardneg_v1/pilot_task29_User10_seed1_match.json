@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task29_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a comprehensive business plan request for launching a healthy fast-food venture in Shanghai's CBD/office areas, requiring market analysis, financial modeling, and operational planning. Candidate A (Liu Qiang) best matches this perspective: he is a marketing manager with an MBA from Shanghai Jiao Tong University, has strong business planning and data-analysis skills, lives in Shanghai's Pudong New Area (aligning with the CBD/office cluster location focus), and demonstrates pragmatic, detail-oriented decision-making with a focus on cost-effectiveness and strategic planning. His professional background in marketing and management, combined with his Shanghai-based residence and business-oriented mindset, makes him the most likely user to produce such a detailed, data-backed business plan for a healthy F&B startup targeting white-collar workers and fitness enthusiasts.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24813,
+    "latency_sec": 2.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4851,
+    "output_tokens": 178,
+    "total_tokens": 5029,
+    "api_response_id": "da1f8e2b-9e18-4bd3-a1db-16d31321a8c0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task29_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document focuses on the Chinese light meal market with detailed data on market size, competitive landscape, pricing (40-60 RMB), and consumer demographics in tier-1 cities like Shanghai. Candidate A (Liu Lu) is a data analyst in Shanghai who values healthy eating, low-calorie high-protein meals, and rational consumption with detailed research—aligning closely with the document's data-driven framing and health-conscious light meal trends. Candidates B and C are less aligned: B is a marketing manager focused on family and management content, while C is a supply chain manager in Chengdu with different geographic and content priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24539,
+    "latency_sec": 3.13,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5951,
+    "output_tokens": 136,
+    "total_tokens": 6087,
+    "api_response_id": "338bd8a6-a02b-4a09-a114-15474640b297",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task29_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a data-driven market analysis focused on the Chinese light meal (轻食) industry, with detailed consumer profiles, pricing bands, and competitive positioning—topics that align closely with Candidate A's interests in healthy eating, data analysis, and business research. Candidate A's profile as a data analyst in Shanghai who actively researches and compares products, follows industry trends, and is personally interested in low-calorie, high-protein meals matches the document's analytical framing and Tier-1 city focus. Candidates B and C, while professional, have different primary interests (supply chain/manufacturing for B, marketing/foreign enterprise for C) and less direct alignment with the specific consumer behavior and market gap analysis presented.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28635,
+    "latency_sec": 2.4,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6331,
+    "output_tokens": 153,
+    "total_tokens": 6484,
+    "api_response_id": "f560e2eb-15a0-4e7a-ba16-6890f6ea6e6c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task29_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a business plan for a health-focused fast-casual restaurant targeting CBD white-collar workers and fitness enthusiasts in Shanghai, with heavy emphasis on nutritional metrics, low-calorie/high-protein meal design, and data-driven operational planning. Candidate C (Liu Lu) is a 25-30-year-old female data analyst living in Shanghai who prioritizes healthy eating, low-calorie/high-protein meals, fitness, and data-driven decision-making—aligning closely with the document's target audience and analytical framing. Her profile reflects the same health-conscious, efficiency-oriented, and quantitatively-minded perspective that permeates the report's market analysis, nutritional standards, and operational metrics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30637,
+    "latency_sec": 9.51,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8955,
+    "output_tokens": 146,
+    "total_tokens": 9101,
+    "api_response_id": "5c6a3d6b-ae72-46a1-8ada-f5e18410607a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

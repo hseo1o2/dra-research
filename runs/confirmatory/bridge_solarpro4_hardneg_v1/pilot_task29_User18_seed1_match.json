@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task29_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven business plan request for a healthy fast-food venture in Shanghai, emphasizing market research, financial modeling, and operational metrics. Candidate A (Liu Lu) is a data analyst in Shanghai with a statistics background, a strong interest in healthy eating and fitness, and a rational, research-oriented decision-making style—aligning closely with the document's analytical framing, Shanghai focus, and health-conscious business concept. Candidates B and C are less aligned: B is a marketing manager with a family focus and different dietary preferences, while C is a freelance writer based in Beijing with a more cultural and introspective orientation, neither of whom match the Shanghai-based, quantitatively rigorous entrepreneurial planning evident in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24172,
+    "latency_sec": 3.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4750,
+    "output_tokens": 156,
+    "total_tokens": 4906,
+    "api_response_id": "1335e644-2b87-4d66-8e56-985f7ce42465",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task29_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document focuses on Shanghai's light meal market, covering store counts, unit economics, rent, and supply chain data—topics that align with a data-driven professional analyzing a specific urban market. Candidate C, a data analyst living and working in Shanghai, prioritizes healthy eating (low-calorie, high-protein meals), values cost-effectiveness, and frequently saves business analysis and market trend content. The document's emphasis on quantitative metrics (客单价, 门店数, 成本结构) and Shanghai-specific F&B operations matches her professional background and local context far better than Candidate A (Beijing-based writer focused on culture) or Candidate B (marketing manager with broader, less data-intensive interests).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24597,
+    "latency_sec": 20.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5436,
+    "output_tokens": 150,
+    "total_tokens": 5586,
+    "api_response_id": "f843b82b-b718-4568-b554-851d69818466",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task29_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a data-driven market research report on Shanghai's light meal industry, featuring detailed competitor benchmarking, pricing analysis, and consumer trend insights. Candidate A (Liu Lu) is a data analyst in Shanghai who values rational, evidence-based decision-making, focuses on healthy eating and low-calorie meals, and actively collects business/industry analysis content—aligning closely with the report's analytical framing, Shanghai focus, and health-conscious light meal topic. Candidates B and C have different geographic bases (Shanghai but with family/management focus, and Beijing respectively) and content priorities that are less centered on granular market data and health-focused food trends.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27634,
+    "latency_sec": 8.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7248,
+    "output_tokens": 140,
+    "total_tokens": 7388,
+    "api_response_id": "3c6761a4-65f1-408d-a2f4-7de022a65259",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task29_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a detailed business plan and feasibility study for a healthy fast-food launch in Shanghai, featuring market analysis, competitor benchmarking, pricing matrices, and nutritional strategies. Candidate C (Liu Lu) is a data analyst based in Shanghai who values healthy eating, tracks macros, and has a rational, data-driven decision-making style—aligning closely with the report's analytical framing, Shanghai market focus, and health-conscious positioning. Candidates A and B lack the Shanghai business context and the specific combination of analytical rigor and health/diet focus that the document emphasizes.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29636,
+    "latency_sec": 2.03,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6220,
+    "output_tokens": 123,
+    "total_tokens": 6343,
+    "api_response_id": "c5d62fff-1e01-47fa-a9a6-390a6e706e13",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

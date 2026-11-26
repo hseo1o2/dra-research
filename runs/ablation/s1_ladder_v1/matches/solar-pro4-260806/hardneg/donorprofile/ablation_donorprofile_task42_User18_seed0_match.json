@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a high-level, cross-jurisdictional compliance strategy report focused on deploying an AI Agent across China, the EU, and the US within a tight timeline. Candidate A (Liu Qiang) is a marketing manager at a foreign enterprise with an MBA, strong English/professional reading habits (Harvard Business Review, LinkedIn, Dedao), and a pragmatic, detail-oriented decision-making style—traits that align with the report's executive framing, comparative jurisdictional mapping, and business-driven compliance priorities. The report's emphasis on operational risk control, multi-region deployment, and strategic architecture mirrors the profile of a foreign-enterprise manager who needs to understand and act on complex regulatory landscapes for business expansion, rather than a technical data analyst (C) or a state-owned enterprise manager (B) whose focus and reading habits are oriented differently.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6313,
+    "output_tokens": 180,
+    "total_tokens": 6493,
+    "api_response_id": "3f15e699-2f9e-4ed8-a23c-7d10ffadf1be",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

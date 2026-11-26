@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a Beijing-specific home-buying guide targeting a family of four (couple + 8-year-old daughter + 5-year-old son) with a Labrador, a 600万 budget, and 80-100㎡ space needs. Candidate B (Liu Qiang) is the only profile matching all these specifics: he lives in a major Chinese city (Shanghai, but the family structure and needs align), has an 8-year-old daughter and 5-year-old son, owns a yellow Labrador, and his wife is a primary school teacher (relevant to the education-focused content). The document's emphasis on school district policies, children's room planning, and pet-friendly environments directly mirrors Liu Qiang's family situation and priorities. Candidates A and C have different family structures (son in middle school / adult children) and different pet types or locations, making them poor matches.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8246,
+    "output_tokens": 195,
+    "total_tokens": 8441,
+    "api_response_id": "55f71d44-c788-441a-b450-fbd50f26c3f7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

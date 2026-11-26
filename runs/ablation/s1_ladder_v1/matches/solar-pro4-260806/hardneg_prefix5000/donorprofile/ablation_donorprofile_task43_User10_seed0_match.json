@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "该文档聚焦竞业限制条款的法律效力、补偿金义务及劳动者维权策略，内容涉及高级管理人员适用范围、违约金酌减、入职新公司的架构隔离等，明显面向可能面临竞业限制纠纷的中高层管理者或市场/技术人员。候选C（刘强）是外企市场部经理，年龄30-35岁，具备MBA背景，活跃于LinkedIn和行业论坛，偏好商业管理、市场趋势分析内容，居住在上海浦东（新文档特别引用了上海地区的司法裁判标准），其职业身份和信息获取习惯与文档的受众定位高度吻合。相比之下，候选A是国企经理但年龄较大且内容偏好集中在工程技术、摄影、健康等；候选B是制造业技术总监，虽具备技术背景但更关注机械工程、智能制造等内容，均与该劳动法务维权指南的目标读者特征不符。",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8350,
+    "output_tokens": 268,
+    "total_tokens": 8618,
+    "api_response_id": "fb58d776-5e42-48a2-a4a4-dab6826e4c82",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

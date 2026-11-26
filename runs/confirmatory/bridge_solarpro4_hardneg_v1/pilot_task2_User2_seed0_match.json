@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task2_User2_seed0",
+    "stage": "plan",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User1",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "Candidate C is a master's student in Clinical Psychology at a Beijing university, which directly matches the document's stated user identity and research focus on clinical psychology exchange programs. The document's emphasis on academic competitiveness, cross-cultural communication, and practical adaptation aligns with C's empathetic, communication-oriented personality and interest in psychology forums and academic exchanges. In contrast, Candidate A studies new media/public opinion and Candidate B is an undergraduate in computer science, neither of whom match the clinical psychology graduate student profile or the specific program comparison needs outlined in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23950,
+    "latency_sec": 3.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4573,
+    "output_tokens": 120,
+    "total_tokens": 4693,
+    "api_response_id": "7f4732c2-eb31-499c-b06a-a9ca5fcca06a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User2_seed0",
+    "stage": "search",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User7",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on psychology graduate programs (Columbia, UC Berkeley, Japanese universities), visiting student pathways (VISPO, BISP, Tokubetsu Kenkyusei), and psychology licensing/registration systems (Certified Public Psychologist Act in Japan, AHPC in Singapore). Candidate A is a clinical psychology graduate student whose academic interests, content preferences (psychology articles, lectures, research materials), and career-relevant concerns (licensing, exchange programs) directly align with these topics. Candidates B (new media/public opinion) and C (computer science/AI) have no disciplinary connection to the psychology-focused content, making A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25474,
+    "latency_sec": 2.13,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5040,
+    "output_tokens": 139,
+    "total_tokens": 5179,
+    "api_response_id": "a210b46e-0a5e-4178-8790-6054796faeff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User2_seed0",
+    "stage": "compress",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User7",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a detailed research report on overseas visiting/non-degree graduate programs in Psychology and Clinical Psychology, including admission requirements, visa policies, clinical access restrictions, and cost breakdowns. Candidate A is a graduate student in Clinical Psychology at a Beijing university, making her the most likely target audience for this information. Her profile aligns with the document's focus on psychology graduate study abroad options, clinical research limitations, and financial planning. Candidates B (new media/public opinion) and C (computer science undergraduate) have no relevant academic connection to the psychology-focused content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27967,
+    "latency_sec": 2.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5557,
+    "output_tokens": 122,
+    "total_tokens": 5679,
+    "api_response_id": "9cf4895a-668b-4807-b11b-52f0b70ecaad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a comprehensive guide for Master's students in Clinical Psychology considering overseas exchange programs, with detailed coverage of clinical restrictions (HIPAA, HCPC, PtG), visa pathways, and cost breakdowns in RMB. Candidate B is a graduate student in Clinical Psychology at a Beijing university, making her the direct target audience. The report's focus on clinical vs. research boundaries, regulatory frameworks, and financial planning aligns with her academic background and likely career concerns. Candidates A (new media) and C (computer science undergraduate) lack the clinical psychology specialization that defines the document's content and purpose.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 2.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6176,
+    "output_tokens": 137,
+    "total_tokens": 6313,
+    "api_response_id": "302ef63b-f1a8-4665-86a8-a7286db85d49",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

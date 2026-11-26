@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is explicitly addressed to \"Zhou Jun, Supply Chain Manager\" and originates from Chengdu, matching Candidate C's identity, occupation, and permanent residence exactly. The report's strong emphasis on sustainability certifications (Green Key, ISO 14001, eco-friendly options), cost-efficiency within a ¥30,000 budget, and self-planned business/leisure balance aligns with Candidate C's eco-conscious consumption habits, pragmatic decision-making, and preference for self-planned itineraries. Candidate A is a marketing manager in Shanghai, and Candidate B is a state-owned enterprise manager in Harbin—neither matches the document's stated traveler or the specific sustainability-focused framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31469,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6523,
+    "output_tokens": 157,
+    "total_tokens": 6680,
+    "api_response_id": "743ab6ed-dacf-4fd3-85f9-42da488b0433",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a business-leisure travel plan for a Marketing Executive traveling from Shanghai to Berlin, with emphasis on corporate accommodations in Berlin Mitte, flight efficiency for working hours, and cultural/culinary experiences. Candidate B (Liu Qiang) is a Marketing Department Manager in a foreign enterprise based in Shanghai, with an MBA and strong focus on business travel, high-end hotels, and blending work with cultural exploration—aligning perfectly with the document's framing. Candidates A and C are technical/engineering professionals from Suzhou and Harbin respectively, whose profiles lack the marketing/business travel focus and Shanghai origin that the document assumes.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 1.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5882,
+    "output_tokens": 145,
+    "total_tokens": 6027,
+    "api_response_id": "529967f0-8596-4659-b925-34a3874e7808",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

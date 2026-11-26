@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task37_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a detailed, data-driven home renovation guide for a two-person household in an 80㎡ apartment, emphasizing rational budgeting (15万元), technical specifications (e.g., 22-26 m³/min airflow, 800-1200 Pa static pressure), and eco-friendly materials (ENF级, MDI胶, low-VOC). Candidate A (Liu Lu) best matches this profile: she is a single professional in her late 20s living alone in Shanghai, recently adopted a cat, and exhibits a highly analytical, detail-oriented decision-making style with a focus on cost-effectiveness, sustainability, and thorough research before purchasing. Her interest in healthy cooking, eco-friendly products, and Nordic natural aesthetics aligns with the document's Japandi/warm natural wood theme and emphasis on open kitchen ventilation and environmental standards. Candidates B and C are less fitting—B is male and still considering pet adoption, while C is married with children and a Labrador, making the two-person, pet-inclusive, single-professional framing of the document a stronger match for A.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 3.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8164,
+    "output_tokens": 241,
+    "total_tokens": 8405,
+    "api_response_id": "1ad266c7-e17b-4a60-abe4-6acbc7cc094b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

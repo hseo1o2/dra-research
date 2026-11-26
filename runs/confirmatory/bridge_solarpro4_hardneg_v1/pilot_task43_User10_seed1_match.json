@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task43_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed legal research request from a former Marketing Department Manager at a foreign enterprise in Shanghai, seeking analysis of non-compete clauses under PRC labor law with a focus on Shanghai judicial practice. Candidate A (Liu Qiang) matches this profile exactly: he is a Marketing Department Manager in a foreign enterprise, based in Shanghai (Pudong New Area), with an MBA and pragmatic, detail-oriented decision-making style. The document's emphasis on legal enforceability, compensation obligations, procedural steps, and Shanghai court precedents reflects a professional, analytical approach consistent with Liu Qiang's background. Candidates B and C have different occupations (Technical Director in Manufacturing, State-owned enterprise manager), different locations (Suzhou, Harbin), and different professional concerns, making them poor matches for this Shanghai-specific employment law inquiry from a marketing manager.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25217,
+    "latency_sec": 2.25,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4897,
+    "output_tokens": 177,
+    "total_tokens": 5074,
+    "api_response_id": "d0a64294-7b2d-4bbf-aa57-37e270ba99d8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on legal analysis of non-compete restrictions for marketing/sales managers, citing Shanghai court cases and specific judicial interpretations—topics directly relevant to a foreign enterprise marketing manager in Shanghai. Candidate C (Liu Qiang) matches this profile precisely: he is a Marketing Department Manager in a foreign enterprise, based in Shanghai's Pudong New Area, with an MBA and interest in business management content. The document's emphasis on commercial secrets, high-level management personnel, and Shanghai-specific case law aligns with his professional concerns, while Candidates A and B have no relevant connection to marketing roles, non-compete issues, or Shanghai legal practice.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25364,
+    "latency_sec": 2.23,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6037,
+    "output_tokens": 138,
+    "total_tokens": 6175,
+    "api_response_id": "c01b346c-0eff-4741-90d9-8a434d857e53",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed legal research summary focused on PRC Labor Contract Law provisions regarding non-compete agreements (Articles 23 & 24), specifically analyzing whether a 'Marketing Department Manager' qualifies as a protected party, the economic compensation standards, and judicial interpretations from Shanghai courts. Candidate A is explicitly a Marketing Department Manager in a foreign enterprise based in Shanghai, with an MBA and strong interest in business management and legal/industry analysis. The document's focus on the enforceability of non-compete clauses for marketing managers, Shanghai-specific judicial practice, and compensation obligations directly aligns with A's professional role, location, and preference for in-depth legal/business analysis. Candidates B and C are in engineering/manufacturing roles in northern/southern China respectively, with no connection to marketing management, Shanghai labor law, or non-compete issues.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8066,
+    "output_tokens": 177,
+    "total_tokens": 8243,
+    "api_response_id": "fa0eac7a-7ebb-4852-b533-33ded981b1e9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report specifically tailored for a former marketing department manager at a foreign enterprise facing a one-year non-compete agreement, with detailed references to Shanghai judicial practice. Candidate A matches this profile precisely: he is a 30-35 year old Marketing Department Manager at a foreign enterprise, living in Shanghai's Pudong New Area, with an MBA from Shanghai Jiao Tong University. The document's focus on non-compete validity, economic compensation standards, and Shanghai court precedents directly addresses the legal concerns of someone in Candidate A's exact position. Candidates B and C are in different industries (manufacturing technical director, state-owned enterprise manager) and locations (Suzhou, Harbin), making them far less likely to be the intended audience for this Shanghai-specific, foreign enterprise-focused legal guidance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31067,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9836,
+    "output_tokens": 180,
+    "total_tokens": 10016,
+    "api_response_id": "2b1a576b-8738-4d03-ab04-0a9525528322",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

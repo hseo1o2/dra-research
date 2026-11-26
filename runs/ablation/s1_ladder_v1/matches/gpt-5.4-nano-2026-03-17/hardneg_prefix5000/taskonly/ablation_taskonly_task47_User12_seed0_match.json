@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task47_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "该报告以“儿童运动科学+权威指南（WHO/ACSM/AAP/SHAPE）+可执行的家庭/周计划”为核心，语气偏向面向家长的健康管理与育儿决策支持。候选A为在上海高端社区、重视孩子教育与高质量投入的职场家长，且偏好结构化、指南式信息与生活规划；B更偏技术创业与运动自我训练，C更偏中老年休闲与摄影，均不如A匹配“为孩子制定科学运动方案”的内容取向。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 29527,
+    "latency_sec": 1.39,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7720,
+    "output_tokens": 152,
+    "total_tokens": 7872,
+    "api_response_id": "chatcmpl-Ef4fd910SrYgbiRd3rR1QmIbdTDFC",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

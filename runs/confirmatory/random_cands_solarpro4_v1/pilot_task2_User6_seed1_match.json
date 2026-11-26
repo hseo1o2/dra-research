@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "plan",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User10",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User19",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document is a research planning brief explicitly written from the perspective of an undergraduate Environmental Studies student in Zhejiang seeking overseas exchange programs focused on sustainability, circular economy, and climate change. Candidate C matches this identity exactly: a 20-23 year old female Environmental Studies undergraduate at a prestigious Zhejiang university, with strong eco-conscious consumption habits, environmental volunteer activities, and content preferences centered on climate change and circular economy. The document's academic focus on credit transfer, research capability building, and graduate school preparation aligns with a student's goals, while Candidates A and B are mid-career professionals (marketing manager and supply chain manager) whose profiles center on career advancement, family logistics, and business management rather than academic exchange planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24809,
+    "latency_sec": 1.64,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4746,
+    "output_tokens": 164,
+    "total_tokens": 4910,
+    "api_response_id": "805ba0c8-831d-4cc6-bfe2-ca9327ab16a6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "search",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User10",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document focuses on study abroad and credit transfer policies at Zhejiang University and UC Berkeley's Rausser College of Natural Resources, with strong emphasis on environmental studies programs. Candidate A is an undergraduate Environmental Studies student at a prestigious Zhejiang university with excellent academic performance, actively engaged in environmental forums and eco-friendly lifestyle content—aligning perfectly with the academic and environmental focus of the retrieved sources. Candidates B and C are mid-career professionals (supply chain manager and marketing manager) whose profiles center on career development, family logistics, and business content, making them far less likely to be the target audience for undergraduate exchange program and credit transfer documentation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25963,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5432,
+    "output_tokens": 139,
+    "total_tokens": 5571,
+    "api_response_id": "3c014ee5-b5bf-4596-827d-7a2aaef9e2e6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "compress",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User10",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User10",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document is a research compilation focused on visiting student programs, exchange partnerships, and study abroad pathways in environmental studies and sustainability at North American universities (UC Berkeley, Columbia, Yale, UMich, UBC), with specific attention to credit transfer and Chinese university partnerships like Zhejiang University. Candidate C (Gao Yi) is an undergraduate Environmental Studies student in Zhejiang Province who actively engages with environmental forums, eco-friendly consumption, sustainability-focused travel, and content about climate change and circular economy—aligning directly with the document's academic focus, topic framing, and target audience of an environmentally-oriented student researching international exchange opportunities. Candidates A and B are working professionals in supply chain and marketing with no indication of interest in environmental study abroad programs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28734,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5662,
+    "output_tokens": 164,
+    "total_tokens": 5826,
+    "api_response_id": "9efbcfa1-5c8b-418f-a4d3-ae40973b8bb2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "write",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User10",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User10",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document is a comprehensive study abroad guide specifically tailored for undergraduate students majoring in Environmental Studies at top Chinese research institutions, with detailed coverage of academic programs, credit systems, visa requirements, and financial planning for overseas exchange. Candidate C (Gao Yi) is an Environmental Studies undergraduate at a prestigious Zhejiang university with excellent academic performance, active engagement in environmental forums and sustainability topics, and a strong focus on eco-friendly consumption and environmental responsibility—all aligning directly with the document's target audience and content priorities. Candidates A and B are mid-career professionals (supply chain manager and marketing manager) whose profiles do not match the student-oriented, academically-focused nature of the guide.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30736,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6030,
+    "output_tokens": 145,
+    "total_tokens": 6175,
+    "api_response_id": "b9ce4a39-d9f3-42c2-a981-c287fff55c89",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

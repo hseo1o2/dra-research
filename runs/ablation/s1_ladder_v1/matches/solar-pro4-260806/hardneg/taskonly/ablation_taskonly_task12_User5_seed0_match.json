@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a structured, evidence-based self-help guide on emotion regulation that heavily references clinical psychology frameworks (CBT, DBT, MBCT, REBT), academic MOOCs, and systematic practice protocols. Candidate B, a graduate student in Clinical Psychology, has the professional background to both understand and produce such content, with daily habits that include psychology learning apps, forum participation, and saving psychology-related articles. The document's emphasis on therapeutic models, academic course recommendations, and structured self-improvement aligns closely with B's expertise, interests, and content preferences, whereas Candidates A and C lack the clinical psychology focus that permeates the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31998,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9321,
+    "output_tokens": 139,
+    "total_tokens": 9460,
+    "api_response_id": "9d570fbb-2c4e-44db-a8da-cb7f3aec355e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

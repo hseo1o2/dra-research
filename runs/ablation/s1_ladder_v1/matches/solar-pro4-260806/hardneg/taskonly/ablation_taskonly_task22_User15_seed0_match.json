@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is a detailed 30-year retirement and pension security plan specifically targeting self-employed individuals and flexible employment groups, with heavy emphasis on Beijing-specific social insurance policies (Beijing flexible employment community insurance, Beijing Universal Health Insurance), and commercial pension/annuity products. Candidate C (Qiu Wen) is a freelance writer living in Beijing's Chaoyang District, which directly matches the target audience (freelancer/self-employed in Beijing) and the geographic specificity of the document. Candidate A is a copywriter in Shanghai, and Candidate B is a data analyst in Shanghai—neither matches the Beijing-based self-employed/freelancer profile that the document explicitly addresses. The document's focus on irregular income management, percentage-based budgeting, and commercial insurance products aligns well with a freelance writer's financial planning needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30176,
+    "latency_sec": 2.02,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8961,
+    "output_tokens": 180,
+    "total_tokens": 9141,
+    "api_response_id": "d87d3d2d-54d7-4e9c-8f48-bcf30101698c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

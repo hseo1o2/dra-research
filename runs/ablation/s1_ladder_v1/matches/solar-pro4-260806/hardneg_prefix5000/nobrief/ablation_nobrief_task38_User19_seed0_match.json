@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed, pragmatic guide for purchasing a second-hand home in Beijing within a 600万 budget, emphasizing school districts, pet-friendly environments (parks for walking dogs), and rational financial planning (loan ratios, tax calculations). Candidate A (Zhou Jun) aligns best: he is a pragmatic, rational decision-maker (Supply Chain Manager) with a young daughter needing school placement and a large dog (Alaskan Malamute) requiring park access, matching the document's specific focus on '遛狗环境' and '学区政策'. While Candidate C also has children and a dog, his profile (Shanghai-based, MBA, golf/yoga) suggests a different lifestyle and geographic focus, whereas Candidate A's detail-oriented, efficiency-driven nature fits the comprehensive, data-heavy framing of the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28469,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7815,
+    "output_tokens": 177,
+    "total_tokens": 7992,
+    "api_response_id": "721da58a-8ca9-4f02-8f18-d49a57933296",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

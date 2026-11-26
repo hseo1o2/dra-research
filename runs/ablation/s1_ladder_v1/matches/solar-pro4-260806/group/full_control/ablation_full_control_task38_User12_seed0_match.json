@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed Beijing housing and financial planning report for a 5-person three-generation family with a 600万 budget, targeting Haidian and Chaoyang districts with specific school districts and subway access. Candidate B (Zhang Yu) is the only profile living in Beijing (Haidian District), with a 5-year-old daughter, living with retired parents, and a wife who is a freelancer—matching the family structure and location perfectly. The report's focus on school districts (e.g., 育新学校, 陈经纶中学), subway proximity, elevator requirements for elderly parents, and detailed mortgage calculations aligns with Zhang Yu's pragmatic, data-driven decision-making style and his need to optimize housing for his multi-generational family in Beijing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32421,
+    "latency_sec": 2.25,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9082,
+    "output_tokens": 169,
+    "total_tokens": 9251,
+    "api_response_id": "4a6f7eec-2593-4681-80bf-6521fb3ce99a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

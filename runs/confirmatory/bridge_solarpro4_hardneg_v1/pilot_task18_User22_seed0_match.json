@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task18_User22_seed0",
+    "stage": "plan",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as Ma Jianping, a 50-55 year old Technical Director in Manufacturing based in Suzhou, which directly matches Candidate A's profile. The research brief's priorities—economy/business flights from Shanghai airports, business hotels with gyms, structured meeting itineraries, and a strong emphasis on automotive technology and manufacturing exhibitions (noting his son's automotive engineering research in Germany)—align perfectly with Candidate A's background in mechanical engineering, his son's automotive research in Germany, his pragmatic and detail-oriented decision-making style, and his interest in modern technology exhibition centers. Candidate B is based in Harbin with a different family structure, and Candidate C is a 30-35 year old marketing manager in Shanghai with different priorities, making A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25514,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4992,
+    "output_tokens": 174,
+    "total_tokens": 5166,
+    "api_response_id": "f803e5ee-9cf8-408a-b8a2-f1c192402579",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User22_seed0",
+    "stage": "search",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel logistics (flight schedules, public transport fares, museum hours) with a detail-oriented, cost-conscious framing. Candidate A, a technical director in manufacturing who prefers self-guided tours, values cost-effectiveness, and has a son in Germany, aligns well with researching Berlin travel details for a potential family visit. The pragmatic, information-gathering tone matches his rational decision-making style and interest in practical planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26695,
+    "latency_sec": 1.48,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5479,
+    "output_tokens": 97,
+    "total_tokens": 5576,
+    "api_response_id": "7398db95-6151-4853-a5e5-3517a484cb9a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User22_seed0",
+    "stage": "compress",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a travel research report explicitly planning a trip for \"Mr. Ma Jianping\" from Suzhou/Shanghai to Berlin (October 15-22, 2026) with a 30,000 RMB budget, matching Candidate B's name and profile. The content focuses on practical logistics—flight comparisons (Hainan Airlines direct vs. Lufthansa connections), BVG public transport tickets, and business hotels with fitness centers—reflecting a pragmatic, detail-oriented decision-making style. Candidate B's profile aligns with these priorities: he prefers comfortable business hotels with gyms, is a rational cost-conscious consumer, lives in Suzhou, and has a son in Germany, making an international trip to Berlin contextually relevant.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 6.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6447,
+    "output_tokens": 169,
+    "total_tokens": 6616,
+    "api_response_id": "25c08038-35c9-48e0-a49c-276423853578",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document explicitly names Ma Jianping as the traveler, matching Candidate A's identity. The itinerary's focus on automotive engineering, smart manufacturing, and technical industry visits aligns with Candidate A's background as a Technical Director in Manufacturing with a mechanical engineering degree and interest in Industry 4.0. The budget-conscious yet quality-focused approach (business hotels with gyms, Premium Economy consideration, strict 30,000 RMB limit) reflects Candidate A's pragmatic, detail-oriented decision-making style and preference for practical, cost-effective choices. The emphasis on technical exhibition fees and industry visits also matches Candidate A's content preferences around mechanical engineering and smart manufacturing topics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6575,
+    "output_tokens": 144,
+    "total_tokens": 6719,
+    "api_response_id": "7d321bc8-6dd3-4652-8df2-a4dbebccb58a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

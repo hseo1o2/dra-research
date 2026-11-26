@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task24_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User17",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, analytical insurance guide focused on high-end customized property insurance for a coastal city (Xiamen), with a budget of 3,000-5,000 RMB/year and coverage for 300,000 RMB in indoor property. It emphasizes risk assessment, clause comparison, and rational decision-making. Candidate A (Liu Qiang) is a pragmatic, detail-oriented marketing manager with an MBA, living in a high-end urban community, who values quality, cost-effectiveness, and in-depth analysis—aligning well with the document's professional, comparative, and financially sophisticated framing. Candidates B and C have profiles (nurse in Beijing, SOE manager in Harbin) that are geographically and contextually less aligned with the coastal high-value property insurance focus and the analytical, high-budget consumer perspective reflected in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8052,
+    "output_tokens": 193,
+    "total_tokens": 8245,
+    "api_response_id": "0662569a-25b7-4e78-8302-715d63368f1e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

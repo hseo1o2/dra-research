@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing housing purchase report focused on a 550-600万 budget, 80-100㎡ second-hand homes in Chaoyang/Haidian districts, with heavy emphasis on school district policies (1911/630), subway access, and family education planning. Candidate A (Liu Qiang) best matches this profile: he is married with two children (ages 8 and 5) needing primary school placement, his wife is a primary school teacher focused on education, he has a pet Labrador (matching the report's mention of pet-friendly facilities), and he is pragmatic and detail-oriented with a clear budget focus. Candidate B already lives in Haidian and has only one child, making a Beijing housing search report less relevant. Candidate C lives in Chengdu and has a 6-year-old, but the report's Beijing-specific policy depth and dual-child education focus align more closely with Candidate A's family situation and decision-making style.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30136,
+    "latency_sec": 2.3,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8494,
+    "output_tokens": 221,
+    "total_tokens": 8715,
+    "api_response_id": "db48ccf9-0160-42bf-b73c-afd940d9ee5c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

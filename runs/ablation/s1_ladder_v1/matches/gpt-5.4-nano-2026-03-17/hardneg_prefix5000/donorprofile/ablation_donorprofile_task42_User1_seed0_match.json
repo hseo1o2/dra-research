@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The excerpt is written like a startup/engineering compliance master plan with detailed, operational requirements, budgets, data-stream taxonomies, and cross-border governance—language that aligns with a computer science/AI-focused student thinking in systems and implementation terms. Candidate B’s profile emphasizes AI/NLP interests, technical tooling, and practical, research-driven problem solving, matching the document’s compliance-by-design framing more than the law-student (A) or manufacturing technical director (C).",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 28147,
+    "latency_sec": 1.23,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5224,
+    "output_tokens": 117,
+    "total_tokens": 5341,
+    "api_response_id": "chatcmpl-Ef4fr51YYahNLWGy3IeHBYswcLwiW",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

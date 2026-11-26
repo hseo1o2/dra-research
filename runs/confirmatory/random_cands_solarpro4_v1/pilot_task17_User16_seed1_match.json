@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "plan",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User18",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document's framing closely aligns with Candidate A (Zhang Jianguo). The request for a multi-generational family beach vacation with elderly parents, a middle-school son, and a wife matches Zhang's family structure exactly. His profile as a state-owned enterprise manager who enjoys landscape photography, prefers self-guided travel with detailed advance planning, values high-quality breakfast and hotel service, favors Northeastern cuisine (stews, barbecue), and prioritizes cost-effectiveness and practical value all directly correspond to the document's specific criteria. The other candidates differ significantly: Candidate B is a single 25-30-year-old with no family travel context, and Candidate C is 50-55 with adult children and different culinary/travel preferences.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25132,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4901,
+    "output_tokens": 160,
+    "total_tokens": 5061,
+    "api_response_id": "9648327a-ae25-4a68-978c-6652d95f5a4e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "search",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel planning for a family-oriented summer beach trip, emphasizing weather data, hotel amenities (fitness centers, beachfront access), and accessibility considerations for elderly travelers. Candidate C (Zhang Jianguo) is a 40-45 year old state-owned enterprise manager who plans family trips once or twice a year, values comfortable hotels with good service and breakfast quality, enjoys landscape photography, and has recently developed an interest in photographing scenic spots. His profile aligns with the document's emphasis on practical hotel comparisons, family-friendly destinations, and photography opportunities. Candidates A and B have different priorities: A is a young single professional focused on boutique hotels and Nordic travel, while B is a technical director more interested in industry exhibitions and business hotels with gyms.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26500,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5404,
+    "output_tokens": 168,
+    "total_tokens": 5572,
+    "api_response_id": "d4af6c92-bf0a-41cb-a591-d680445816cf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "compress",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a highly detailed, self-guided travel planning research summary focused on Weihai/Yantai, covering beach quality, accessibility, dining (especially mackerel dumplings), and photography spots. Candidate A (Ma Jianping) best matches this framing: he is a pragmatic, detail-oriented technical director who prefers self-guided tours, focuses on local cuisine and natural/historical attractions, values practical and accessible accommodations with amenities like gyms, and has recently developed an interest in photography and local food exploration during trips. His age (50-55), preference for comfortable business hotels, rational research-driven decision-making, and interest in photography locations align closely with the document's comprehensive, practical, and experience-focused content. Candidates B and C are less aligned: B is more focused on family trips and Northeastern cuisine with a newer photography hobby, while C is a younger urban professional more interested in boutique hotels, Nordic travel, and data/tech content rather than the specific regional culinary and coastal travel details emphasized in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28993,
+    "latency_sec": 2.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5991,
+    "output_tokens": 217,
+    "total_tokens": 6208,
+    "api_response_id": "1d08df36-5816-4adf-a28c-bc60e974fd30",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a multi-generational family beach vacation plan originating from Harbin, which directly matches Candidate C's permanent residence in Harbin and his profile as a family-oriented manager who plans annual summer family trips. The report's emphasis on balancing the needs of elderly parents, a middle-school teenager, and a landscape photographer aligns with Candidate C's family structure (wife, middle-school son, elderly parents), his recent interest in landscape photography, and his preference for practical, well-researched travel planning. Additionally, the culinary focus on Northeastern Chinese palates and Shandong seafood resonates with Candidate C's enjoyment of Northeastern cuisine and stews.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30995,
+    "latency_sec": 2.14,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6365,
+    "output_tokens": 140,
+    "total_tokens": 6505,
+    "api_response_id": "4f7abf0a-6d54-4764-91ab-0bf511cc014e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

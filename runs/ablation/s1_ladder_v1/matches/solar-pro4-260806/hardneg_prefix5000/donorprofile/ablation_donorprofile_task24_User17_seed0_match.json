@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task24_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User17",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, analytical insurance configuration guide for a high-end coastal property in Xiamen, targeting a reader with a substantial budget (3,000–5,000 RMB/year), sophisticated risk awareness (typhoons, earthquakes, sub-limits, replacement value), and interest in tech-enabled services (smart home, fast claims, pet liability). Candidate A (Liu Qiang) best matches this profile: he is a pragmatic, MBA-educated manager who values data-driven decision-making, high-quality durable goods, and comprehensive family protection; he owns a pet (Labrador) and the document explicitly addresses pet liability coverage; his preference for in-depth analysis, cost-effectiveness, and high-end home/tech products aligns with the report's framing of premium, service-rich insurance solutions. Candidates B and C are less aligned—B is a nurse in Beijing with different priorities and lower focus on high-end property/tech, while C is a state-owned enterprise manager in Harbin with a more traditional, practical consumption style and no coastal/high-tech insurance context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8447,
+    "output_tokens": 234,
+    "total_tokens": 8681,
+    "api_response_id": "cfa0a316-928e-489d-ad16-de85425a835e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

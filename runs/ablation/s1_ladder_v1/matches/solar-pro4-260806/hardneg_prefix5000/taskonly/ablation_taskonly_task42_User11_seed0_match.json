@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical compliance framework focused on AI agent deployment, covering multi-jurisdictional privacy laws (PIPL, GDPR, CCPA/CPRA), data classification, consent mechanisms, and cross-border transfer protocols. Candidate B, an Algorithm Engineer with a graduate degree in AI and Recommendation Systems, works daily with TensorFlow and PyCharm, participates in open-source projects, and shares technical content—making them the most likely audience for this deep technical-legal analysis. Candidate A (Data Analyst) and Candidate C (Marketing Manager) lack the AI engineering background and technical depth that the document's framing assumes, while B's profile aligns with the document's focus on AI model training, data processing, and compliance infrastructure.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 1.71,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5543,
+    "output_tokens": 164,
+    "total_tokens": 5707,
+    "api_response_id": "369b1028-cbff-4614-a4b3-e8eecdc94500",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

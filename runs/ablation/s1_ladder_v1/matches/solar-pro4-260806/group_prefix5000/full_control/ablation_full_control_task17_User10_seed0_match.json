@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, structured vacation planning report for a multi-generational family trip from Shanghai, explicitly targeting an 8-year-old girl and 5-year-old boy, working parents, and elderly relatives. Candidate C (Liu Qiang) is the only profile matching all these specifics: he lives in Shanghai's Pudong, has a wife who is a primary school teacher, and children aged 8 (daughter who enjoys painting/dancing) and 5 (son interested in building toys). His pragmatic, detail-oriented decision-making style and preference for self-guided trips with advance planning align with the report's comprehensive comparison tables and logistical focus. Candidates A and B lack the Shanghai base, the specific child ages/genders, and the multi-generational family structure central to the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5538,
+    "output_tokens": 176,
+    "total_tokens": 5714,
+    "api_response_id": "013144fd-9ea1-4500-904d-44aa3d20717f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

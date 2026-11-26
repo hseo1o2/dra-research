@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is explicitly framed for a multi-generational family departing from Harbin, with priorities including elderly accessibility, sea fishing, landscape photography, and cost-effective HSR travel—all of which align closely with Candidate B's profile (Harbin resident, middle-school son, parents in hometown, interests in photography and fishing, rational cost-conscious planning). Candidate A is based in Shanghai with young children and no mention of elderly parents or fishing, while Candidate C lives in Suzhou with adult children abroad and focuses on manufacturing/tech content rather than family beach vacation logistics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6256,
+    "output_tokens": 123,
+    "total_tokens": 6379,
+    "api_response_id": "413e6a66-1020-478b-bb53-e507c45fa8ac",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task32_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed home furnishing and appliance procurement plan for an 89㎡ three-bedroom apartment with a 100,000 RMB budget, explicitly addressing pet needs (cat-scratch fabric for cats), family room configurations (master bedroom, secondary bedroom for elders/guests, study/activity room), and a rational budget allocation strategy. Candidate A (Liu Qiang) is the best match: he is married with two children, owns a pet (Labrador, though the document focuses on cat-friendly materials, the pet ownership context aligns), lives in a high-end Shanghai community, and is described as a pragmatic, rational consumer who values quality and cost-effectiveness for durable household items. The document's comprehensive, data-driven approach with detailed comparisons and budget breakdowns reflects a family-oriented decision-maker planning a complete home setup, which aligns with Liu Qiang's profile as a family breadwinner managing household purchases. Candidates B and C are single without children, making the multi-room family configuration and elder/guest room planning less relevant to their current living situations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.3,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10359,
+    "output_tokens": 233,
+    "total_tokens": 10592,
+    "api_response_id": "b1e54533-371f-4657-bbde-738016d7a1ad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "plan",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User9",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as a \"graduate student in Clinical Psychology\" seeking evidence-based self-help resources (CBT, DBT, ACT, mindfulness) with academic rigor. Candidate A matches this exactly: she is a master's student in Clinical Psychology at a Beijing university, uses Coursera and psychology forums daily, prefers morning study sessions, and is a rational consumer interested in psychology books. Candidates B and C have different occupations (Product Operations and Environmental Studies undergraduate) and different primary interests, making them poor matches for the clinical psychology focus and academic resource requirements.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 21924,
+    "latency_sec": 1.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4285,
+    "output_tokens": 132,
+    "total_tokens": 4417,
+    "api_response_id": "0213b744-5316-4ca0-bd28-449084609e65",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "search",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User2",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on professional evidence-based therapy training resources (DBT, ACT, CBT) with specific details about publishers, editions, and course platforms like Psychwire and Beck Institute. Candidate B, a Clinical Psychology graduate student, is the only profile whose academic and professional trajectory directly aligns with seeking out these specialized therapeutic training materials. The other candidates (Product Operations and Environmental Studies) have no indicated professional need for clinical therapy certification resources.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24124,
+    "latency_sec": 1.46,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4853,
+    "output_tokens": 106,
+    "total_tokens": 4959,
+    "api_response_id": "b775d269-4c27-42ae-a17d-0186cd1ee1e7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "compress",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User9",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a detailed, clinically-oriented research summary focused on psychotherapy manuals (DBT, ACT, CBT, Unified Protocol), including publisher details, edition years, and theoretical/clinical value. This content framing strongly aligns with Candidate A, a graduate student in Clinical Psychology who uses psychology learning apps, saves psychology research materials, and engages deeply with academic psychology content. Candidates B and C have interests in mental health but their primary focus is on product operations/creative work and environmental studies respectively, making them less likely to produce or consume such specialized clinical literature research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26672,
+    "latency_sec": 1.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5475,
+    "output_tokens": 125,
+    "total_tokens": 5600,
+    "api_response_id": "c974f43e-73d4-4247-a11a-b5181c769334",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User9",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a graduate student in Clinical Psychology, focusing on advanced self-awareness, emotional regulation, and clinical literature across DBT, ACT, CBT, MBCT/MBSR, and metacognitive therapies. Candidate C matches this identity exactly (graduate student in Clinical Psychology at a prestigious Beijing university), and her profile reflects psychology-focused content consumption, academic routines, and an interest in emotional communication and self-development. Candidates A and B are an Environmental Studies undergraduate and a Product Operations professional with only a minor in Psychology, respectively, making them poor fits for this clinically oriented, graduate-level self-development blueprint.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28674,
+    "latency_sec": 1.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5680,
+    "output_tokens": 135,
+    "total_tokens": 5815,
+    "api_response_id": "e2a475de-182f-428e-b9dd-93379eda92aa",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

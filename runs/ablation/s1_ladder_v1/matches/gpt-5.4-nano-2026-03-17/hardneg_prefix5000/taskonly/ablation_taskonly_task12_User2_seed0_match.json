@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "文档以临床/心理学取向的循证自修路线为核心，强调CBT/DBT/ACT/MBSR/EFT的系统学习、情绪调节技能训练与可操作工作表，且使用较多心理学术语与结构化练习框架，符合正在攻读临床心理并对心理学内容持续学习与分享的画像。候选B的背景与兴趣（心理学课程、心理论坛、情绪/沟通相关内容收藏）与该“自修指南+实操工具箱”的表达方式更一致。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 26969,
+    "latency_sec": 1.62,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6907,
+    "output_tokens": 148,
+    "total_tokens": 7055,
+    "api_response_id": "chatcmpl-Ef4fToGooBJ5uRM7Z9YGToLvChj03",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "文档以“厦门沿海住宅家财险配置与对比分析指南”为核心，强调条款规则、避坑细节、保费预算与多家保险公司产品对比，属于理性、数据化的家庭保障决策导向。候选C为已婚有两个孩子、偏好高端耐用品与成本效益、会做充分对比并关注家庭风险管理的职场经理，更符合这种面向家庭投保决策的写作视角；A更偏创意内容与个人生活，B偏科技创业与智能设备，均不如C贴近“家庭保障配置”框架。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 29617,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8305,
+    "output_tokens": 164,
+    "total_tokens": 8469,
+    "api_response_id": "chatcmpl-Ef4fVa4TluhRoZAIo6nlDupe4MEzP",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

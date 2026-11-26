@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task9_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User12",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is a career transition guide for someone moving into an AI Product Manager role from a background in Product Operations, Advertising, New Media, and User Psychology. Candidate C (Zhao Li) is a Product Operations professional with a degree in Advertising and a minor in Psychology, directly matching the document's target audience. The report's emphasis on translating qualitative user insight into AI product frameworks, prompt engineering as an extension of copywriting, and designing for user trust and behavioral dynamics aligns with Candidate C's creative, user-centric profile. Candidates A and B are technical/engineering-focused and would not be the primary audience for a transition guide aimed at non-technical product professionals.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28506,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5612,
+    "output_tokens": 144,
+    "total_tokens": 5756,
+    "api_response_id": "0928e866-6009-4378-a530-ec0122fdf0ec",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

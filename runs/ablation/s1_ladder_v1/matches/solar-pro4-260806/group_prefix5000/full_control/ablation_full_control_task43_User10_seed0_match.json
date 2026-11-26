@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report specifically tailored to a Marketing Manager at a foreign enterprise in Shanghai facing a non-compete dispute upon resignation. Candidate B matches this profile exactly: he is a 30-35 year old male Marketing Department Manager at a foreign enterprise, based in Shanghai (Pudong), with an MBA and pragmatic, detail-oriented decision-making style. The report's focus on legal validity, compensation standards, and practical response strategies aligns with the professional concerns and risk-management priorities of a mid-to-senior marketing manager in a foreign company navigating employment law in Shanghai. Candidates A and C are data analysts/algorithm engineers with no direct relevance to the marketing management context or foreign enterprise setting central to the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 2.47,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8335,
+    "output_tokens": 156,
+    "total_tokens": 8491,
+    "api_response_id": "7e3f5430-bf2b-46d0-b46f-7e702b6e05ff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

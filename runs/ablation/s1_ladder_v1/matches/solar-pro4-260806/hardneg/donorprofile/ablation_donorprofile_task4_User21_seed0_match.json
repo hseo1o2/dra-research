@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User21",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document explicitly targets '在职专业人士' in the '职业生涯起步与上升期', specifically '互联网产品运营及数字传播从业人员' with 1-3 years of experience, and provides a staged roadmap from online certificates to domestic MBA to top EMBA. Candidate C (Liu Qiang, 30-35, Marketing Manager in a foreign enterprise, SJTU MBA) best matches this profile: he is a mid-career marketing professional in Shanghai with an MBA background, actively uses LinkedIn and Zhihu/Dedao for industry learning, collects business management and marketing case studies, and his content preferences align with the report's focus on business management, marketing, and career development. Candidates A (investment-focused, 26-30) and B (entrepreneur, 40-45, already has Fudan MBA) are less aligned with the specific target audience and staged educational planning framework presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30548,
+    "latency_sec": 2.46,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8800,
+    "output_tokens": 214,
+    "total_tokens": 9014,
+    "api_response_id": "9488711b-0143-4d1b-8622-c0a70ba130e8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "plan",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User1",
+      "User5"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "Candidate C (Han Lei) is the best match because the document explicitly describes a 22-25 year old male graduate student in mechanical automation, which directly corresponds to Han Lei's profile. Both share a preference for structured, analytical learning, cost-effectiveness, and the use of digital productivity tools like Trello for time management. The document's focus on systematic self-improvement through evidence-based methods aligns with Han Lei's calm, detail-oriented personality and rational decision-making style, whereas Candidate A is a female undergraduate in environmental studies and Candidate B is a younger undergraduate in computer science with different priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23611,
+    "latency_sec": 1.67,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4499,
+    "output_tokens": 133,
+    "total_tokens": 4632,
+    "api_response_id": "e8a0831f-5ea2-448f-b041-5b540a829582",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "search",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User1",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document focuses on cognitive behavioral therapy, emotion regulation, and neurobiology, with a strong emphasis on analytical frameworks (e.g., James Gross's process model, Lisa Feldman Barrett's predictive processing theory). This aligns with Candidate A's background as a mechanical automation graduate student with an engineering mindset who values systematic, evidence-based approaches to understanding complex systems. Candidate A's recent interest in stress relief (considering adopting a cat) and use of Coursera for learning matches the document's practical, self-improvement orientation. Candidate B's CS/AI focus is less aligned with the emotion regulation emphasis, while Candidate C's environmental studies background and eco-centric priorities don't match the cognitive science framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25794,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5039,
+    "output_tokens": 155,
+    "total_tokens": 5194,
+    "api_response_id": "df40d9c5-900e-43db-b77b-10546661f8ae",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "compress",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document is a systematic, evidence-based analysis of psychological self-regulation frameworks (CBT, ACT, neurobiology) framed for an analytical, engineering-minded reader who values mechanistic models, empirical grounding, and practical tools. Candidate C (Li Chen) is a computer science undergraduate focused on AI and algorithms, with a rational, detail-oriented, independent decision-making style and a recent interest in introductory psychology books like 'Cognition and Behavior'—aligning closely with the document's analytical framing and topic angle. Candidates A and B are oriented toward environmental studies and mechanical automation respectively, with content priorities and framing that do not match the document's focus on cognitive science, emotion regulation models, and structured self-optimization tools.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28287,
+    "latency_sec": 1.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5642,
+    "output_tokens": 153,
+    "total_tokens": 5795,
+    "api_response_id": "dcdc3557-c5eb-4a45-9e9a-13aeb9439330",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User1",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document frames emotion regulation as an engineering control system problem, using control theory, cognitive science, and neurobiology terminology that directly mirrors Candidate A's background in mechanical automation and robotics graduate studies. The 6-month systematic self-improvement plan with digital tool blueprints (Obsidian, Notion, Anki) and university-level MOOCs aligns with A's structured, analytical learning style and use of platforms like Coursera/edX. Candidate B is an undergraduate in computer science (less aligned with the graduate-level framing), and Candidate C is in Environmental Studies with a completely different value system focused on sustainability and community engagement, making A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30289,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5772,
+    "output_tokens": 142,
+    "total_tokens": 5914,
+    "api_response_id": "87989222-f54e-42ab-9977-bed7c3895201",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

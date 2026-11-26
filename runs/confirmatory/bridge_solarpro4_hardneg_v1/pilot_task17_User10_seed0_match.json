@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "Candidate A (Liu Qiang) is the best match because the document's specific family composition (8-year-old daughter who loves painting, 5-year-old son interested in building toys), departure from Shanghai, preference for Jiangnan cuisine, and focus on high-quality family accommodations align precisely with his profile. His pragmatic, detail-oriented decision-making style and preference for self-guided, well-planned family vacations mirror the structured, multi-faceted research brief. The other candidates differ in key aspects: B is based in Harbin with a middle-school son and different culinary preferences, while C is 50-55 with adult children and a different family dynamic, making A the clear fit.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25299,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4946,
+    "output_tokens": 149,
+    "total_tokens": 5095,
+    "api_response_id": "6de0f33d-7cce-4e94-85cd-6ad4741c1c45",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": false,
+    "reasoning": "The document focuses on practical travel logistics (HSR routes, driving times, transfer distances) with explicit attention to elderly travel considerations and family-friendly resort features like beach safety and multi-generational amenities. This aligns with Candidate A's profile as a family-oriented, rational planner who values detailed itineraries, prioritizes comfort and safety for family trips, and has elderly parents to consider. The emphasis on cost-effective, practical travel planning and multi-generational family needs matches his decision-making style and travel preferences better than the more business-focused or luxury-oriented profiles of B and C.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26861,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5454,
+    "output_tokens": 125,
+    "total_tokens": 5579,
+    "api_response_id": "34ced067-a311-4527-9970-a5b943c71571",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, multi-generational family travel planning guide focused on Shanghai-to-Zhejiang coastal destinations, with heavy emphasis on kids' clubs, LEGO/art amenities, beach accessibility for children, and family-friendly dining. Candidate B (Liu Qiang) is a Shanghai-based marketing manager with two young children (ages 8 and 5) who enjoys self-guided family vacations, values kids' activities and quality resorts, and lives in Pudong—making him the most natural audience for this content. Candidate A is a Suzhou-based technical director with adult children and no young kids, so the children's club and LEGO-focused framing would be irrelevant. Candidate C is a Harbin-based SOE manager with a middle-school son and no indication of Shanghai-based travel planning for Zhejiang coastal family resorts, making him a poor fit.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6001,
+    "output_tokens": 178,
+    "total_tokens": 6179,
+    "api_response_id": "5e34db89-f9d0-40e4-8810-1f299a09d70b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, structured travel plan for a multi-generational Shanghai-based family with an 8-year-old girl who likes painting and a 5-year-old boy interested in building toys—matching Candidate A's children exactly. It emphasizes door-to-door transit comfort for elderly grandparents, barrier-free accessibility, high-quality regional Chinese dining, and child-specific activity zones, reflecting a pragmatic, detail-oriented planner who values quality and family comfort. Candidate A's profile (Shanghai Pudong resident, MBA-educated manager, rational consumer, self-guided travel planner, and family-focused decision-maker) aligns perfectly with this content's priorities, vocabulary, and framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6409,
+    "output_tokens": 141,
+    "total_tokens": 6550,
+    "api_response_id": "b2802a92-c823-45c3-ab49-8196b5848d42",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

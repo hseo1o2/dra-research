@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task17_User17_seed0",
+    "stage": "plan",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User22",
+      "User25"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document's focus on a multi-generational family beach vacation from Beijing, emphasizing high-comfort accommodations, senior accessibility, and balanced activities for both teenagers and elderly members aligns closely with Candidate A (Chen Fang). She is a 45-50-year-old head nurse living in Beijing with a husband and two children (one in high school, one in college), fitting the family structure and origin city. Her profile shows a strong emphasis on health, cleanliness, service quality, and rational yet quality-focused consumption—priorities that directly mirror the document's requirements for hygienic, senior-friendly, and comfortable travel planning. Additionally, her interest in culinary exploration, healthy eating, and self-guided trip planning with advance preparation matches the document's request for diverse dining, local specialties, and a carefully balanced itinerary.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23395,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4626,
+    "output_tokens": 174,
+    "total_tokens": 4800,
+    "api_response_id": "be9c3a03-d781-4d49-b344-5ef37352a747",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User17_seed0",
+    "stage": "search",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User25",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User25",
+    "correct": false,
+    "reasoning": "The document focuses on practical travel logistics (train times, flight costs, hotel accessibility) and summer climate considerations for coastal Chinese cities, which aligns with Candidate B's self-guided travel style, emphasis on comfort and safety, and recent use of Xiaohongshu for travel advice. Candidate B's retired status, family-oriented mindset, and preference for frugal yet quality-conscious planning match the document's informative, comparison-heavy framing, while Candidates A and C have professional or pet-focused priorities that are less reflected in this travel-planning content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25618,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5347,
+    "output_tokens": 118,
+    "total_tokens": 5465,
+    "api_response_id": "a64dfc7b-874d-4d58-a408-8ba2f43f4aba",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User17_seed0",
+    "stage": "compress",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User22",
+      "User25"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document is a detailed, multi-generational family vacation planning guide focused on July coastal destinations from Beijing, with strong emphasis on senior accessibility, transportation convenience (HSR vs. flight), climate/typhoon risk, and balancing activities for different age groups. Candidate A (Chen Fang, 45-50, head nurse, Beijing-based, two children in high school/college, family-oriented, rational consumer who researches thoroughly, prefers self-guided trips emphasizing comfort and cultural experiences) best matches this framing: she is in the life stage of planning multi-generational trips, values thorough research and comfort/accessibility, and her profile aligns with the document's practical, family-centered, safety-and-convenience-oriented content. Candidates B and C are less aligned—B is Suzhou-based and more tech/industry-focused, while C is retired and older, making the specific Beijing-to-coastal multi-generational July vacation planning with detailed transport/climate comparisons most characteristic of A's decision-making context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28121,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5849,
+    "output_tokens": 211,
+    "total_tokens": 6060,
+    "api_response_id": "516db943-4522-4c21-942d-d62ffc7979a6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document is a detailed, multi-generational travel plan departing from Beijing, emphasizing barrier-free accessibility, senior comfort, and healthy low-oil/low-salt dining—priorities that align closely with Candidate A's background as a head nurse focused on health and care, her family structure with teenage and college-age children, and her preference for rational, well-researched planning. Candidate A's Beijing residence, Jiangsu/Suzhou roots (matching the Jiangnan-style dietary references), and self-guided travel style with emphasis on comfort and cultural experience further reinforce the match. Candidate B is also a strong contender due to her Shandong hometown and senior profile, but the document's comprehensive, professionally structured planning and specific focus on accommodating active teenagers alongside elderly members better reflects a middle-aged family organizer like Candidate A rather than a retiree traveling primarily with a grandson.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30123,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6156,
+    "output_tokens": 178,
+    "total_tokens": 6334,
+    "api_response_id": "8dcca00e-1b22-44ce-b601-4836f9fb8662",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as \"Zhao Li,\" a 22-25 year old Product Operations professional in Beijing with an Advertising/Psychology background—attributes that directly match Candidate A's profile (name, age, occupation, educational background, and Beijing residence). The document's focus on career advancement, program comparison (MBA/EMBA/Master's), balancing work and study, and low risk tolerance aligns with Candidate A's early-career stage, need for structured learning, and personality traits (low stress tolerance, reliance on advice for major decisions). Candidate B (28-32, Algorithm Engineer) and Candidate C (20-23, undergraduate student) do not match the stated identity, career stage, or professional context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23887,
+    "latency_sec": 1.6,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4677,
+    "output_tokens": 171,
+    "total_tokens": 4848,
+    "api_response_id": "b3f9c6b2-391b-44fd-8987-855ede62deb1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User9",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document focuses on MBA program admissions, work experience requirements, and career ROI comparisons between MBA graduates and tech industry roles like product managers at major companies. Candidate A, an algorithm engineer with a strong technical background, rational decision-making style, and interest in career advancement and education investment, aligns closely with this content. The document's emphasis on quantifiable admission criteria, professional experience thresholds, and salary/comparison data matches A's analytical, data-driven approach to evaluating educational and career decisions. Candidates B and C, who are more focused on creative operations, lifestyle, and environmental sustainability respectively, would have less direct relevance to this MBA admissions and career ROI content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24376,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5211,
+    "output_tokens": 142,
+    "total_tokens": 5353,
+    "api_response_id": "2032820a-7332-4d55-abd2-96d8051b78f6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User11",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document analyzes graduate program options (MBA, EMBA, MSBA, certificates) for a candidate aged 22–25 with 1–3 years of Internet Product Operations experience and a degree in Advertising with a Psychology minor from Communication University of China. Candidate C matches this profile exactly: a 22–25-year-old female Product Operations professional from the Communication University with an Advertising major and Psychology minor. The document's focus on bridging quantitative skill gaps while leveraging user empathy and communication strengths aligns with Candidate C's creative, user-behavior-oriented background and career development stage.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27819,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5642,
+    "output_tokens": 130,
+    "total_tokens": 5772,
+    "api_response_id": "a4a1905b-0187-4822-921c-7c56ce3987f4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User9_seed1",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User6",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The report explicitly names 'Zhao Li' and matches her profile attributes: 22-25 years old, Product Operations at a Beijing internet company, Advertising major with Psychology minor from CUC, low risk tolerance, and full-time work constraints. Candidate A is the only profile matching these specific identity and career details. The report's focus on balancing educational pathways with work schedule, financial risk, and career growth in China's tech sector aligns with Candidate A's early-career stage and decision-making context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29821,
+    "latency_sec": 1.9,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5859,
+    "output_tokens": 114,
+    "total_tokens": 5973,
+    "api_response_id": "85575e89-079b-402e-889e-f3b6e45e7915",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

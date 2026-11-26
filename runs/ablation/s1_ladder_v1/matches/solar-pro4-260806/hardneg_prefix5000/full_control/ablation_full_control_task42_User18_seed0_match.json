@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a compliance blueprint for a Beijing-based startup deploying AI agents across China, EU, and US, emphasizing pragmatic budget constraints (RMB 1M), multi-jurisdictional data classification, and step-by-step audit roadmaps. Candidate A (Liu Qiang) is a marketing manager in a foreign enterprise with an MBA, skilled at combining Eastern and Western thinking, who consumes in-depth analysis and case studies on market trends and innovative management models, and works in Shanghai with business trips to Shenzhen and Chengdu—aligning with the cross-border regulatory focus, pragmatic framing, and business-oriented content priorities. Candidates B and C lack the foreign enterprise exposure, cross-cultural management perspective, and appetite for detailed regulatory/compliance analysis that the document's framing demands.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27743,
+    "latency_sec": 2.39,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5472,
+    "output_tokens": 164,
+    "total_tokens": 5636,
+    "api_response_id": "17b69e91-1632-4b36-9ded-64461ddd02e1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

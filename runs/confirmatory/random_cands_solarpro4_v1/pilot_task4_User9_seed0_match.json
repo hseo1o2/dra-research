@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User8",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document's author profile (22-25-year-old female Product Operations professional in Beijing with Advertising/Psychology background) directly matches Candidate A's identity attributes. The research brief's focus on career competitiveness, program suitability for early-career professionals, and balancing work/study aligns with Candidate A's career stage and decision-making style of seeking advice. Candidate B is male, older, in finance, and Candidate C is a psychology graduate student—neither matches the document's professional context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23027,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4531,
+    "output_tokens": 110,
+    "total_tokens": 4641,
+    "api_response_id": "e2d5518e-caed-41ab-83f9-8b0c85211ca5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User9",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The search queries focus on MBA/Finance programs in China (Tsinghua, PKU, Cornell-Tsinghua) and Product Operations roles at ByteDance in Beijing, with interest in certifications like PMP/NPDP/SQL. Candidate B is a Product Operations professional at an Internet company in Beijing with a background in Advertising/New Media and Psychology, matching the career focus and location. Candidates A (Clinical Psychology graduate student) and C (Investment Manager in Shanghai) do not align with the product operations and Beijing-based tech/education queries.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24310,
+    "latency_sec": 1.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5026,
+    "output_tokens": 126,
+    "total_tokens": 5152,
+    "api_response_id": "ca556c81-9732-45f3-abe9-9be7208dff1a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User2",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document focuses on MBA program admissions, work experience requirements, tuition fees, and dual-degree options in China—content highly relevant to a finance professional considering career advancement through graduate education. Candidate A (Chen Hao), an Investment Manager with a finance background, strong analytical skills, and a rational, data-driven decision-making style, aligns closely with the document's emphasis on eligibility criteria, program comparisons, and financial considerations. The other candidates (a psychology graduate student and a product operations professional) have interests and backgrounds that do not match the finance/MBA-focused content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26803,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6581,
+    "output_tokens": 131,
+    "total_tokens": 6712,
+    "api_response_id": "64825e8f-dc6c-4756-a2c5-e1bf4cbc543e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User8",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored to an early-career (22–25 years old, 1–3 years experience) Product Operations professional in Beijing's internet sector, with an undergraduate background in Advertising (New Media Communication) and a minor in Psychology. Candidate C matches this profile precisely: Zhao Li is a 22–25-year-old female Product Operations professional at an internet company, with a Communication University degree in Advertising/New Media and a Psychology minor. The document's focus on quantitative upskilling (SQL, Python, A/B testing) for advancement into roles like Data Product Manager or Growth Product Lead aligns with the career development priorities of someone in Zhao Li's position. Candidates A and B are mismatched—A is a Clinical Psychology graduate student, and B is a 26–30-year-old Investment Manager in Shanghai with a Finance background.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28805,
+    "latency_sec": 2.39,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5876,
+    "output_tokens": 194,
+    "total_tokens": 6070,
+    "api_response_id": "cf24c724-01ca-42c8-9433-8f247613babc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

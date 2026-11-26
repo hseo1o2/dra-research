@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, pragmatic insurance configuration guide focused on risk assessment, clause analysis, and cost-effective product comparison for a specific property scenario. Candidate C (Liu Qiang) is a marketing manager in a foreign enterprise with an MBA, characterized as pragmatic, detail-oriented, and skilled at data-driven decision-making—traits that align with the report's analytical framing and emphasis on balancing coverage, budget, and service quality. His profile as a married homeowner with children in a high-end Shanghai community suggests a need for comprehensive family property protection, matching the report's focus on safeguarding high-value indoor assets and mitigating coastal risks. In contrast, Candidate A is a creative copywriter with intuitive decision-making and no clear property/insurance focus, while Candidate B is a tech entrepreneur whose profile emphasizes AI/tech interests and startup dynamics rather than the residential insurance planning central to this document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29617,
+    "latency_sec": 2.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8868,
+    "output_tokens": 187,
+    "total_tokens": 9055,
+    "api_response_id": "19e7656c-13de-4708-92fb-662d2aaecb6a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

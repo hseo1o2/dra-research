@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "Candidate C (Liu Qiang) is the best match because the document is a detailed, structured six-month art curriculum for a 5-year-old boy and an 8-year-old girl, which directly mirrors Liu Qiang's children's ages and interests (son likes building toys, daughter likes painting and dancing). The report's emphasis on blending Western art movements with Jiangnan/Suzhou cultural elements aligns with Liu Qiang's Jiangnan cultural background and his pragmatic, Eastern-Western integrative thinking style. Additionally, the document's professional, research-oriented framing with citations and evaluation metrics suits a marketing manager who values data-driven planning and invests generously in children's educational enrichment.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6003,
+    "output_tokens": 145,
+    "total_tokens": 6148,
+    "api_response_id": "ece953b8-3fb3-48b3-8aa8-7c5b68ceaf70",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task27_User13_seed1",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User19",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User13",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "Candidate B (Guo Yuan) best matches the document's perspective and priorities. The brief focuses on creating an independent music album with indie pop/folk aesthetics, requiring recommendations for home studio gear, creative marketing on lifestyle/artistic platforms (Xiaohongshu, Bilibili, Instagram), and budget-conscious planning—all of which align with Guo Yuan's artistic background, café owner identity, active use of Instagram and Xiaohongshu, interest in creative content and independent brands, and experience with event planning and aesthetic curation. Candidates A and C have profiles centered on psychology/academia and supply chain management respectively, with no indication of music creation interests or relevant platform engagement.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24757,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4823,
+    "output_tokens": 155,
+    "total_tokens": 4978,
+    "api_response_id": "45a42309-21cd-4fbe-9f8e-8aca9b322ed3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task27_User13_seed1",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User19",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User19",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The search queries focus on music production equipment (microphones, audio interfaces) and indie/folk music creation, which aligns with Candidate C's profile as a café owner with strong artistic and music interests (loves Norah Jones, Bossa Nova, art films). Candidate C's content preferences include saving articles on art design and café decoration, and she actively participates in creative communities—matching the DIY music production focus. The queries also reference Chinese platforms like Taobao, JD, and Bilibili, which fits Candidate C's Shanghai-based lifestyle and use of these platforms. Candidates A and B have no indicated interest in music production equipment or indie music creation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26549,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5512,
+    "output_tokens": 145,
+    "total_tokens": 5657,
+    "api_response_id": "1fc0caff-378d-41aa-9fd8-cada6a27544b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task27_User13_seed1",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User19",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User13",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a detailed, budget-conscious guide for an independent artist recording an indie pop/folk album, emphasizing cost-effectiveness, practical hardware/software choices, and a balanced allocation across production and marketing. Candidate A (Wang Xue) is a rational, cost-conscious consumer who values practicality and occasionally invests in personal creative interests (she likes music, art films, and has a structured, efficient lifestyle), making her the most plausible audience for a DIY recording budget breakdown. Candidates B and C are less aligned: B is a café owner focused on coffee culture, design, and sustainability rather than music production, and C is a supply chain manager whose priorities center on efficiency, family, and business/tech content, not indie album creation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29201,
+    "latency_sec": 1.94,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6355,
+    "output_tokens": 157,
+    "total_tokens": 6512,
+    "api_response_id": "5804e3d6-f788-4874-9afa-ab5342ee30ca",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task27_User13_seed1",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User19",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User19",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a comprehensive guide for creating and releasing an independent pop/folk album, emphasizing aesthetic branding (film photography, handwritten lyrics, café lifestyle), emotional resonance, and multi-platform marketing on Xiaohongshu, Bilibili, and Instagram. Candidate A (Guo Yuan) is a café owner with an artistic, design-oriented background, active on Xiaohongshu and Instagram, and the document explicitly suggests combining \"café operator/lifestyle recorder\" identity with music creation—directly matching her profile. The budget-conscious yet quality-focused approach, emphasis on visual storytelling, and platform strategies align perfectly with her consumption habits, content preferences, and entrepreneurial context. Candidates B and C lack the artistic/entrepreneurial framing and platform focus central to this document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31203,
+    "latency_sec": 1.61,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9966,
+    "output_tokens": 172,
+    "total_tokens": 10138,
+    "api_response_id": "2365b03d-5c91-4cfa-b26b-28a5dd6ef9a9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "plan",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User25",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document's user is a 50-55-year-old male beginner runner with mild lumbar strain, waking at 6 AM and sleeping at 10 PM, running in local parks and residential paved roads—details that align precisely with Candidate A's age, gender, daily routine, exercise habits (running three times a week in nearby parks), and pragmatic, detail-oriented personality. Candidate A's profile also reflects a rational, self-directed planning style and a preference for practical, adaptable approaches, matching the request for a flexible, sustainable training plan without rigid metrics. Candidate B is a 65-70-year-old female with different exercise preferences (square dancing, Tai Chi), and Candidate C is a 30-35-year-old male with a 6:30 AM wake time and different fitness activities (golf, yoga), making A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24320,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4801,
+    "output_tokens": 191,
+    "total_tokens": 4992,
+    "api_response_id": "6ffe900a-4aac-4470-8ed1-8b05acf15552",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "search",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User25",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document focuses on marathon training for masters runners aged 50-55, addressing lower back pain, core stability exercises (bird dog, dead bug, glute bridge, plank), and biomechanics. Candidate C (Ma Jianping, 50-55, male) is the only profile matching this age range and demographic. He runs three times a week, has fitness equipment (treadmill, dumbbells), and is pragmatic and detail-oriented—traits consistent with someone researching structured training plans and injury prevention. The other candidates are either too young (A, 30-35) or female with different exercise preferences (B, 65-70, square dancing/walking), making C the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26685,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5444,
+    "output_tokens": 173,
+    "total_tokens": 5617,
+    "api_response_id": "405e49af-f7c1-461d-804a-1952d0adaa74",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "compress",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User25",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a detailed, evidence-based marathon training guide specifically tailored for first-time masters runners aged 50–55, emphasizing physiological considerations, recovery kinetics, and the Galloway run-walk method. Candidate B (Ma Jianping) is a 50–55-year-old male who already runs three times a week, has purchased fitness equipment, and values practical, structured approaches to health and endurance—aligning closely with the document's target demographic and content framing. In contrast, Candidate A is 65–70 and focuses on square dancing and Tai Chi, while Candidate C is 30–35 with a different exercise profile (golf, yoga), making B the strongest match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29238,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6057,
+    "output_tokens": 157,
+    "total_tokens": 6214,
+    "api_response_id": "e7fd5cd9-535b-48ab-aa93-cf259c929a86",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User25",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a 12-week marathon training plan specifically designed for a beginner runner aged 50–55 with a history of mild lumbar strain, featuring a 6:00 AM wake-up and 10:00 PM bedtime schedule. Candidate C (Ma Jianping) is a 50–55-year-old male who wakes at 6 AM and sleeps at 10 PM, runs three times a week, and is pragmatic and detail-oriented—aligning perfectly with the document's age-specific physiological framing, injury-prevention focus, and structured daily routine. Candidate A is 30–35, and Candidate B is 65–70, both falling outside the target age range, and neither has the specific running background or lumbar strain context emphasized in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31240,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6437,
+    "output_tokens": 185,
+    "total_tokens": 6622,
+    "api_response_id": "f2ef00a0-76f5-4a61-a477-d83e6730635e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

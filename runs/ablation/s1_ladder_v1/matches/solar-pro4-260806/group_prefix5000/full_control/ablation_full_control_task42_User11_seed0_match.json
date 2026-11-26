@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User18",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User11",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a professional compliance and infrastructure strategy report targeting AI application developers operating across China, the EU, and the US. Candidate B (Li Zhuo, Algorithm Engineer) best matches this perspective: he works in AI/recommendation systems, uses TensorFlow and PyCharm daily, participates in open-source projects, and shares technical content—aligning with the report's technical depth and multi-jurisdictional focus. His Hangzhou base (a major Chinese tech hub) and professional engineering role make him the most likely audience for a report on deploying AI agents across these regulatory markets, whereas Candidate A is still an undergraduate student and Candidate C is a data analyst with different content priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27966,
+    "latency_sec": 2.11,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5437,
+    "output_tokens": 149,
+    "total_tokens": 5586,
+    "api_response_id": "511b3202-f809-4ecb-9198-63e0b0dd2174",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

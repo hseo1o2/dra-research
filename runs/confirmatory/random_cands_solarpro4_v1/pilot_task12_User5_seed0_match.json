@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "plan",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as a graduate student in mechanical automation seeking a structured six-month self-study plan for emotional management, with priorities on cost-effectiveness, practical utility, and evidence-based resources available in Chinese. Candidate A matches this identity exactly (graduate student in mechanical automation, 22-25, male, rational and cost-conscious consumer who values structured planning and uses platforms like Coursera/edX). Candidate B is an undergraduate in Environmental Studies with a different focus on sustainability and eco-friendly living, while Candidate C is an undergraduate in computer science with interests in AI and programming, neither of whom align with the mechanical automation background or the specific emotional regulation self-study needs outlined in the brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23796,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4538,
+    "output_tokens": 153,
+    "total_tokens": 4691,
+    "api_response_id": "4be1d2c6-5032-4aa9-9365-d403b1aa0c3a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "search",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document focuses on evidence-based self-help resources (David Burns' CBT books, \"Mind Over Mood,\" Yale's \"Science of Well-Being,\" and Gross's emotion regulation model) that align with a rational, research-oriented individual seeking structured, science-backed approaches to mental well-being and stress management. Candidate A (Han Lei), a graduate student in mechanical automation with strong academic habits, uses Coursera/edX for professional development, values cost-effective and reliable resources, and is actively exploring stress-relief strategies (considering pet adoption, joining book clubs, cycling for stress relief). The document's emphasis on systematic, evidence-based frameworks (CBT, positive psychology, emotion regulation models) matches his analytical, detail-oriented, and risk-sensitive decision-making style. Candidates B and C have different primary orientations—B toward environmental sustainability and C toward AI/programming—making A the best fit for this psychology/well-being resource focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25621,
+    "latency_sec": 2.53,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5121,
+    "output_tokens": 203,
+    "total_tokens": 5324,
+    "api_response_id": "ef4df668-c2f0-45f4-bde0-5aed35935aa4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "compress",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User1",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document is a structured, systematic research summary focused on finding Chinese translations, ISBNs, and publishers for psychology/self-help books, with explicit emphasis on their 'analytical/engineering appeal' (e.g., framing CBT as a 'logical protocol,' DBT as 'algorithmic action rules,' mindfulness as 'attentional capacity management'). This framing strongly aligns with Candidate B, a computer science undergraduate interested in AI and algorithms, who values structured, systematic approaches and has recently started reading introductory psychology books like 'Cognition and Behavior.' The document's methodical, tool-oriented research process (multiple serper_search queries, think_tool reflection) mirrors Candidate B's detail-oriented, independent research style and preference for practical, structured learning resources. Candidates A and C have different primary interests (environmental studies and mechanical automation, respectively) that don't align as closely with the document's psychology-focused, analytical framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28287,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5950,
+    "output_tokens": 190,
+    "total_tokens": 6140,
+    "api_response_id": "0a8bc9e4-822b-49be-a2e5-6861d774d5f7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User6",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User1",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document frames emotional regulation as an information-processing system with debugging metaphors, structured worksheets, and conditional execution rules—language that directly mirrors a computer science and engineering mindset. Candidate B, a computer science undergraduate focused on AI and algorithms, is the best match: he already studies psychology-adjacent topics like 'Cognition and Behavior,' uses Coursera for learning, and has recently started yoga to manage study stress, aligning with the guide's CBT/DBT/MBCT framework. Candidate A's environmental and social focus, and Candidate C's mechanical engineering background, are less aligned with the document's emphasis on treating emotions as systematic, debuggable cognitive processes.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30289,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5939,
+    "output_tokens": 142,
+    "total_tokens": 6081,
+    "api_response_id": "15fcbb74-5534-4dfe-a73d-a596075a5755",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

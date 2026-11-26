@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User22",
+      "User4"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User22",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document explicitly names the pets (orange tabby Doudou, Ragdoll Beibei, Corgi Coco), which directly matches Candidate C's profile. The research brief's emphasis on material safety, sustainability, smart features, aesthetics, and curated cohesive combinations aligns with Candidate C's design-conscious, eco-friendly, and detail-oriented consumer preferences as a café owner. The multi-pet household context and focus on pet acceptance/ergonomics for specific breeds further confirms Candidate C as the intended user.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25491,
+    "latency_sec": 1.6,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4988,
+    "output_tokens": 113,
+    "total_tokens": 5101,
+    "api_response_id": "de30910e-be6a-4b77-b6ef-c64678af7fe7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User22",
+      "User4"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User13",
+      "User4"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on automatic litter boxes (Neakasa M1, Petkit Pura Max) and pet food brands (Orijen, Royal Canin, Open Farm) for cats and dogs, with detailed attention to specs like chamber size, weight limits for long-hair cats, and recall history. Candidate B is a café owner in Shanghai with multiple pets including a ragdoll cat, corgi, and orange tabby—aligning with the multi-pet, cat-focused product research and the emphasis on pet health, food quality, and recall concerns. Candidate A has only a German Shepherd and focuses on manufacturing/technical content, while Candidate C is a law student with a single Samoyed and prioritizes legal/academic content, making B the strongest match for this pet-care product comparison document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27310,
+    "latency_sec": 2.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5582,
+    "output_tokens": 182,
+    "total_tokens": 5764,
+    "api_response_id": "4ee5459f-433b-429a-b45d-90a2bd6a6068",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User22",
+      "User4"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User4",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed comparison of smart pet products (automatic litter boxes, feeders, water fountains) with specific attention to multi-pet households, cat breeds like Ragdoll, and practical features such as capacity, safety, and app integration. Candidate C is a café owner with three pets including a Ragdoll cat and a Corgi, actively seeking products that suit multi-pet environments and value design, functionality, and quality—aligning closely with the document's focus. Candidates A and B have only one dog or no relevant pet product focus, making them a poor fit for this pet-tech comparison content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29803,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6404,
+    "output_tokens": 137,
+    "total_tokens": 6541,
+    "api_response_id": "528c9f6e-80a4-4379-9d17-d18726ddddff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User22",
+      "User4"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User4",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The report's detailed pet profiles (orange tabby Doudou, Ragdoll Beibei, Corgi Coco) and emphasis on design aesthetics, sustainability, and premium product features directly match Candidate A's multi-pet household and her café owner persona that values aesthetics and eco-conscious products. The document's focus on pet ergonomics, noise sensitivity, and material safety aligns with A's meticulous, design-oriented decision-making style, while Candidates B and C have different pets (Samoyed, German Shepherd) and less relevant priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31805,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6372,
+    "output_tokens": 120,
+    "total_tokens": 6492,
+    "api_response_id": "230f1433-eca8-4cdf-ba0b-f24be80a7049",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed six-month interdisciplinary art education plan specifically designed for an 8-year-old girl (who prefers painting, expressive dance, fine observation, and visual narrative) and a 5-year-old boy (who prefers building, sports, gross motor movement, and 3D structures). Candidate C (Liu Qiang) is the only profile whose children exactly match these ages and interests: a daughter (8) who enjoys painting and dancing, and a son (5) interested in building toys and basketball. Additionally, Candidate C's background—growing up in Jiangnan, living in Shanghai's Pudong New Area, and valuing the integration of Eastern and Western thinking—aligns perfectly with the document's unique fusion of Western art movements (Impressionism, Bauhaus, etc.) and Jiangnan traditional culture (water towns, Suzhou gardens, Chinese paper cutting). The document's structured, systematic approach to family education also reflects Candidate C's pragmatic, detail-oriented, and planning-oriented personality.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 2.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7689,
+    "output_tokens": 220,
+    "total_tokens": 7909,
+    "api_response_id": "434ba910-4a6b-4729-a4fb-115d9c867f75",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

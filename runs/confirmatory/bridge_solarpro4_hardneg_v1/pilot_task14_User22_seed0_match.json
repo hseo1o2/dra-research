@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "plan",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "Candidate A (Ma Jianping) is the best match because the document's framing emphasizes a pragmatic, safety-first approach to marathon training that aligns with his detail-oriented, rational personality and his existing exercise habits (running three times a week, using a treadmill and dumbbells). His age (50-55), daily routine (6 AM wake-up, 10 PM bedtime), and preference for local parks and residential roads directly mirror the brief's constraints. Additionally, his history of mild lumbar strain and focus on gradual, sustainable progression reflect the document's emphasis on injury prevention and adaptability, while his interest in structured, self-guided plans (e.g., self-planned travel itineraries, technical reading) matches the request for a personalized, easy-to-follow 12-week schedule.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24457,
+    "latency_sec": 2.4,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4789,
+    "output_tokens": 171,
+    "total_tokens": 4960,
+    "api_response_id": "66542863-7272-47a1-a9a2-43c2522e54c1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "search",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document focuses on marathon training for masters runners aged 50-55, addressing lower back pain, core stability, and biomechanics—topics that align directly with Candidate C's age group (50-55), running habits (runs three times a week), and pragmatic, health-conscious approach to exercise. Candidate C's profile as a technical director who values practical solutions and physical endurance matches the document's emphasis on injury prevention and structured training methods like the Galloway run-walk method, whereas Candidates A and B are younger and have different exercise priorities (golf/yoga for A, walking/jogging for B) that don't align with the masters runner marathon training context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26822,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5432,
+    "output_tokens": 151,
+    "total_tokens": 5583,
+    "api_response_id": "5e9a30c3-c0fd-46af-9a9f-1c5e4d6d0e9a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "compress",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, physiologically grounded marathon training guide specifically tailored for first-time masters runners aged 50–55, emphasizing recovery kinetics, injury prevention, and the Galloway run-walk method. Candidate B (Ma Jianping) is the only profile in the 50–55 age range, runs three times a week, and exhibits a pragmatic, detail-oriented decision-making style consistent with the document's structured, evidence-based approach. His recent interest in cycling and focus on physical strength/endurance further align with the training philosophy presented, whereas Candidates A and C fall outside the target age bracket and lack the specific masters-runner physiological framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.37,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6045,
+    "output_tokens": 145,
+    "total_tokens": 6190,
+    "api_response_id": "0eb359fd-3d86-4268-ae85-4dc4f42f0f2f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is explicitly designed for a 50–55-year-old beginner runner with a history of lumbar strain, featuring a 6:00 AM wake-up and 10:00 PM bedtime schedule. Candidate C (Ma Jianping) is the only profile matching this age range, sleep schedule, and running-based exercise routine. His pragmatic, detail-oriented personality and preference for structured, practical plans align with the report's scientific, injury-prevention-focused framing, while the other candidates are younger and lack the specific age-related physiological context and lumbar strain history that the document centers on.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6425,
+    "output_tokens": 133,
+    "total_tokens": 6558,
+    "api_response_id": "25438c33-12e1-4225-bb73-b73bffb55eeb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

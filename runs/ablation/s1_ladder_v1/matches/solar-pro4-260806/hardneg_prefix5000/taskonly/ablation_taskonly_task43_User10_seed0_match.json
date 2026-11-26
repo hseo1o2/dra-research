@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis focused on non-compete enforceability for marketing managers/directors under PRC law, specifically addressing trade secret standards, compensation obligations, and employee rights protection. Candidate C (Liu Qiang) is a Marketing Department Manager in a foreign enterprise living in Shanghai's Pudong New Area, making him the most directly relevant audience. The document's emphasis on marketing-specific scenarios (distinguishing general marketing skills from trade secrets, business scope overlap analysis) directly addresses his professional situation. His profile shows he uses Zhihu and Dedao for industry information, saves business management articles, and takes screenshots of market analysis reports for internal sharing—all behaviors consistent with someone seeking legal guidance on employment restrictions. Candidates A and B are engineering/manufacturing professionals whose profiles lack any marketing or non-compete relevance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 4.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5481,
+    "output_tokens": 177,
+    "total_tokens": 5658,
+    "api_response_id": "cdd2edf7-57a0-4758-bbfe-f894ff26b656",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

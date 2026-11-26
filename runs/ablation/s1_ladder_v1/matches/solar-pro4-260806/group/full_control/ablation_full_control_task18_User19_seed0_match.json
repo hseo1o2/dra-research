@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a business travel itinerary from Chengdu to Berlin, explicitly framed for a supply chain management executive, with detailed flight comparisons, sustainability-certified hotel recommendations, and cost calculations in RMB/EUR. Candidate B (Zhou Jun) is a Supply Chain Manager based in Chengdu, whose profile emphasizes pragmatic efficiency, growing interest in eco-friendly and sustainable products, and self-planned business travel—all directly reflected in the document's priorities and framing. Candidates A and C have different occupations, locations, and travel patterns that do not align with the document's specific supply chain focus and Chengdu-to-Berlin route.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31271,
+    "latency_sec": 2.14,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6525,
+    "output_tokens": 131,
+    "total_tokens": 6656,
+    "api_response_id": "43472cfa-80f0-4db9-b056-58ced481466b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task37_User8_seed0",
+    "stage": "plan",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document's emphasis on cooking as a primary motivation for kitchen optimization, the focus on eco-friendly and sustainable materials, and the preference for data-backed, detailed research align closely with Candidate B's profile as a data analyst who recently adopted a cat, values eco-friendly products, and enjoys cooking healthy meals. Candidate B's single status, partner-oriented living situation, and rational, detail-oriented decision-making style match the brief's framing of a couple renovating together with a focus on functionality, cost-effectiveness, and material quality. Candidate A's more limited cooking interest and single status without a partner, and Candidate C's family with children and pet, do not align as well with the document's specific priorities and living context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23548,
+    "latency_sec": 19.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4612,
+    "output_tokens": 155,
+    "total_tokens": 4767,
+    "api_response_id": "04b70095-80e7-4b3d-b235-b9613190688e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task37_User8_seed0",
+    "stage": "search",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The document focuses on highly technical, data-driven kitchen renovation details (LDK layout, golden triangle workflow, specific wind volume/static pressure specs, cost-performance comparisons) that align with Chen Hao's meticulous, rational, and cost-effective decision-making style. His recent interest in cooking healthy/vegetarian meals, frugal but quality-conscious consumption, and preference for researching product specs before purchasing match the document's emphasis on practical metrics, budget-conscious brand comparisons (Xiaomi vs. Robam vs. FOTILE), and open-kitchen functionality for a single professional living in Shanghai.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24350,
+    "latency_sec": 2.57,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6211,
+    "output_tokens": 129,
+    "total_tokens": 6340,
+    "api_response_id": "40cd199e-a139-4670-a625-78f12e7a646f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task37_User8_seed0",
+    "stage": "compress",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a highly detailed, data-driven research summary focused on spatial planning, technical specifications (e.g., airflow ≥22 m³/min, static pressure 800–1200 Pa, storage ratios 10–12%), and material/environmental standards (ENF/E0 grades, GB/T 39600-2021) for an 80 sqm 2-bedroom LDK apartment renovation. This reflects a rational, detail-oriented consumer who conducts thorough research before making home improvement decisions. Candidate A (Liu Lu, 25–30, single, data analyst, perfectionist, values eco-friendly/sustainable products, recently adopted a cat, lives in a modern single apartment in Shanghai) aligns closely with the document's focus on efficient space utilization, technical precision, environmental certifications, and the single-professional demographic likely to undertake a compact apartment renovation. Candidates B and C are less fitting: B is a married father with children and a Labrador, focused on family/household management and high-end durable goods, with less emphasis on the technical/eco-specifications highlighted; C is an investment manager focused on finance, frugal spending, and second-hand platforms, with no clear link to the renovation-specific research depth or environmental/material standards featured.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 3.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6128,
+    "output_tokens": 285,
+    "total_tokens": 6413,
+    "api_response_id": "2607fc11-24a1-4c71-a090-91e15e42f8a8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task37_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document's data-driven, metric-heavy approach (detailed budget breakdowns, clearance dimensions, emission standards, cost comparisons) aligns with Candidate A's analytical, detail-oriented background as a data analyst who values thorough research and factual evidence. The focus on a couple's lifestyle, open-plan LDK for shared experiences, Japandi/natural wood aesthetic, and eco-friendly materials (ENF grade, low-VOC) matches A's preferences for sustainable products, healthy home cooking, boutique hotel design sensibilities, and her recent adoption of a pet that makes home warmth important. The single professional renovating a 80㎡ two-bedroom unit on a ¥150,000 budget with a 3-month timeline fits A's profile of a young urban professional in Shanghai who makes rational, well-researched large purchases, whereas Candidate C is a married father of two with a Labrador in a high-end community (different life stage and space needs), and Candidate B, while also analytical, is less aligned with the strong design/aesthetic and eco-friendly framing that dominates the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 3.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6229,
+    "output_tokens": 229,
+    "total_tokens": 6458,
+    "api_response_id": "5ed2ef47-63f0-457f-9eed-47dfeb16d799",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

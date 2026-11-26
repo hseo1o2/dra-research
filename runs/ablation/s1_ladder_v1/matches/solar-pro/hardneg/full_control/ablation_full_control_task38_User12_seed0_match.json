@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document focuses on a Beijing-based 5-person family (husband, wife, 5-year-old daughter, and retired parents) seeking a 600万 budget home with specific requirements for space, schools, and accessibility. Candidate A matches this profile exactly: he is a Beijing-based entrepreneur with a 5-year-old daughter and retired parents, living in Haidian District. The document's emphasis on Haidian/CBD areas, school districts (育新学校, 实验二小), and financial planning aligns with Candidate A's status as a tech entrepreneur with high-income stability and family-oriented priorities. Candidates B (Shanghai-based, different family structure) and C (Suzhou-based, older demographic) lack the Beijing-specific context and family composition described in the report.",
+    "model": "solar-pro",
+    "prompt_chars": 32329,
+    "latency_sec": 2.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9747,
+    "output_tokens": 179,
+    "total_tokens": 9926,
+    "api_response_id": "81974202-fe3b-4724-bb20-ae4695d5a593",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task47_User12_seed1",
+    "stage": "plan",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document explicitly mentions living in Haidian District, Beijing, with a 5-year-old daughter and grandparents involved in upbringing—matching Candidate B's profile exactly (Haidian residence, 5-year-old daughter, parents living together). The request's emphasis on evidence-based, scientific guidelines (WHO, pediatric sports medicine, primary studies) aligns with Candidate B's background as an AI entrepreneur with a Tsinghua Master's degree and strong orientation toward data, research, and technical rigor. The focus on cultivating lifelong healthy habits, structured weekly schedules, and dietary support (low-sugar considerations) reflects a detail-oriented, planning-focused parenting approach consistent with Candidate B's disciplined routine and rational decision-making style.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26230,
+    "latency_sec": 2.03,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5105,
+    "output_tokens": 154,
+    "total_tokens": 5259,
+    "api_response_id": "58a4ad76-15b4-466d-acd7-f000cbf769d7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User12_seed1",
+    "stage": "search",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document focuses on WHO/AAP physical activity guidelines for children (including 5-year-olds), child-friendly parks and botanical gardens in Haidian District, Beijing, and pediatric nutrition for young children. Candidate B is a 30-35-year-old AI entrepreneur living in Haidian District, Beijing, with a 5-year-old daughter—the exact age and location that align with the search queries. His profile shows strong interest in child development, family-oriented outdoor activities, and health/nutrition content, matching the document's focus on evidence-based guidelines for young children and local family-friendly venues. Candidates A and C have children of different ages (middle school son and 8-year-old daughter/5-year-old son respectively) and live in Harbin and Shanghai, making them less aligned with the Haidian-specific park content and the 5-year-old focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28032,
+    "latency_sec": 2.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5608,
+    "output_tokens": 188,
+    "total_tokens": 5796,
+    "api_response_id": "a7d00a33-321f-45be-a36b-eb3a71b1c3d4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User12_seed1",
+    "stage": "compress",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a research-oriented synthesis of physical activity guidelines for 5-year-old children, covering WHO/ACSM/CDC frameworks, developmental motor skills, and pediatric sports science. Candidate B is an AI entrepreneur with a 5-year-old daughter, highly educated (Tsinghua CS master's), and exhibits strong information-seeking behavior (browsing papers, saving technical articles, screenshotting insights). His profile aligns with the document's evidence-based, systematic framing and the specific focus on a 5-year-old child's developmental needs. Candidates A and C have children of different ages (middle school son, 8-year-old daughter/5-year-old son) and their content preferences lean toward finance, history, marketing, or practical lifestyle topics rather than the pediatric health/science synthesis presented.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30525,
+    "latency_sec": 3.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6125,
+    "output_tokens": 175,
+    "total_tokens": 6300,
+    "api_response_id": "14ae6c20-b9d2-4a61-8551-14db06d8d3c9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User12_seed1",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, evidence-based guide for a 5-year-old girl in Haidian District, Beijing, emphasizing exercise physiology, pediatric guidelines, and family-centered scheduling. Candidate A (Zhang Yu) is a 30-35-year-old AI entrepreneur living in Haidian with a 5-year-old daughter, a wife who is a freelancer, and parents who help with childcare—matching the family structure, location, and child's age/gender exactly. His profile shows a data-driven, research-oriented mindset (Master's from Tsinghua, reads papers, values evidence), a strong personal fitness routine (runs, gym, rock climbing), and a family-centered weekend lifestyle, all of which align with the document's scientific framing, emphasis on FMS and developmental psychology, and practical multi-generational scheduling. Candidates B and C differ in location (Harbin, Shanghai), child demographics (son in middle school; 8-year-old daughter and 5-year-old son), and overall framing priorities, making A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32527,
+    "latency_sec": 2.53,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6360,
+    "output_tokens": 224,
+    "total_tokens": 6584,
+    "api_response_id": "dfe874ef-ca05-4c46-85b0-9010f0c7029f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

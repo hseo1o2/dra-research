@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task32_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document's emphasis on pet-friendly materials (scratch-resistant, easy-to-clean for a cat), ergonomic seating, and a detailed, data-driven shopping plan with budget allocation and comparison dimensions aligns closely with Candidate A's profile as a data analyst who is a rational, detail-oriented consumer and recently adopted a cat. Candidate A's preference for thorough research, cost-effectiveness, and modern minimalist aesthetics matches the document's structured, analytical approach to soft furnishing planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24053,
+    "latency_sec": 19.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4706,
+    "output_tokens": 102,
+    "total_tokens": 4808,
+    "api_response_id": "f048b103-c0e2-48db-a50c-1c4401da6092",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The search queries focus on practical home furnishing decisions—tech fabric sofas (with cat-scratch resistance), zero-gravity recliners, flat-embedded refrigerators, and Haier washer-dryer sets—along with a 100k soft-decoration budget allocation for an 89m² apartment. Candidate A (Liu Lu) is a single young professional who recently adopted a cat, lives in a modern Shanghai apartment, is a rational, detail-oriented consumer who researches thoroughly before buying, and favors cost-effective, durable, functional products. Her profile directly aligns with the cat-friendly sofa concern, the emphasis on value-for-money appliances, and the budget-planning framing. Candidates B and C are less fitting: B has no pet and is more finance/investment-focused, while C is a married father with a Labrador and children, whose household priorities and spending patterns differ from the single, cat-owning, apartment furnishing context reflected in the queries.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24192,
+    "latency_sec": 3.8,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6137,
+    "output_tokens": 201,
+    "total_tokens": 6338,
+    "api_response_id": "a8d4b66d-005a-4c64-ab39-45927b8680e1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document is a detailed, data-driven furniture research report focused on cost-effectiveness, material specifications, and budget allocation for a specific apartment layout. Candidate A (Chen Hao) is a finance professional who values rational spending, cost-effectiveness, and thorough research before purchasing, and is considering getting a cat (aligning with the pet-friendly furniture focus). The report's emphasis on budget constraints, technical specifications, and practical recommendations matches A's meticulous, data-oriented decision-making style and frugal yet quality-conscious consumption patterns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6379,
+    "output_tokens": 114,
+    "total_tokens": 6493,
+    "api_response_id": "9f708816-d1a3-4d16-8f36-c8ca0715e454",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven home furnishing plan for a single professional in Shanghai with a recently adopted cat, matching Candidate C (Liu Lu) almost perfectly. The report's emphasis on rational budget allocation, ergonomic and pet-friendly material specifications, and systematic shopping matrices reflects a data analyst's preference for thorough research and long-term value. Candidate C's profile—single, living alone in a modern Shanghai apartment, recently adopted an orange tabby cat, and characterized as a practical, detail-oriented consumer who favors high-quality durable goods—aligns directly with the document's focus on an 89㎡ space, cat-scratch-resistant fabrics, and a ¥100,000 budget for furnishing a home. Candidates A and B do not match: A has a large family with a dog and children, while B is single but has no pet and is still considering adoption, making C the clear best fit.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 3.02,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6405,
+    "output_tokens": 204,
+    "total_tokens": 6609,
+    "api_response_id": "6647248a-13ee-47fd-b043-d3770be143ad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

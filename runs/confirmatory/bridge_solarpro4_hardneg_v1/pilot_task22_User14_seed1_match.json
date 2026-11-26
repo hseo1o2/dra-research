@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User20"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The research brief explicitly targets a 28-32-year-old single male freelance illustrator living in Shanghai with variable income and no debt, which directly matches Candidate B's profile (Lin Nan). The document's focus on structuring retirement contributions around fluctuating freelance income, lacking employer-sponsored corporate annuity, and integrating annuity insurance, supplemental medical insurance, and long-term care services aligns with the financial planning needs of a self-employed creative professional. Candidate A is a divorced single mother and café owner, while Candidate C is a copywriter at an advertising company—neither matches the specified occupation, gender, or family status.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26083,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5015,
+    "output_tokens": 133,
+    "total_tokens": 5148,
+    "api_response_id": "d8d1c3af-f67f-473c-b8db-2c8aff76dabe",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document focuses on Shanghai's Huhuibao supplementary medical insurance and flexible employment social security rules, which directly align with Candidate A's profile as a freelance illustrator in Shanghai. As a freelancer, Lin Nan would need to navigate flexible employment social security contributions and would benefit from understanding supplementary insurance options like Huhuibao that cover pre-existing conditions. The content's practical, policy-oriented framing matches a self-employed creative professional managing their own healthcare and social security arrangements, rather than a café owner (B) or advertising copywriter (C) who would have employer-provided benefits.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25320,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5339,
+    "output_tokens": 128,
+    "total_tokens": 5467,
+    "api_response_id": "4ce22a67-ef3f-4627-836d-d59958469ec4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document focuses on China's personal pension system (Geren Yanglaojin), commercial annuities, and Shanghai's supplemental medical insurance (Huhuibao), with specific emphasis on flexible employment and self-employed individuals. Candidate A (Lin Nan, freelance illustrator) directly matches this target audience as a freelancer in Shanghai who would need to navigate these insurance and pension options. The document's detailed coverage of variable income management, tax deductions, and flexible contribution mechanisms aligns with a freelancer's financial planning needs, while the Shanghai-specific insurance information matches Lin Nan's residence. Candidates B and C, while also in Shanghai, have more stable employment situations (advertising copywriter and café owner) that make the flexible employment focus less central to their immediate concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29044,
+    "latency_sec": 2.34,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5972,
+    "output_tokens": 164,
+    "total_tokens": 6136,
+    "api_response_id": "4d084dc3-4021-4b79-ba0d-64a7cca4bb9d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is a detailed 30-year retirement and financial plan specifically tailored for a freelance illustrator in Shanghai, addressing income volatility, tax optimization for labor/service income, and a three-pillar pension architecture. Candidate C matches this exactly: a 28-32-year-old male freelance illustrator based in Shanghai with a background in illustration design, commercial project experience, and a single lifestyle. The document's focus on cash flow smoothing, tiered emergency reserves, and personal pension tax advantages directly aligns with the financial and professional realities of a freelance creative professional like Lin Nan, making Candidate C the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5924,
+    "output_tokens": 133,
+    "total_tokens": 6057,
+    "api_response_id": "50a8c764-e7ac-48b9-b8d2-d8e816457798",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

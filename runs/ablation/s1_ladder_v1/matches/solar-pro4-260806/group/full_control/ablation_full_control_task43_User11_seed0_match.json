@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically addressing non-compete agreements for algorithm engineers under PRC law, with detailed references to Hangzhou, Zhejiang Province, and technical roles such as core architects and lead engineers. Candidate C is an algorithm engineer living in Hangzhou with a background in AI and recommendation systems from Zhejiang University, making them the direct target audience. The document's focus on technical personnel classification, trade secrets versus human capital, and compensation obligations aligns precisely with the professional concerns and geographic context of Candidate C, whereas Candidates A and B have unrelated occupations and locations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 1.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6000,
+    "output_tokens": 121,
+    "total_tokens": 6121,
+    "api_response_id": "62f0082a-3434-445c-be2b-0fec99abbde1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

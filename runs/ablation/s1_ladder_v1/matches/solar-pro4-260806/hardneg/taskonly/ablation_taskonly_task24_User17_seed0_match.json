@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task24_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User17",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured insurance comparison guide focused on a specific coastal location (Xiamen) with a 300,000 RMB indoor property valuation and a 3,000–5,000 RMB annual premium budget. It emphasizes risk assessment, clause analysis, and rational decision-making between three major insurers. Candidate A (Liu Qiang) best matches this profile: he is a pragmatic, detail-oriented manager with an MBA who values cost-effectiveness, makes data-driven decisions, and has a high-value household (high-end community, children's education investments). His age (30-35) and family status align with the property valuation and insurance needs described. Candidates B and C are less likely: B is a head nurse in Beijing with different priorities (health, pets, lower-risk environment), and C lives in Harbin, a non-coastal city with no relevance to the Xiamen typhoon/earthquake risk focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.44,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10151,
+    "output_tokens": 207,
+    "total_tokens": 10358,
+    "api_response_id": "2cca322b-3cf1-4baa-8940-614ce95e39e4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

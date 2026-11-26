@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task7_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User7",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a structured, execution-oriented research planning brief that emphasizes market research methodology, tech architecture, business model feasibility, and financing—priorities that align closely with Candidate C's data analyst background, systematic decision-making style, and focus on efficiency, evidence-based planning, and product/management career goals. Candidates A and B are graduate students in humanities/psychology with more qualitative, content- and community-oriented interests, making them less likely to frame the request around technical architecture, monetization models, and risk/financing strategy.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24371,
+    "latency_sec": 1.6,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4712,
+    "output_tokens": 119,
+    "total_tokens": 4831,
+    "api_response_id": "145c2155-7bea-4f55-9816-f0ff2dd9a087",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task7_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User7",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": false,
+    "reasoning": "The document focuses on AI tool adoption habits, pain points, and willingness to pay among university students, with a strong emphasis on empirical research (UTAUT2), EdTech metrics (LTV, CAC, DAU/MAU), and market disruption cases (Chegg, Khanmigo). Candidate A, a graduate student in new media and public opinion research, aligns closely with this framing: their academic background, critical thinking orientation, data analysis skills (Python), and content preferences (saving articles on social issues and technological developments, following research trends) match the analytical, research-oriented perspective of the document. The document's blend of user behavior analysis, EdTech business metrics, and technology adoption research reflects the interests of someone studying media/technology impacts on society, rather than a clinical psychology student (B) or a data analyst focused on corporate metrics (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25398,
+    "latency_sec": 2.4,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5078,
+    "output_tokens": 186,
+    "total_tokens": 5264,
+    "api_response_id": "3037bf9a-3199-4978-a4c4-0c3c4505f7ef",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task7_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User7",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User7",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a structured business research report focused on AI EdTech market strategy, student behavior, monetization models, and unit economics metrics (LTV, CAC, token costs). This content framing aligns most closely with Candidate A, a data analyst with a statistics background who values data-driven decision-making, detailed research, and business analysis. The report's emphasis on quantitative metrics, market research methodologies, and business plan frameworks reflects a professional analyst's perspective rather than an academic researcher (Candidate B) or psychology student (Candidate C). Candidate A's profile shows she saves articles on technology and business analysis, uses data tools extensively, and approaches decisions with logical rigor—all consistent with producing or consuming this type of market research document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28145,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5545,
+    "output_tokens": 162,
+    "total_tokens": 5707,
+    "api_response_id": "0fdeae64-aca1-480f-8e38-0555d71771b0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task7_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User7",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User18",
+      "User7"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a strategic launch blueprint for an AI EdTech startup targeting university students, with deep emphasis on learning pain points, academic seasonality, and student-specific WTP. Candidate A is a graduate student in Clinical Psychology currently pursuing a master's degree, making her the only candidate who is an actual university student and thus the most natural audience for a student-focused EdTech launch strategy. Her behavioral profile—heavy use of learning apps, uploading study notes to the cloud, time management focus, and rational cost-conscious consumption—aligns closely with the document's priorities around study workflows, tool fragmentation, and price sensitivity. Candidates B and C are working professionals or have different occupational focuses, making them less aligned with the student-centric framing of the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30147,
+    "latency_sec": 2.11,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5814,
+    "output_tokens": 161,
+    "total_tokens": 5975,
+    "api_response_id": "ba12b853-0c3d-479a-af94-1fbfc3abf439",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

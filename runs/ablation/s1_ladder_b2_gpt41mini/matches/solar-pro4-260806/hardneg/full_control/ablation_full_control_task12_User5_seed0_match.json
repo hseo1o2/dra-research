@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document explicitly identifies its target audience as a '机械自动化专业的研究生' (graduate student in mechanical automation) and frames the self-study plan around rational, analytical thinking with structured CBT/DBT tools, Chinese-language book editions, and free online courses from Yale/UC Berkeley/UPenn/Leiden. Candidate C (Han Lei) is a male graduate student in Mechanical Automation, calm and detail-oriented, a rational consumer who uses Trello for time management, and whose content preferences and decision-making style align with the report's systematic, evidence-based, and cost-effective approach. Candidates A and B are law and clinical psychology students respectively, whose backgrounds and framing priorities differ from the document's stated audience and analytical orientation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30249,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8159,
+    "output_tokens": 162,
+    "total_tokens": 8321,
+    "api_response_id": "5840d93a-a25d-4184-b095-616120acd603",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

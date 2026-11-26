@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User15",
+      "User18",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "The document explicitly names 'Lin Nan' and describes a 30-year-old male freelance illustrator in Shanghai with a Suzhou hometown, which directly matches Candidate A's identity attributes. The report's focus on variable freelance income, self-funded social security, and the absence of employer-sponsored pensions aligns with Candidate A's career profile, while the conservative-to-moderate risk appetite and emphasis on capital preservation reflect the personality and decision-making style described for Lin Nan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26369,
+    "latency_sec": 1.58,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5231,
+    "output_tokens": 102,
+    "total_tokens": 5333,
+    "api_response_id": "efc0623c-f2bc-4161-8428-8a95dcab16f5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

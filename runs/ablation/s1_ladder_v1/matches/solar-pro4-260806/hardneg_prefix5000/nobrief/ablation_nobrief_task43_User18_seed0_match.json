@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task43_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report specifically focused on data analysts facing non-compete restrictions, covering topics like the legal validity of non-compete clauses, compensation standards, and legal remedies. Candidate C (Liu Lu) is a 25-30 year old female data analyst working at an internet company in Shanghai, which directly aligns with the document's target audience and subject matter. The report's detailed discussion of data analysts' legal rights, the distinction between general professional skills and trade secrets, and the practical guidance on protecting job-seeking rights all resonate with a young data professional's career concerns. In contrast, Candidate A is a 40-45 year old SOE manager with no data analysis background, and Candidate B is a 30-35 year old marketing manager, neither of whom would be the primary audience for this highly specialized legal guidance for data analysts.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27743,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8135,
+    "output_tokens": 195,
+    "total_tokens": 8330,
+    "api_response_id": "6f37ca73-a42d-46cb-a67f-3a5f5a4a6f7d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

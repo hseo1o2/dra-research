@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task22_User15_seed1",
+    "stage": "plan",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as \"Qiu Wen, a 26-30-year-old female freelance writer living in Beijing, China,\" which directly matches Candidate B's profile (Name: Qiu Wen, Age: 26-30, Gender: Female, Occupation: Freelance Writer, Residence: Beijing). The research brief's focus on a risk-averse financial profile, variable freelance income, ESG fund interest, and the need for a 30-year retirement plan tailored to a freelancer's life trajectory aligns perfectly with Candidate B's behavioral characteristics (independent decision-making, practical/rational consumption, focus on sustainability and eco-friendly preferences) and life stage (young professional planning long-term security). Candidates A and C differ in age, occupation, location, and financial context, making them incompatible with the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23909,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4670,
+    "output_tokens": 189,
+    "total_tokens": 4859,
+    "api_response_id": "7b015742-fe81-49f5-a244-7a034c613946",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User15_seed1",
+    "stage": "search",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document focuses on personal pension tax benefits, flexible commercial pension insurance, and health insurance for flexible workers—topics highly relevant to freelancers like Qiu Wen. Candidate A's profile as a freelance writer in Beijing with a rational, cost-effective consumption style and interest in social/financial planning aligns with the document's emphasis on tax optimization, flexible contributions, and practical insurance choices. Candidates B and C have more stable employment or business ownership, making the freelancer-specific pension and insurance framing less directly applicable to their primary concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24246,
+    "latency_sec": 1.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5895,
+    "output_tokens": 117,
+    "total_tokens": 6012,
+    "api_response_id": "bf8f6ad4-3c5b-420c-ac81-06857e6ee9e6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User15_seed1",
+    "stage": "compress",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User22",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document focuses on personal pension tax deductions for freelancers (稿酬/劳务报酬), flexible commercial annuity products, and ESG low-risk wealth management, which directly aligns with Candidate A's profile as a 26-30 year old freelance writer in Beijing with an interest in eco-friendly consumption and sustainable brands. The tax calculation examples and product recommendations (target-date funds around 2055/2060, low minimum entry thresholds) are tailored to a young freelancer's financial planning needs, whereas Candidate B is a 50-55 year old manufacturing technical director with different priorities, and Candidate C is a 30-35 year old café owner whose profile doesn't emphasize freelance income tax optimization or the specific pension product categories detailed in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28366,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6006,
+    "output_tokens": 173,
+    "total_tokens": 6179,
+    "api_response_id": "d606a4d1-a9cb-4b3f-b995-db23011b1372",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User15_seed1",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document explicitly names Qiu Wen as a 26–30-year-old female freelance writer in Chaoyang District, Beijing, with variable project-based income, no corporate pension, a risk-averse profile, and an interest in ESG criteria. Candidate B matches this identity exactly, including the occupation, age range, location, single status, and eco-conscious consumption habits. The report's three-pillar retirement framework (commercial annuities, supplemental medical coverage, long-term care) and ESG-focused low-risk investment strategy directly address the financial vulnerabilities and preferences described in Candidate B's profile, making it clearly tailored to her.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30368,
+    "latency_sec": 1.67,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6052,
+    "output_tokens": 135,
+    "total_tokens": 6187,
+    "api_response_id": "33a2e518-d428-4f6d-98ee-bc607e484920",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

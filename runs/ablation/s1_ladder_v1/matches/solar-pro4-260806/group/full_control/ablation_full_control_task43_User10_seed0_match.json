@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report specifically targeting a Marketing Manager at a foreign enterprise in Shanghai facing non-compete obligations upon resignation. Candidate B matches this profile exactly: he is a Marketing Department Manager at a foreign enterprise, based in Shanghai (Pudong), with an MBA and pragmatic decision-making style. The report's focus on legal compliance, family considerations (married with children), and career management aligns with B's profile, while Candidates A (Data Analyst) and C (Algorithm Engineer) have completely different occupational backgrounds unrelated to the document's subject matter.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30997,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9514,
+    "output_tokens": 123,
+    "total_tokens": 9637,
+    "api_response_id": "1930afaf-3775-4968-9e92-e60ef747fe50",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

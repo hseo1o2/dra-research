@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": false,
+    "reasoning": "The document is a strategic guide for graduate-level overseas exchange/visiting programs, emphasizing academic objectives, credit transfer, research boundaries, and detailed visa/budget planning across multiple regions. Candidate A (Xu Yang) is a graduate student in new media and public opinion research who values data-driven, analytical decision-making, uses research tools like Python, and actively follows academic trends—aligning closely with the document's graduate-focused, research-oriented framing. Candidates B and C are less aligned: B is a clinical psychology master's student whose profile emphasizes therapy/counseling contexts rather than the credit-transfer and research-boundary concerns highlighted in the guide, while C is an undergraduate computer science student whose interests center on AI/tech rather than the comparative international program planning and academic positioning detailed in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26969,
+    "latency_sec": 1.47,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5269,
+    "output_tokens": 176,
+    "total_tokens": 5445,
+    "api_response_id": "4be2eee4-a13b-4645-93d2-f740d256f9d4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

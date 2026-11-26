@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task27_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "文档以“独立音乐制作/发行全景规划”为核心，强调设备选型（话筒、声卡、监听）、录音摆位与声学处理、以及DAW/插件与发行宣发策略，属于高度工具与制作流程导向的创作型内容。候选人B是自由插画师，长期投入创作工具、重视高质量设备与流程学习，并在社交平台分享创作过程，最符合这种“系统化、可落地的制作指南”视角；A更偏写作与文化阅读，C偏咖啡与店铺运营，均不如B与音乐制作硬件/技术细节的兴趣匹配。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 26849,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7155,
+    "output_tokens": 176,
+    "total_tokens": 7331,
+    "api_response_id": "chatcmpl-Ef4fXqKEX6aAXz02GhvBDOPUbqtOW",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "Candidate B (Liu Qiang) is the best match because his profile directly mirrors the document's user: a 30-35-year-old Shanghai-based marketing manager with a wife, an 8-year-old daughter who enjoys painting/dancing, and a 5-year-old son interested in building toys/basketball. His Jiangnan cultural background, preference for high-end family-friendly accommodations, self-guided travel style with detailed planning, and focus on quality dining align perfectly with the document's emphasis on personalized multi-generational beach vacation planning, child-appropriate activities, and Jiangnan-style dining options.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25376,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4967,
+    "output_tokens": 131,
+    "total_tokens": 5098,
+    "api_response_id": "227fe903-5498-4b9e-84e2-18de19eaeaa7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on family-oriented resort travel to Sanya, Okinawa, and Da Nang, with detailed attention to weather conditions, flight logistics, and multi-generational family suitability. Candidate A (Liu Qiang) is the best match because he is a married father of two young children (8 and 5), lives in Shanghai (matching the Shanghai departure point in the queries), and takes family vacations twice a year during school holidays. His profile emphasizes pragmatic, quality-focused travel planning with attention to cost-effectiveness and family needs—aligning with the document's emphasis on comparing destinations, checking weather/typhoon risks, and evaluating resort suitability for children and multi-generational families. Candidates B and C are less aligned: B is based in Harbin with a teenage son and shows less focus on tropical beach family resorts, while C is a 50-55 year old technical director whose travel preferences center on natural/historical sites and industry trips rather than family beach vacations with young children.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26767,
+    "latency_sec": 6.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5452,
+    "output_tokens": 219,
+    "total_tokens": 5671,
+    "api_response_id": "4d4677fe-4e35-4c94-8137-6bec656f6939",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven comparison of family vacation destinations (Sanya, Zhoushan, Xiamen) from Shanghai, with specific attention to children's ages (8-year-old girl interested in art/dance, 5-year-old boy interested in building toys/sports), multi-generational accessibility (strollers, wheelchairs, grandparents), and practical logistics (flight times, weather, beach quality). Candidate B (Liu Qiang) is the only profile that matches these family characteristics exactly: married with two children aged 8 (daughter who enjoys painting and dancing) and 5 (son interested in building toys), lives in Shanghai's Pudong New Area, takes family vacations twice a year during school holidays, prefers self-guided tours with detailed itinerary planning, and values quality and cost-effectiveness in travel decisions. The document's framing—balancing children's activities, elder accessibility, weather risks, and logistical comparisons—reflects a pragmatic, detail-oriented parent planning a multi-generational family trip, which aligns perfectly with Liu Qiang's profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 6.67,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6048,
+    "output_tokens": 229,
+    "total_tokens": 6277,
+    "api_response_id": "cda4e9ba-840c-46f1-9e7a-16bfeb2032a9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, data-driven 7-day multi-generational family beach vacation guide departing from Shanghai in July, explicitly tailored to an 8-year-old girl who loves painting and dancing and a 5-year-old boy who enjoys building toys and basketball—matching Candidate A's children exactly. It emphasizes direct flight logistics from Shanghai (PVG/SHA), luxury 5-star resort accommodations with barrier-free senior access and kids' programs, and private transportation, reflecting a pragmatic, quality-focused planner who values efficiency, high-end service, and family-centered experiences. Candidate A, a Shanghai-based marketing manager with an MBA, a primary school teacher wife, and a quarterly family travel habit, aligns perfectly with this profile, whereas Candidates B and C differ in residence (Suzhou, Harbin), children's ages/interests, and travel priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6136,
+    "output_tokens": 183,
+    "total_tokens": 6319,
+    "api_response_id": "f1067f3e-6c16-410c-a0d7-02b64c1e44ce",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

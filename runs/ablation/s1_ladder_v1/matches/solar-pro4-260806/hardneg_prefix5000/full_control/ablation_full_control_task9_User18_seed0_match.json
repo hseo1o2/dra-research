@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task9_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a career transition guide for a Data Analyst moving into an AI Product Manager role in Shanghai, explicitly referencing a Statistics background from Shanghai University of Finance and Economics (SUFE), PMP certification, and skills in Python/SQL/Tableau. Candidate C (Liu Lu) directly matches this profile: she is a Data Analyst with a Statistics degree from SUFE, is pursuing project management certifications, and aims to transition into product roles. The document's technical framing (LLM architecture, RAG, evals, token economics) aligns with her data-driven, analytical mindset and her active engagement with industry content on LinkedIn and Zhihu. Candidates A and B have mismatched occupations (Marketing Manager, Investment Manager) and educational backgrounds that don't align with the document's specific SUFE Statistics + Data Analytics + PMP foundation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5228,
+    "output_tokens": 182,
+    "total_tokens": 5410,
+    "api_response_id": "c3223a76-a8c4-41a9-9d56-b546489e5746",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

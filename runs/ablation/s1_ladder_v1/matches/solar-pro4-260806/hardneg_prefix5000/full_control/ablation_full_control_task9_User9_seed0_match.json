@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task9_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User12",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is explicitly titled as a transition guide for 'Zhao Li' and maps competencies from Product Operations, Advertising/New Media Communication, and Psychology to AI Product Management—exactly matching Candidate C's background. The content framing focuses on converting operational user intuition and qualitative research into AI evaluation metrics, which aligns with Candidate C's product operations role and psychology minor rather than the engineering or entrepreneurial perspectives of Candidates A and B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28506,
+    "latency_sec": 1.58,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5570,
+    "output_tokens": 95,
+    "total_tokens": 5665,
+    "api_response_id": "e973c267-1e06-4f7a-8820-c9c9303f13e2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "Candidate B (Liu Lu) is the best match because the document explicitly identifies the user as a 25-30-year-old female data analyst based in Shanghai with a statistics background, which aligns perfectly with Liu Lu's profile. The document's focus on conservative risk management, systematic investment plans, and comprehensive retirement planning reflects Liu Lu's rational, data-driven decision-making style and preference for long-term value. The detailed requirements for insurance product analysis, economic cycle adjustments, and health considerations match her meticulous, research-oriented approach to financial planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24441,
+    "latency_sec": 1.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4728,
+    "output_tokens": 128,
+    "total_tokens": 4856,
+    "api_response_id": "683f3daf-1668-4cfe-a7d0-2f50e00366c6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document focuses on China's personal pension policy, commercial annuity products, and retirement age reforms, with detailed attention to interest rate benchmarks (2.5% cap, 3.3% average settlement rate) and IRR comparisons. This content framing aligns with Candidate C, an investment manager at a securities company who regularly uses financial apps, saves financial data screenshots, and collects finance/economics articles. His professional background in finance and rational, data-driven decision-making style matches the document's analytical treatment of pension product yields and policy details. Candidates A and B have different primary interests (coffee culture/art for A, data analysis/tech for B) and lack the financial investment focus that would make this pension policy content most relevant.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24463,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5629,
+    "output_tokens": 159,
+    "total_tokens": 5788,
+    "api_response_id": "2210fb2f-9422-40d3-8351-4f890eec1b1b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document focuses on China/Shanghai pension, insurance, and retirement products, explicitly tailored for a conservative 25–30-year-old female data analyst. Candidate C (Liu Lu) matches this exactly: female, 25–30, data analyst at an internet company in Shanghai, with a rational, research-driven decision-making style and interest in financial planning. The content's emphasis on tax incentives, guaranteed rates, and supplemental medical insurance aligns with her analytical background and practical, long-term value-oriented consumption preferences.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28237,
+    "latency_sec": 1.61,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5968,
+    "output_tokens": 117,
+    "total_tokens": 6085,
+    "api_response_id": "6e0dfca8-9b26-4292-88aa-7fb2135b9723",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document explicitly targets a 25–30-year-old female data analyst based in Shanghai with a statistics background, conservative risk appetite, and strong financial foundation (debt-free, paid-off assets, high savings, mutual fund/stock experience). Candidate B matches this profile precisely: female, 25–30, data analyst, statistics major from Shanghai University of Finance and Economics, Shanghai-based, and demonstrates a rational, data-driven decision-making style with a focus on long-term value and cost-effectiveness. The report's emphasis on multi-pillar retirement planning, tax-advantaged personal pension accounts, medical insurance for occupational health issues (lumbar/cervical strain common among data analysts), and long-term care services aligns with B's practical, future-oriented mindset and her focus on health, efficiency, and structured planning. Candidates A (male investment manager) and C (café owner, divorced mother) diverge significantly in occupation, gender, age range, and financial context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30239,
+    "latency_sec": 2.64,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6177,
+    "output_tokens": 208,
+    "total_tokens": 6385,
+    "api_response_id": "69d752cb-02e1-4772-98cf-1b577ea5ab01",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

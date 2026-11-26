@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a detailed legal guide on non-compete clauses, economic compensation, and employee rights under Chinese labor law, with specific focus on technical personnel (e.g., algorithm engineers) and the distinction between general professional skills and core trade secrets. Candidate C (Li Zhuo) is an algorithm engineer with a strong technical background, matching the document's emphasis on technical roles, open-source frameworks, and the legal protection of general skills versus proprietary secrets. The document's practical, step-by-step legal guidance aligns with Li Zhuo's rational, detail-oriented, and independent decision-making style, as well as his interest in technology-related content and legal/regulatory awareness. Candidates A and B, while professional, do not align as closely with the technical and legal nuances central to the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 2.17,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8306,
+    "output_tokens": 168,
+    "total_tokens": 8474,
+    "api_response_id": "85bdffce-6608-4805-9cd0-fca70e797623",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

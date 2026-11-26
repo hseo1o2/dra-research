@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task27_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User1",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": false,
+    "reasoning": "The document is a detailed, budget-conscious production plan for an indie music album, emphasizing rational resource allocation, technical learning paths, and systematic time management. Candidate A (Xu Yang) best matches this framing: as a graduate student in new media/public opinion research with a journalism background, he is analytically minded, values data-driven planning, tracks expenses with budgeting apps, and has an interest in music (Jonathan Lee) and cultural content. The report's structured budget tables, emphasis on cost-effectiveness, and curated learning resources align with his rational, planning-oriented, and culturally engaged profile. Candidates B and C are less aligned—B is a CS undergrad focused on AI/tech with no music production interest, and C is a clinical psychology grad student whose interests center on psychology, pets, and Li Jian's music rather than the technical, budget-managed indie production workflow described.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26969,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7624,
+    "output_tokens": 193,
+    "total_tokens": 7817,
+    "api_response_id": "f09ba0b5-15dd-4f27-8526-f8659998066d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

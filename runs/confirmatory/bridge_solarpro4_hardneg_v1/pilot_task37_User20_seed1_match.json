@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task37_User20_seed1",
+    "stage": "plan",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User20",
+    "correct": true,
+    "reasoning": "Candidate C matches the document's specific details: the orange cat named 'Jinju' is explicitly mentioned in both, and the cooking preferences for Japanese bentos and Italian dishes align perfectly. The document's focus on a warm, artistic home atmosphere with natural materials and pet-friendly elements suits C's creative, design-conscious lifestyle as a copywriter who values aesthetics and recently adopted the cat. While Candidate A shares some artistic traits, the cat name and specific cuisine focus point directly to C, and Candidate B's profile (café owner, multiple pets, child) does not match the single-cat, partner-living scenario described.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25151,
+    "latency_sec": 9.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4898,
+    "output_tokens": 136,
+    "total_tokens": 5034,
+    "api_response_id": "7d92f3b7-3cbf-4c87-935d-db41a0656a52",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task37_User20_seed1",
+    "stage": "search",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document focuses on Shanghai apartment renovation costs, budget breakdowns, and noise regulations for residential construction. Candidate A (Guo Yuan) is a café owner in Shanghai's old town who values design aesthetics, regularly updates her café decorations, and has a strong interest in practical renovation information for her living space. Her profile shows she's detail-oriented about design and budgets, uses Xiaohongshu for design inspiration, and is a Shanghai resident who would be actively researching local renovation costs and regulations. The practical, budget-focused nature of the search queries aligns with her rational consumption style and her need to manage both her café and personal living space.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25859,
+    "latency_sec": 2.46,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5602,
+    "output_tokens": 145,
+    "total_tokens": 5747,
+    "api_response_id": "f8e55467-3cb9-4fc7-9686-fb5ad1b44f9d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task37_User20_seed1",
+    "stage": "compress",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document is a detailed, budget-conscious renovation guide for an 80 sqm Shanghai apartment that explicitly includes cat-proofing features (stainless steel mesh, wall-mounted cat steps, integrated litter box enclosure) and targets a 2B1L layout suitable for a small family. Candidate A (Guo Yuan) is a Shanghai-based café owner, single mother with a 5-year-old child, and owns three pets including two cats—making her the only profile whose household composition, location, and pet ownership align with the document's specific framing. Her preference for rational consumption, design aesthetics, and practical sustainability also matches the document's emphasis on cost optimization, material quality, and functional design.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29044,
+    "latency_sec": 8.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6525,
+    "output_tokens": 153,
+    "total_tokens": 6678,
+    "api_response_id": "3796d008-07cd-4a1d-9060-02d17bbbeb7e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task37_User20_seed1",
+    "stage": "write",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User20",
+    "correct": true,
+    "reasoning": "The document's detailed focus on Japanese bento preparation ergonomics, Italian cuisine workflow, and the specific cat name 'Jinju' directly aligns with Candidate C's profile (recently adopted orange cat named Jinju, learning to make Japanese bento, enjoys Japanese and Italian dishes). The renovation proposal's emphasis on functionality, aesthetics, and cost-conscious design (RMB 150,000 budget) matches Candidate C's rational consumption style and preference for mid-range design-oriented products. While Candidate A shares some similarities (illustrator, cat owner), the specific culinary focus and cat name point more precisely to Candidate C.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6114,
+    "output_tokens": 138,
+    "total_tokens": 6252,
+    "api_response_id": "92399343-c9ff-4835-8c46-7bbbe17db585",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on global AI compliance for a Beijing-based startup, emphasizing multi-jurisdictional data governance, cross-border infrastructure, and budget-constrained risk management. Candidate A, as a marketing manager in a foreign enterprise with an MBA and experience balancing Eastern/Western business practices, aligns with the document's pragmatic, cross-cultural approach to regulatory strategy. His role in a foreign enterprise and focus on cost-effective solutions (e.g., RMB 1M budget) match the report's emphasis on actionable compliance blueprints. Candidate B (state-owned enterprise manager) and C (data analyst) lack the hybrid international business perspective and operational budgeting focus central to the document.",
+    "model": "solar-pro",
+    "prompt_chars": 30743,
+    "latency_sec": 1.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6661,
+    "output_tokens": 159,
+    "total_tokens": 6820,
+    "api_response_id": "e99d7aa1-34b3-46c9-a5f6-272b730dd5e1",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

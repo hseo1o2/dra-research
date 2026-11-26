@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task32_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive, budget-conscious home furnishing guide for a 89㎡ three-bedroom apartment with a ¥100,000 budget, emphasizing family-oriented spaces (master bedroom, children's room/study, guest room for parents), pet-friendly materials (anti-scratch fabrics), and practical cost-effectiveness. Candidate A (Liu Qiang) is a married father of two with a Labrador, living in Shanghai's Pudong area, who values quality, cost-effectiveness, and family comfort—aligning perfectly with the document's focus on multi-functional family spaces, children's needs, pet considerations, and rational budget allocation. Candidates B and C are single professionals without children or pets, whose profiles don't match the family-centric, multi-room furnishing priorities evident in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10355,
+    "output_tokens": 171,
+    "total_tokens": 10526,
+    "api_response_id": "1cafed2b-7ef3-4105-87b9-cd5f0c4b702f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

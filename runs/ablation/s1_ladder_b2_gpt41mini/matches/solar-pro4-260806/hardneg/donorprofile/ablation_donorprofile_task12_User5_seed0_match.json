@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a personalized self-awareness and emotion management plan explicitly designed for a 22-25-year-old female with a psychology background, recommending CBT, DBT, mindfulness, and EQ resources. Candidate B (Wang Xue) is a 22-25-year-old female graduate student in Clinical Psychology, making her the only profile that matches the age, gender, and professional psychology background central to the document's framing. The content's emphasis on structured emotion regulation skills, academic course recommendations, and self-reflection aligns closely with a psychology graduate student's interests and learning habits, whereas Candidate A is a law undergraduate and Candidate C is a male mechanical engineering graduate student, neither of whom fit the document's target persona.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30463,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7942,
+    "output_tokens": 158,
+    "total_tokens": 8100,
+    "api_response_id": "5fe35815-61e8-41c8-9559-c128ba9fbd75",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

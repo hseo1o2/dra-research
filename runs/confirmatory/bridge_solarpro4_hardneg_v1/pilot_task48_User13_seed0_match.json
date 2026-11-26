@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task48_User13_seed0",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User13",
+      "User12"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as a single mother and café owner in Shanghai with a design/art background, seeking a 6-month art education plan for her 5-year-old child Xiaoyu. Candidate B is the only profile matching all these core attributes: female, café owner, single mother with a 5-year-old named Xiaoyu, based in Shanghai, with a design background and strong art/coffee culture influences. The document's emphasis on child-safe eco-friendly materials, artist/cultural introductions (Bossa Nova, art movements), family interaction strategies for a busy parent, and developmental psychology evaluation aligns with Candidate B's artistic, meticulous, and emotionally-connected personality, as well as her interest in art design, psychology content, and sustainable products. Candidates A and C are male, married, have different occupations (marketing manager, AI entrepreneur), and their children have different names and interests, making them poor matches.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25965,
+    "latency_sec": 2.2,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5058,
+    "output_tokens": 198,
+    "total_tokens": 5256,
+    "api_response_id": "bc1e5fb1-bf58-4cd6-b65f-5001dc3b23f2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User13_seed0",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on early childhood developmental milestones, arts education, and creative sensory activities (coffee grounds art, plane tree leaves, Suzhou Creek) for 5-year-olds, reflecting priorities of a parent who values artistic and experiential learning. Candidate C (Guo Yuan) is a café owner in Shanghai with a design/art background, a 5-year-old child, and strong interests in art, creativity, and local cultural spaces—aligning closely with the document's emphasis on arts education, sensory play, and Shanghai-specific cultural references. Candidates A and B are more technology/business-oriented with different family contexts (A has a 5-year-old daughter but focuses on AI/tech; B has an 8-year-old daughter and 5-year-old son with different interests), making C the best match for this arts-and-child-development-focused content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27680,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5500,
+    "output_tokens": 182,
+    "total_tokens": 5682,
+    "api_response_id": "b8029910-be98-463a-913a-6d3fb1bb6e38",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User13_seed0",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User13",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on early childhood arts education frameworks (Reggio Emilia, Orff Schulwerk, Dalcroze, Laban) and their application in home environments, emphasizing process art, emotional regulation, and parent-child co-creation. Candidate B (Guo Yuan) is a café owner with a design background, artistic sensibility, and a 5-year-old child—aligning closely with the document's focus on creative, arts-based parenting and home-based educational approaches. Her interest in art, design, and child development through creative activities matches the document's framing. Candidate A is an AI entrepreneur whose content preferences center on technology and business, not early childhood arts education. Candidate C has a 5-year-old son but his interests are building toys and basketball, and his profile emphasizes marketing/business content rather than arts education frameworks.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30173,
+    "latency_sec": 2.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5945,
+    "output_tokens": 178,
+    "total_tokens": 6123,
+    "api_response_id": "cfa4213a-18fd-4ca1-83c3-a83622dca8fa",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document explicitly targets a single mother running a boutique café in Shanghai with a design/art background, which directly matches Candidate A (Guo Yuan). The plan's integration of reclaimed café materials, Shanghai's Haipai cultural heritage, and references to Bossa Nova music align with Candidate A's café business, Shanghai location, artistic sensibility, and music preferences. The focus on emotional expression, process-oriented art, and developmental psychology also reflects Candidate A's values around creativity, emotional connection, and holistic child development.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32175,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6320,
+    "output_tokens": 115,
+    "total_tokens": 6435,
+    "api_response_id": "5b7a9bc2-989d-4c3b-b725-d777f0afde87",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

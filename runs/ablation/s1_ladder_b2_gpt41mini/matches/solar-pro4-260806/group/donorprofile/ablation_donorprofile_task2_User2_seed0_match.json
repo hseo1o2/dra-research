@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a comprehensive guide specifically for graduate students in Psychology and Clinical Psychology seeking overseas exchange or visiting programs, covering program types, credit transfer, visa requirements, and scholarships. Candidate B is a graduate student in Clinical Psychology at a prestigious Beijing university, making her the direct target audience. Her profile shows active engagement with psychology learning resources, academic exchange participation, and rational decision-making aligned with evaluating international program options. Candidates A (new media/journalism) and C (environmental studies undergraduate) have completely different academic backgrounds and would not be the primary audience for this specialized psychology-focused report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30246,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5979,
+    "output_tokens": 129,
+    "total_tokens": 6108,
+    "api_response_id": "78922942-b3f0-4be9-a309-22fd1872abe5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

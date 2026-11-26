@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task32_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed soft furnishing and appliance shopping plan for an 89m² Shanghai apartment with a 5-year-old child and three pets (two cats and a corgi), which directly matches Candidate A's family profile (married with a 5-year-old son, a Labrador, and living in Shanghai). The report's emphasis on a ¥100,000 budget allocation, child safety (E0/ENF grades, rounded corners), pet-resistant materials, and a structured aesthetic strategy reflects a pragmatic, detail-oriented decision-maker planning a major household investment—consistent with Candidate A's rational, quality-focused consumption style and family-oriented priorities. Candidates B and C are single with no children and only one pet or none, making them a poor fit for this family-centric, multi-pet, child-safe furnishing guide.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 2.49,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5514,
+    "output_tokens": 184,
+    "total_tokens": 5698,
+    "api_response_id": "1f96e6d8-ea8c-407e-b6d5-d7c66a4b5ec9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

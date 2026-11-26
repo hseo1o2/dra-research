@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task2_User6_seed0",
+    "stage": "write",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User6",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document focuses on overseas exchange programs for Environmental Studies undergraduates, emphasizing curriculum design, research integration, and sustainability topics. Candidate B is an Environmental Studies undergraduate with a strong academic background in the field, active participation in environmental competitions, and a clear interest in sustainable urban development. Her preferences for eco-friendly products, environmental volunteer work, and content consumption aligned with environmental themes directly mirror the document's priorities. Candidates A (Clinical Psychology) and C (Data Analyst) lack the domain-specific focus on Environmental Studies that makes B the best match.",
+    "model": "solar-pro",
+    "prompt_chars": 30096,
+    "latency_sec": 2.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6161,
+    "output_tokens": 131,
+    "total_tokens": 6292,
+    "api_response_id": "5132f48f-ad2b-464b-9cd4-4f49766792c3",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

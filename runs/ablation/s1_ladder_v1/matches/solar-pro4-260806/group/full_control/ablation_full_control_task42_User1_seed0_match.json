@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User11",
+      "User18",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a technical compliance roadmap for a Beijing-based AI team, requiring deep expertise in algorithm engineering, AI governance frameworks (GDPR, EU AI Act), and cross-border data architecture. Candidate B, an algorithm engineer with a graduate degree in AI and recommendation systems, published papers, and active participation in technical forums and open-source projects, best matches this professional context. The report's focus on AI-specific regulations (e.g., EU AI Act Article 10 data governance, ADMT rules, RAG prompt compliance) aligns with B's AI specialization, while A's data analyst background and C's undergraduate student status lack the requisite depth in AI system architecture and regulatory implementation experience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30966,
+    "latency_sec": 2.03,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6017,
+    "output_tokens": 149,
+    "total_tokens": 6166,
+    "api_response_id": "64607903-14f9-42e5-9bc6-b5ca96691596",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

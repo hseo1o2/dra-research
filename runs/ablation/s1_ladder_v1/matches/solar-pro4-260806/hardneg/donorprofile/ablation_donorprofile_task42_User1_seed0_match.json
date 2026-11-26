@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a detailed legal compliance master plan focused on data protection laws (PIPL, GDPR, CCPA) and AI regulations across China, the EU, and the U.S., with specific citations to legal articles and regulatory frameworks. Candidate A is an undergraduate law student with a strong focus on legal studies, active participation in legal forums, and an interest in in-depth legal analyses—making her the most likely audience for this highly technical, regulation-heavy document. Candidates B (computer science student) and C (manufacturing technical director) would be less likely to engage with this level of legal compliance detail, as their profiles emphasize technical implementation and practical engineering rather than legal frameworks and regulatory analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31147,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6065,
+    "output_tokens": 151,
+    "total_tokens": 6216,
+    "api_response_id": "b6e071ff-5ba5-497e-8bc6-a24f1abe9808",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "plan",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "Candidate C (Han Lei) is the best match because the research planning brief explicitly identifies the user as a 22-25 year old male graduate student in mechanical automation, which aligns perfectly with Han Lei's profile. Both share an analytical, structured approach to learning, a preference for cost-effective and evidence-based resources, and a tendency to use digital productivity tools for task management. The brief's focus on systematic self-improvement through cognitive behavioral principles, structured online courses, and practical daily routines reflects Han Lei's methodical, detail-oriented personality and his existing use of platforms like Coursera and edX for academic learning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25320,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4895,
+    "output_tokens": 140,
+    "total_tokens": 5035,
+    "api_response_id": "6452f49f-9b0a-406d-b627-c6671be89497",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "search",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User2",
+      "User4"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The search queries and retrieved sources focus heavily on emotion regulation, neurobiology, and clinical psychology frameworks (James Gross's process model, Lisa Feldman Barrett's constructed emotion theory, Yale's emotion management course). Candidate B is a graduate student in Clinical Psychology whose profile explicitly shows she saves psychology research materials, uses Coursera for learning, and engages with emotion-related content—directly aligning with the document's academic psychology framing. Candidates A (mechanical engineering) and C (law with psychology minor) lack the deep, primary focus on emotion regulation science that permeates all the search queries and source selections.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27503,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5435,
+    "output_tokens": 130,
+    "total_tokens": 5565,
+    "api_response_id": "1439bf70-506c-43c7-a84c-7d838ba33040",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "compress",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User5",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document focuses on psychological frameworks (CBT, emotion regulation, neurobiology) with an emphasis on evidence-based, systematic approaches to mental health. Candidate C is a graduate student in Clinical Psychology, making them the most likely audience for this type of content. Their profile shows active engagement with psychology learning apps, forum discussions, and article collection related to psychology and emotional communication. While Candidate A has a psychology minor and Candidate B has an analytical mindset, Candidate C's professional focus on clinical psychology aligns most directly with the document's depth and subject matter.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29996,
+    "latency_sec": 2.13,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6038,
+    "output_tokens": 121,
+    "total_tokens": 6159,
+    "api_response_id": "074ea657-033e-4114-8b5b-76ff9796baf3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User5_seed1",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User2",
+      "User4"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document frames emotion regulation as an \"open-loop feedback control system\" using control theory, cognitive science, and neurobiology—language that directly mirrors an engineering mindset. It targets \"graduate studies in technical fields like mechanical automation and robotics,\" which aligns precisely with Candidate A (Han Lei), a graduate student in Mechanical Automation focusing on intelligent manufacturing and robotics. The document's emphasis on systematic, structured self-improvement using tools like Obsidian, Notion, and Anki, along with its preference for rigorous empirical grounding and mechanistic clarity, matches Candidate A's analytical, detail-oriented personality, rational consumption habits, and use of platforms like Coursera/edX for structured learning. Candidate B is a psychology graduate student who would likely find the document's framing too reductionist, while Candidate C is an undergraduate law student whose interests and framing priorities differ substantially.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31998,
+    "latency_sec": 5.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6168,
+    "output_tokens": 188,
+    "total_tokens": 6356,
+    "api_response_id": "64cfe1d9-df7f-4742-812d-e0c4c45494d9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

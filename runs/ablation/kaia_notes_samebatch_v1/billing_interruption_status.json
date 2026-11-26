@@ -1,0 +1,115 @@
+{
+  "status": "blocked_google_prepaid_credits",
+  "saved_writer_responses": 102,
+  "planned_writer_responses": 120,
+  "matcher_calls_made": 0,
+  "writer_successes": 102,
+  "writer_errors": 15,
+  "successful_token_cost_estimate_usd": 3.49170525,
+  "saved_by_condition": {
+    "with_notes": 50,
+    "without_notes": 52
+  },
+  "missing": [
+    {
+      "source_run_id": "pilot_task12_User9_seed0",
+      "condition": "without_notes",
+      "taskid": 12
+    },
+    {
+      "source_run_id": "pilot_task38_User12_seed0",
+      "condition": "without_notes",
+      "taskid": 38
+    },
+    {
+      "source_run_id": "pilot_task2_User7_seed0",
+      "condition": "without_notes",
+      "taskid": 2
+    },
+    {
+      "source_run_id": "pilot_task4_User19_seed0",
+      "condition": "with_notes",
+      "taskid": 4
+    },
+    {
+      "source_run_id": "pilot_task47_User17_seed0",
+      "condition": "with_notes",
+      "taskid": 47
+    },
+    {
+      "source_run_id": "pilot_task17_User16_seed0",
+      "condition": "with_notes",
+      "taskid": 17
+    },
+    {
+      "source_run_id": "pilot_task42_User1_seed0",
+      "condition": "with_notes",
+      "taskid": 42
+    },
+    {
+      "source_run_id": "pilot_task22_User15_seed0",
+      "condition": "without_notes",
+      "taskid": 22
+    },
+    {
+      "source_run_id": "pilot_task12_User9_seed0",
+      "condition": "with_notes",
+      "taskid": 12
+    },
+    {
+      "source_run_id": "pilot_task29_User13_seed0",
+      "condition": "with_notes",
+      "taskid": 29
+    },
+    {
+      "source_run_id": "pilot_task2_User2_seed0",
+      "condition": "with_notes",
+      "taskid": 2
+    },
+    {
+      "source_run_id": "pilot_task9_User9_seed0",
+      "condition": "with_notes",
+      "taskid": 9
+    },
+    {
+      "source_run_id": "pilot_task27_User2_seed0",
+      "condition": "without_notes",
+      "taskid": 27
+    },
+    {
+      "source_run_id": "pilot_task33_User7_seed0",
+      "condition": "with_notes",
+      "taskid": 33
+    },
+    {
+      "source_run_id": "pilot_task48_User12_seed0",
+      "condition": "without_notes",
+      "taskid": 48
+    },
+    {
+      "source_run_id": "pilot_task4_User21_seed0",
+      "condition": "without_notes",
+      "taskid": 4
+    },
+    {
+      "source_run_id": "pilot_task37_User14_seed0",
+      "condition": "without_notes",
+      "taskid": 37
+    },
+    {
+      "source_run_id": "pilot_task37_User8_seed0",
+      "condition": "with_notes",
+      "taskid": 37
+    }
+  ],
+  "cause": "Google Gemini API 402 RESOURCE_EXHAUSTED: prepayment credits depleted",
+  "analysis_performed": false,
+  "partial_results_used_in_manuscript": false,
+  "resume_command": "DRA_ALLOW_EXTERNAL_API=1 open_deep_research/.venv/bin/python -m scripts.notes_samebatch --execute --phase writer --workers 8",
+  "following_steps": [
+    "execute --phase matcher",
+    "--analyze",
+    "build macros and integrate actual results into paper",
+    "rebuild and verify final PDF"
+  ]
+}

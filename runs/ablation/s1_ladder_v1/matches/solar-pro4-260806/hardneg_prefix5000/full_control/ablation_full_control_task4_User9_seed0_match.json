@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task4_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User6",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly targets an early-career professional (age 22–25) working in Product Operations in Beijing with an undergraduate background in Advertising (New Media Communication) and a minor in Psychology—attributes that match Candidate C exactly. The report's focus on bridging quantitative skill gaps (SQL, Python, A/B testing) while leveraging behavioral and experimental foundations aligns with Candidate C's user behavior analysis background and career acceleration goals, whereas Candidates A and B have entirely different occupations, locations, and educational backgrounds.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26821,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5327,
+    "output_tokens": 115,
+    "total_tokens": 5442,
+    "api_response_id": "430498c4-7753-4994-ba20-98e795796b1d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

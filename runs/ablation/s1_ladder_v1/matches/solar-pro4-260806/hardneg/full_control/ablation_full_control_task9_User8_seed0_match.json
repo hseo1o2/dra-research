@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task9_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The document is a transition guide for an Investment Manager at a Shanghai securities firm moving into an AI Product Manager role, explicitly referencing a finance degree, CFA Level 1, and quantitative modeling background. Candidate C is the only profile that matches this exact occupation (Investment Manager at a Securities Company) and educational background (Finance major from a Shanghai 211 university). The document's focus on bridging technical AI/ML gaps while leveraging financial analysis, quantitative modeling, and compliance skills directly aligns with Candidate C's profile as a finance professional seeking career development. Candidates A and B have completely different occupations (Marketing Manager and Data Analyst respectively) that do not match the document's target audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.71,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5809,
+    "output_tokens": 155,
+    "total_tokens": 5964,
+    "api_response_id": "2aaac17f-64a8-45a3-8d18-6bf9b7549a51",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

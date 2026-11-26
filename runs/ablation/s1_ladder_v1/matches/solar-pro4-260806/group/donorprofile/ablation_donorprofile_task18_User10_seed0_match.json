@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, structured business-leisure travel plan with explicit budget caps, flight comparisons, hotel amenities (gyms, lounges), and transit strategies—framing that aligns with a pragmatic, efficiency-oriented professional who plans self-guided trips and values cost-effectiveness and quality. Candidate B (Liu Qiang) best matches this profile: a marketing manager in a foreign enterprise with an MBA, accustomed to business trips, family vacations, self-planned itineraries, high-end chain hotels, and rational consumption, while also appreciating cultural and leisure experiences. Candidates A and C are less aligned—A is a technical director focused on domestic travel and manufacturing topics, and C is a supply chain manager who prefers domestic/eco-friendly travel and mid-range hotels, making B the strongest fit for the document's business-leisure balance, international scope, and planning depth.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31271,
+    "latency_sec": 2.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6500,
+    "output_tokens": 186,
+    "total_tokens": 6686,
+    "api_response_id": "bad4ff25-c3cb-43aa-8da1-341dcbfa105b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

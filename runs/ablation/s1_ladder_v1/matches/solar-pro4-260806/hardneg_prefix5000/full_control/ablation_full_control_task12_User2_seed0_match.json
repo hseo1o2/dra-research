@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly titled for 'Clinical Psychology Graduate Students' and provides an evidence-based self-improvement plan grounded in clinical modalities (CBT, DBT, ACT, MBSR, EFT) with clinician-level textbook recommendations. Candidate B is the only profile who is a graduate student in Clinical Psychology, making her the direct target audience. Her behavioral characteristics—using psychology learning apps, saving psychology articles, participating in psychology forums, and her empathetic, communication-oriented personality—align with the document's focus on emotional regulation, interpersonal effectiveness, and self-study of therapeutic frameworks. Candidates A and C are in unrelated fields (new media and computer science) and lack the clinical psychology context that the document presupposes.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26969,
+    "latency_sec": 2.2,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5236,
+    "output_tokens": 151,
+    "total_tokens": 5387,
+    "api_response_id": "abed2b33-8a5f-4694-b641-792fe5428d7b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

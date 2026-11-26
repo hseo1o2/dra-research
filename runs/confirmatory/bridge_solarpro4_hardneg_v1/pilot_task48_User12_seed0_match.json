@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task48_User12_seed0",
+    "stage": "plan",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document's focus on a 5-year-old daughter, Beijing-based family context, and structured research-oriented planning aligns closely with Candidate A's profile. Candidate A is a father of a 5-year-old daughter living in Haidian, Beijing, with a background in systematic thinking (AI entrepreneur, Master's from Tsinghua) that matches the request for evidence-based, structured activity plans. The emphasis on creativity development, emotional expression, and parent-child engagement reflects a parent invested in holistic early childhood development. Candidate B has a middle-school son and lives in Harbin, while Candidate C has an 8-year-old daughter and a 5-year-old son in Shanghai—neither matches the specific child age, gender, or location context as precisely as Candidate A.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25587,
+    "latency_sec": 2.57,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4989,
+    "output_tokens": 166,
+    "total_tokens": 5155,
+    "api_response_id": "6ff7daff-caa6-47f8-805d-5643dbd37803",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User12_seed0",
+    "stage": "search",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document focuses on early childhood developmental milestones and art education for 5-year-olds, which directly aligns with Candidate B's profile as a father of a 5-year-old daughter. His background as an AI entrepreneur with a master's degree suggests he would value research-based, multidisciplinary approaches to his child's development. The search queries emphasize both cognitive development frameworks (Piaget) and creative arts education (Kandinsky, process art, Reggio Emilia), reflecting a parent interested in holistic, evidence-informed early learning—consistent with Candidate B's emphasis on quality, education, and structured family engagement.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28032,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5603,
+    "output_tokens": 132,
+    "total_tokens": 5735,
+    "api_response_id": "134a2dde-8d9c-4287-8d69-149e8e1fbd3e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User12_seed0",
+    "stage": "compress",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a research summary focused on early childhood development (specifically 5-year-olds), covering developmental milestones, fine/gross motor skills, and the educational impact of art disciplines like visual arts, crafts, and dance. Candidate A is the best match because he is a father of a 5-year-old son and an 8-year-old daughter (who enjoys painting and dancing), and his wife is a primary school teacher—aligning perfectly with the document's focus on child development and art education. His profile as a pragmatic, detail-oriented manager who invests generously in children's educational expenses and extracurricular classes reflects the kind of parent who would seek out and value this type of research. Candidates B and C have children of different ages (B's daughter is 5 but he's an AI entrepreneur with tech-focused interests; C's son is in middle school), making A the most contextually aligned reader for this early childhood education research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30525,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6141,
+    "output_tokens": 199,
+    "total_tokens": 6340,
+    "api_response_id": "d1f23920-f1b6-45ff-98d0-7e1b64a4a4d1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a structured, research-grounded 6-month art education plan for a 5-year-old, emphasizing developmental milestones, multi-disciplinary engagement, and practical implementation. Candidate A is the strongest match: he has a 5-year-old son, a wife who is a primary school teacher (aligning with the educational framing), and a pragmatic, detail-oriented decision-making style that values structured planning and educational investment. His profile reflects a parent who would seek comprehensive, evidence-based guidance to support his child's development, consistent with the report's thorough, milestone-driven approach. Candidates B and C do not have a 5-year-old child (B has a 5-year-old daughter but is an AI entrepreneur with a tech-focused profile; C has a middle-school son), making A the most contextually aligned.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32527,
+    "latency_sec": 2.3,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6172,
+    "output_tokens": 174,
+    "total_tokens": 6346,
+    "api_response_id": "01feb604-2b4a-42ca-9dab-d992286e8db8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

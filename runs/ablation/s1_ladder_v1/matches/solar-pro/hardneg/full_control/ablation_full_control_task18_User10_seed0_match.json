@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on a dual-purpose business/leisure trip for a marketing executive, emphasizing budget constraints (¥30,000 RMB), premium airline comparisons, and centrally located business hotels in Berlin. Candidate B, a marketing manager in a foreign enterprise, aligns with this profile through his occupation, frequent business travel, and preference for high-end hotels with service quality. The document's emphasis on efficiency, cost-effectiveness, and cultural exploration mirrors B's pragmatic decision-making style, interest in modern urban environments, and travel preferences for combining work with family-friendly leisure activities. Candidates A (technical director) and C (state-owned enterprise manager) lack the marketing focus and international business travel patterns evident in the document.",
+    "model": "solar-pro",
+    "prompt_chars": 31377,
+    "latency_sec": 2.35,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7030,
+    "output_tokens": 167,
+    "total_tokens": 7197,
+    "api_response_id": "b4262d0b-490c-42f4-ad09-0544daaa2ed1",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

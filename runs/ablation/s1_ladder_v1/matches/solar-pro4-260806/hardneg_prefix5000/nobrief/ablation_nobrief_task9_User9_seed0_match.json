@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task9_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User12",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly names 'Zhao Li' as the target professional and frames the transition from Product Operations, New Media Communication, and Psychology into AI Product Management. Candidate C matches this identity exactly (Product Operations, Communication University, Psychology minor, age 22-25, Beijing-based). The report's emphasis on user empathy, behavioral design, and content persuasion frameworks aligns with Candidate C's creative, communication-oriented background, while the practical 6-month roadmap with low-code tools and portfolio building suits a junior professional rather than an experienced algorithm engineer (A) or AI entrepreneur (B).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28506,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5605,
+    "output_tokens": 130,
+    "total_tokens": 5735,
+    "api_response_id": "15101e60-27ea-499d-8815-6accfc08a92b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task24_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a highly practical, risk-focused insurance guide tailored to a coastal homeowner in Xiamen with a clear budget (¥3,000–5,000), specific asset valuation (~¥300,000 in indoor property), and concerns about natural disasters, claims efficiency, and value-added services. Candidate C (Guo Yuan, café owner, 30–35, divorced mother, Shanghai-based with Hangzhou roots) best matches this profile: she is an established urban professional with property ownership potential, a defined budget consciousness, and a pragmatic yet design/quality-aware consumption style. The report's emphasis on structured decision-making, risk mitigation, service quality, and post-purchase support aligns with her meticulous, business-minded, and service-oriented mindset. Candidates A and B are younger, single, creative professionals in Shanghai with no indicated property ownership, coastal risk exposure, or insurance-planning context, making them far less likely to be the intended audience for this homeowner-focused insurance comparison report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30373,
+    "latency_sec": 2.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10077,
+    "output_tokens": 215,
+    "total_tokens": 10292,
+    "api_response_id": "ee88f83c-4efe-441e-bbeb-f22a7f8e605a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

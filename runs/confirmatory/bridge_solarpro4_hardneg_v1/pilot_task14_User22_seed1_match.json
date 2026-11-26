@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task14_User22_seed1",
+    "stage": "plan",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "Candidate A (Ma Jianping) is the best match because the document's framing emphasizes safety, sustainability, injury prevention (lumbar strain), and practical gear advice—all priorities of a pragmatic, detail-oriented, rational consumer who values cost-effectiveness and practicality. The 50-55 age range, beginner running status, preference for morning/evening training on park trails and residential roads, and the focus on a structured yet flexible 12-week plan align closely with Ma's profile: a technical director who approaches problems systematically, exercises regularly (running, walking with his dog), prefers mornings and evenings, and favors practical, low-key solutions over high-end equipment.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24872,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4879,
+    "output_tokens": 145,
+    "total_tokens": 5024,
+    "api_response_id": "1897c02f-24e6-4529-b8ed-4d2afc82f3b0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User22_seed1",
+    "stage": "search",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document focuses on marathon training with run-walk ratios, dynamic warm-ups for lumbar strain, McGill Big 3 core stabilization for lower back protection, and RPE-based training for a 50-year-old beginner. Candidate B (Ma Jianping, 50-55, Technical Director) is the best match: he is in the target age range, runs three times a week for health and stress relief, has a pragmatic and detail-oriented personality suited to structured training plans, and his exercise goals of improving physical strength and endurance align with marathon preparation. The back-protection focus also resonates with a middle-aged runner's injury-prevention priorities. Candidates A (30-35, golf/yoga) and C (40-45, walks/jogs for neck issues) are less aligned in age, exercise intensity, and specific injury concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26618,
+    "latency_sec": 2.6,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5402,
+    "output_tokens": 184,
+    "total_tokens": 5586,
+    "api_response_id": "a8f8b93a-ac07-4e66-a31a-6d19ff242bef",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User22_seed1",
+    "stage": "compress",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document focuses on a 12-week marathon training plan for a beginner aged 50–55, emphasizing physiological risks, injury prevention, and the Jeff Galloway Run-Walk-Run method. Candidate C (Ma Jianping) is a 50–55-year-old male who runs three times a week, has recently started cycling, and values practical, health-oriented exercise with a rational, detail-oriented approach. His age, running habits, and pragmatic decision-making style align closely with the document's safety-conscious, method-driven framing for older novice runners. Candidates A and B are younger and lack the specific age-relevant physiological focus and marathon-training context present in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6473,
+    "output_tokens": 151,
+    "total_tokens": 6624,
+    "api_response_id": "f81f6c95-8541-4b02-b690-dd85f06cc537",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User22_seed1",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a highly technical, safety-focused marathon training guide specifically designed for a beginner runner aged 50–55 with a history of lumbar strain, emphasizing physiological constraints, structured progression, and injury prevention. Candidate A matches this precisely: he is a 50–55-year-old male who runs three times a week, aims to improve strength and endurance, and has a pragmatic, detail-oriented, engineering-driven mindset that aligns with the report's systematic, evidence-based framing. The other candidates are younger (40–45 and 30–35) and lack the specific age bracket, injury context, and technical depth that the document targets.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6685,
+    "output_tokens": 148,
+    "total_tokens": 6833,
+    "api_response_id": "d1b5a397-4b34-4adc-9186-22ec3a94cf08",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

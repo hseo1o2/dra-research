@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User14",
+      "User3",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User22",
+      "User3"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a 12-week marathon training plan specifically designed for beginner runners aged 50–55 with lumbar care needs, featuring a 6:00 AM wake-up and 10:00 PM bedtime routine. Candidate B (Ma Jianping) matches this age range exactly, has a daily routine of waking at 6 AM and sleeping at 10 PM, and already runs three times a week with fitness equipment at home. The document's emphasis on biomechanics, structured progression, and practical safety protocols aligns with Candidate B's pragmatic, detail-oriented personality and rational decision-making style. In contrast, Candidate A is a 28–32-year-old illustrator with yoga/Pilates habits and a later wake time, while Candidate C is a 17–20-year-old student with ping-pong as his primary sport and a 7 AM wake time—neither fits the age, health context, or lifestyle framing of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30450,
+    "latency_sec": 3.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6298,
+    "output_tokens": 210,
+    "total_tokens": 6508,
+    "api_response_id": "e1780eb1-f4c3-41fd-8538-562aded84fbf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive 30-year retirement security plan focused on annuity insurance, supplemental health protection, and long-term care services, with specific references to Shanghai's public LTCI system and Chinese regulatory frameworks. Candidate A (Liu Qiang) is a 30-35 year old married manager with two children, living in Shanghai's Pudong New Area, who is pragmatic, detail-oriented, and focused on long-term family financial planning. His profile aligns with the document's target audience: someone with sufficient income to invest in commercial annuities and insurance products, family responsibilities that motivate retirement planning, and a Shanghai-based context that matches the document's local policy references. Candidates B and C are single, younger, and more focused on career development and personal finance rather than comprehensive family retirement security.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 2.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5381,
+    "output_tokens": 172,
+    "total_tokens": 5553,
+    "api_response_id": "1bc68040-983d-4c93-afd6-0aa95b5c8a1e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

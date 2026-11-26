@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document explicitly frames flight selection for 'a business executive in supply chain management' and prioritizes punctuality, transit time, and working conditions—directly matching Candidate C's occupation as a Supply Chain Manager. The report's emphasis on ESG-aligned sustainable accommodation, eco-certifications, and cost-effectiveness in RMB aligns with Candidate C's pragmatic, efficiency-driven decision-making style and recent focus on eco-friendly consumption. Additionally, Candidate C resides in Chengdu (the departure city) and prefers self-planned itineraries with detailed logistics, which mirrors the report's comprehensive, data-driven structure.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28469,
+    "latency_sec": 2.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5722,
+    "output_tokens": 126,
+    "total_tokens": 5848,
+    "api_response_id": "79437ed1-2d3f-4570-8262-668fd83b24c8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

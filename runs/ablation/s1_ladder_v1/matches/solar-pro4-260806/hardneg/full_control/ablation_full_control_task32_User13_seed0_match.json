@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task32_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed soft-decor planning guide for a Shanghai 89㎡ home with a 5-year-old child and three pets (two cats + one corgi), with a ¥100,000 budget emphasizing safety, eco-friendly materials, and pet-friendly furnishings. Candidate A matches this exactly: she is a single mother in Shanghai with a 5-year-old child, owns an orange tabby, a ragdoll, and a corgi, and has an artistic, design-conscious background that aligns with the 'modern natural' aesthetic and emphasis on curated, high-quality, sustainable products. Candidates B and C lack the child and multi-pet household context, and their profiles do not reflect the specific maternal/pet-care priorities and budget framing of the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30124,
+    "latency_sec": 2.51,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9558,
+    "output_tokens": 171,
+    "total_tokens": 9729,
+    "api_response_id": "cf006be9-50b0-432e-8ebd-31b292210701",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

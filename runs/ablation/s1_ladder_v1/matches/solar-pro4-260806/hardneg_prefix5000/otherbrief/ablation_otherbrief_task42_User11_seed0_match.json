@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a compliance and risk management report for launching a global AI Agent product, targeting stakeholders who need to navigate multi-jurisdictional regulatory requirements (PIPL, GDPR, CCPA/CPRA) and AI-specific governance. Candidate C, as a Marketing Department Manager in a foreign enterprise with an MBA and experience in cross-border business operations, is the most likely audience: they would be responsible for ensuring product launches meet legal and reputational standards across China, the EU, and the U.S. The report's framing around data classification, consent mechanisms, and risk mitigation aligns with a managerial perspective focused on compliance strategy, market entry, and organizational risk management rather than the technical implementation focus of Candidates A and B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 2.09,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5511,
+    "output_tokens": 155,
+    "total_tokens": 5666,
+    "api_response_id": "6a7918d0-a723-4cf1-9bd2-28709c3d8d2c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

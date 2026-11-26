@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for undergraduate students with tight budgets, emphasizing low-cost nutrition (DIY electrolyte drinks, cheap candy substitutes for energy gels), campus-specific training locations (botanical garden, dormitory-based strength exercises), and integration with academic schedules (exam weeks, lab fatigue). Candidate A (Zhou Kai) is an undergraduate in Chengdu who values frugality, uses campus facilities like the botanical garden and ping-pong hall, and has a pragmatic, cost-conscious mindset—all strongly aligned with the guide's framing. Candidates B and C are graduate students or from different regions, and their exercise preferences (cycling, basketball) and slightly different life stages make them less fitting targets for this specifically undergraduate-focused, budget-conscious marathon training guide.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30362,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10032,
+    "output_tokens": 160,
+    "total_tokens": 10192,
+    "api_response_id": "dc0eb46b-07ee-4145-8182-b38f8a0489d1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

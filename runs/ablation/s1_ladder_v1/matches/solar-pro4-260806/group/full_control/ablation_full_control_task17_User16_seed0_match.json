@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a detailed, self-guided family travel plan departing from Harbin for a multi-generational group including elderly parents, a middle-school teenager, and adults interested in photography and sea fishing. Candidate B (Zhang Jianguo) is a Harbin-based state-owned enterprise manager with a middle-school son, elderly parents, a photography hobby, and a strong interest in fishing and family self-guided trips—aligning precisely with the document's geographic origin, family composition, activity priorities, and planning style. Candidates A and C are based in Beijing and Shanghai respectively, have different family structures (no elderly parents or middle-schoolers), and lack the specific combination of fishing, photography, and Harbin departure that the report centers on.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6020,
+    "output_tokens": 159,
+    "total_tokens": 6179,
+    "api_response_id": "305a6757-0abe-44dd-8325-feda0d938dae",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

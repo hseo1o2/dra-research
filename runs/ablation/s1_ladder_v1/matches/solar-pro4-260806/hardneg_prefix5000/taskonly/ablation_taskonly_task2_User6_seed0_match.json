@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task2_User6_seed0",
+    "stage": "write",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User6",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document is a comprehensive guide to overseas exchange and visiting student programs, with detailed analysis of environmental/sustainability-focused universities (NUS, NTU, Freiburg, Lund), cross-disciplinary environmental research, and eco-conscious program features. Candidate B is an Environmental Studies undergraduate with strong interest in sustainability, eco-friendly consumption, and environmental volunteering—aligning perfectly with the document's focus on environmental programs, sustainable development themes, and practical study abroad planning. Candidate A (Clinical Psychology graduate student) and Candidate C (Data Analyst) have different academic backgrounds and priorities that don't match the document's environmental/study-abroad exchange focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27096,
+    "latency_sec": 1.94,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7030,
+    "output_tokens": 137,
+    "total_tokens": 7167,
+    "api_response_id": "fccc9015-be6f-44b7-a5bc-a7a248d57079",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

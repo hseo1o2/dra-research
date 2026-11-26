@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a highly personalized retirement plan for Lin Nan, a freelance illustrator in Shanghai, emphasizing self-funded social insurance, tax-deferred individual pensions, and family-oriented health coverage (including parents' insurance). Candidate A (Liu Qiang) best matches this profile: he is a Shanghai-based professional in his 30s, married with children, values family security and long-term planning, and demonstrates the pragmatic, detail-oriented decision-making style reflected in the report's structured three-pillar architecture. While the document targets a freelance creative rather than a corporate manager, the financial priorities (capital preservation, guaranteed income floors, healthcare inflation protection, and multi-generational care) align closely with Candidate A's family-centric, security-focused lifestyle and rational, long-horizon planning approach, making him the most plausible intended audience or proxy reader for this type of comprehensive retirement security plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5343,
+    "output_tokens": 184,
+    "total_tokens": 5527,
+    "api_response_id": "99c91de3-5ec8-45cf-8d62-9f1fcec9dc90",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User15",
+      "User18",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a \"25–30-year-old female data analyst residing in Shanghai\" with a conservative risk profile and strong quantitative background. Candidate B (Liu Lu) matches this exactly: female, 25-30, data analyst, Shanghai-based, Statistics major with data modeling experience, and a rational, detail-oriented decision-making style aligned with the report's systematic, data-driven financial planning approach. Candidates A and C are creative professionals (illustrator, writer) in different cities, making them poor fits for this quantitatively-focused retirement security document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29369,
+    "latency_sec": 1.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6218,
+    "output_tokens": 135,
+    "total_tokens": 6353,
+    "api_response_id": "b3c3da08-9416-4553-887c-d259cd36b386",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

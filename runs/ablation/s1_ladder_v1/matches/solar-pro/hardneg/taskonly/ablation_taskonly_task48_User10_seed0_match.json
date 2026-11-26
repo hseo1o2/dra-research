@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on a six-month interdisciplinary art education program tailored for an 8-year-old girl (preferring painting, expressive dance, and visual storytelling) and a 5-year-old boy (interested in building, sports, and 3D structures). Candidate C, a marketing manager with an 8-year-old daughter and 5-year-old son matching these exact interests, aligns perfectly. The program's emphasis on combining Western art (e.g., Orff, Reggio Emilia) with Jiangnan culture (Suzhou gardens, water towns) resonates with Candidate C's Jiangnan roots and modern Shanghai lifestyle. The structured, goal-oriented curriculum also mirrors his pragmatic, family-focused decision-making style, unlike Candidates A (engineering background, older son) or B (nursing focus, no mention of children's art interests).",
+    "model": "solar-pro",
+    "prompt_chars": 30008,
+    "latency_sec": 2.2,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10845,
+    "output_tokens": 192,
+    "total_tokens": 11037,
+    "api_response_id": "ed6924c3-21f0-4205-bb66-5bcc921ec1e7",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

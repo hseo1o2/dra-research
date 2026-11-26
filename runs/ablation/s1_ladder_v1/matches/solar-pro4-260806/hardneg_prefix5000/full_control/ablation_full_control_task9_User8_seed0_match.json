@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task9_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The document is explicitly titled as a transition guide for an \"Investment Manager at a Shanghai securities firm\" moving into an AI Product Manager role, which directly matches Candidate C's occupation and background. The content heavily emphasizes finance-specific transferable skills (DCF, valuation, quantitative modeling, compliance/risk management) and frames AI PM competencies through a lens of technical upskilling and ROI evaluation—aligning with Candidate C's finance degree, analytical decision-making style, and pragmatic, cost-conscious consumption patterns. Candidate A is a marketing manager with an MBA, and Candidate B is a data analyst, neither of whom match the investment management context that anchors the entire report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 1.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5213,
+    "output_tokens": 150,
+    "total_tokens": 5363,
+    "api_response_id": "cf81f8c2-9c0f-4763-86f9-a75e7086a0ad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

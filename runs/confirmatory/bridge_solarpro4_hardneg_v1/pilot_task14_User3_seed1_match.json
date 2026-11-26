@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task14_User3_seed1",
+    "stage": "plan",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User3",
+      "User5"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document's request for a 12-week marathon plan with 5 training days, 1-hour sessions, park/road running around campus, and dynamic scheduling for a 7 AM–11 PM student routine aligns closely with Candidate A's profile: an undergraduate student with a structured daily schedule, on-campus exercise habits (basketball, jogging, yoga), and a detail-oriented, research-driven approach to planning. Candidate A's preference for practical, evidence-based resources and adaptability to a busy academic routine matches the brief's emphasis on reliable sports science methodologies and flexible workout adjustments. Candidates B and C are less fitting—B has more limited running experience and a different exercise focus (ping-pong, rural background), while C is a graduate student whose primary exercise is cycling rather than running, making A the strongest match for this beginner-runner marathon training context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23640,
+    "latency_sec": 2.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4588,
+    "output_tokens": 185,
+    "total_tokens": 4773,
+    "api_response_id": "d3807b79-5eae-49aa-a3b4-fe61b78490c6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User3_seed1",
+    "stage": "search",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User3",
+      "User5"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document focuses on structured, evidence-based beginner marathon training with detailed schedules, run-walk ratios, and injury prevention metrics (ACWR), reflecting a systematic, data-oriented approach. Candidate A is an introverted, detail-oriented computer science student who values practical, research-backed information, uses fitness trackers, and has recently started gym memberships and jogging—aligning with the document's emphasis on structured planning, measurable progress, and exercise science. Candidates B and C are mechanical engineering students whose exercise preferences center on ping-pong, rock climbing, and cycling rather than marathon running, making them less likely audiences for this specific running-focused content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25867,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5275,
+    "output_tokens": 139,
+    "total_tokens": 5414,
+    "api_response_id": "64d769df-cf6e-4fa6-a0e4-55ddfe5e717d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User3_seed1",
+    "stage": "compress",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is a detailed, practical 12-week beginner marathon training plan with week-by-week schedules, run-walk ratios, and injury prevention guidelines. Candidate A (Zhou Kai) is an undergraduate student who jogs occasionally, plays ping-pong for stress relief, and has a pragmatic, diligent personality that values detailed planning and cost-effective approaches. His exercise goals align with using physical activity for stress relief and health maintenance, matching the beginner-focused, structured nature of the training plan. Candidates B and C are more focused on cycling and basketball respectively, with B being a graduate student in mechanical automation and C a computer science undergraduate focused on AI—neither shows the same alignment with a beginner marathon training context as Candidate A, who already engages in jogging and values structured, practical exercise routines.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28360,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6275,
+    "output_tokens": 170,
+    "total_tokens": 6445,
+    "api_response_id": "14d0032b-177c-435a-9873-01af3cce3ea1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User3_seed1",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User3",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is a 12-week marathon training guide specifically designed for 'zero-foundation college students' with limited training time (about 1 hour per weekday), emphasizing safety, injury prevention, and cost-effective methods (RPE, talk test, no expensive equipment). Candidate B (Zhou Kai) is an undergraduate student with a pragmatic, frugal background, limited exercise experience (ping-pong and occasional jogging), and a cautious, research-oriented decision-making style that aligns with the guide's emphasis on evidence-based, low-risk training. His schedule (7 AM–11 PM routine) and campus-centered lifestyle also match the plan's time constraints. Candidate A is a graduate student with established cycling habits and a more advanced fitness base, while Candidate C is a CS undergrad focused on tech/AI with basketball and yoga routines—neither fits the 'zero-foundation novice' framing as closely as B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30362,
+    "latency_sec": 2.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9179,
+    "output_tokens": 194,
+    "total_tokens": 9373,
+    "api_response_id": "1952dce2-8e69-4488-9900-c4a2905f3d9d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User11",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User19",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is explicitly authored from the perspective of a Supply Chain Manager based in Chengdu planning a business trip to Berlin, which directly matches Candidate B's occupation, location, and travel planning context. Candidate B's profile also aligns with the document's emphasis on mid-to-high-end business hotels with sustainable practices, self-planned itineraries, immersive cultural experiences, and a pragmatic, efficiency-focused approach to budgeting and logistics. The other candidates (an algorithm engineer in Hangzhou and an investment manager in Shanghai) do not match the stated role, base city, or professional travel priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25950,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5056,
+    "output_tokens": 126,
+    "total_tokens": 5182,
+    "api_response_id": "be0b82b6-de2c-4463-b55a-abea50cd2557",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User11",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User19",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Chengdu (CTU) as a departure point, Berlin public transport (BVG tickets, zone ABC pricing), and Hainan Airlines flights—topics highly relevant to a Chengdu-based resident planning international travel. Candidate B is a supply chain manager living in Chengdu with a family, pragmatic travel preferences (self-planned itineraries, cost-conscious but comfortable), and an interest in Asian/international destinations. The search queries reflect practical trip planning (flight duration, exchange rates, local transit tickets) rather than investment analysis (A) or tech-focused travel (C). B's profile aligns with the document's framing of efficient, family-oriented, cost-effective travel logistics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27432,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5693,
+    "output_tokens": 154,
+    "total_tokens": 5847,
+    "api_response_id": "00686900-db83-440c-9249-78d09a29c41b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User11",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User8",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Chengdu-to-Berlin travel logistics, including flight routes, layover durations, and EUR/CNY exchange rates, which aligns with Candidate C's Chengdu-based residence and interest in international travel. Candidate C's pragmatic, efficiency-oriented decision-making style and preference for self-planned itineraries with cost considerations match the report's practical, data-driven framing. Additionally, Candidate C's background in logistics and supply chain management reflects an analytical approach to travel planning that mirrors the structured, comparative presentation of flight options and currency information in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30098,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7455,
+    "output_tokens": 121,
+    "total_tokens": 7576,
+    "api_response_id": "cc5e5331-9165-48fd-86a3-5e64dbe31bc3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User11",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User8",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is explicitly designed for a \"Chengdu-based Supply Chain Manager\" conducting a business trip to Berlin, which directly matches Candidate C's occupation (Supply Chain Manager) and permanent residence (Chengdu). The report's emphasis on eco-friendly practices (Green Key, ISO certifications, carbon footprint reduction), logistics efficiency, mid-to-high-end accommodations, and structured business frameworks aligns with Candidate C's stated preferences for eco-friendly consumption, pragmatic decision-making, and focus on efficiency and results. Candidate A is an Algorithm Engineer based in Hangzhou, and Candidate B is an Investment Manager in Shanghai—neither matches the document's stated target audience or the supply chain/logistics focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32100,
+    "latency_sec": 1.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6756,
+    "output_tokens": 152,
+    "total_tokens": 6908,
+    "api_response_id": "665a0b1c-9071-4496-ae1e-70831c9a6913",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

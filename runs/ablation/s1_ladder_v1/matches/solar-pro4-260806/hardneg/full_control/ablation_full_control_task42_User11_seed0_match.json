@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical compliance and infrastructure architecture report focused on AI agent data governance, algorithmic regulation (CAC filings, PIPL Article 24), and engineering-level implementation details (CMPs, telemetry, model retraining consent). Candidate B, an Algorithm Engineer with a graduate focus on AI and recommendation systems, actively uses TensorFlow/PyCharm, participates in open-source and technical forums, and collects AI application content—making this regulatory-technical framing directly aligned with their professional domain. Candidates A (Data Analyst) and C (Marketing Manager) would more likely engage with the report at a strategic, business, or product-governance level rather than the deep technical architecture and algorithmic compliance detail presented here.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6147,
+    "output_tokens": 152,
+    "total_tokens": 6299,
+    "api_response_id": "0055a50c-4a31-403a-9201-8c47f9a0b381",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

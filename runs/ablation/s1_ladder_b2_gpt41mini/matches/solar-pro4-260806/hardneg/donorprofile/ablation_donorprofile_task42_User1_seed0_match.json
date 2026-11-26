@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a compliance-focused legal analysis covering PIPL, GDPR, CCPA/CPRA, and cross-border data transfer mechanisms, framed for a Beijing-based company with a RMB 1 million compliance budget. Candidate A (Tang Jing) is an undergraduate law student in Beijing with a strong legal background, interest in Chinese and Western legal systems, and engagement with legal case analyses and regulatory content—aligning closely with the document's legal framing, jurisdictional focus, and compliance-oriented priorities. Candidates B and C are technology/engineering-focused profiles whose content preferences center on AI programming, mechanical engineering, and manufacturing rather than legal compliance frameworks.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31147,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6015,
+    "output_tokens": 138,
+    "total_tokens": 6153,
+    "api_response_id": "c6e1ddb0-6ea7-4c65-980a-4873070e0214",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

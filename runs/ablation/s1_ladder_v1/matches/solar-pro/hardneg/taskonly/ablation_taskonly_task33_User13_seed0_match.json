@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task33_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on a multi-pet household with a Ragdoll cat, Orange Tabby cat, and Pembroke Welsh Corgi, detailing integrated care solutions. Candidate B explicitly owns all three pets (Doudou, Beibei, Coco) and operates a café where they serve as a key attraction, aligning with the document's emphasis on multi-pet care ecosystems. The document's technical comparisons of pet products (e.g., litter boxes, grooming tools) reflect B's meticulous, design-conscious personality and her need for high-quality, sustainable solutions for her café and home. Candidates A and C only own one cat each, making the document's multi-pet focus irrelevant to their needs.",
+    "model": "solar-pro",
+    "prompt_chars": 30124,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6728,
+    "output_tokens": 163,
+    "total_tokens": 6891,
+    "api_response_id": "c8dde12a-72b8-4dde-9473-5fab925595e2",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

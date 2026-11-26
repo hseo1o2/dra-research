@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The report is explicitly framed for a multi-generational family departing from Harbin, with detailed attention to a 40+ photography and fishing enthusiast, a middle school son, and elderly relatives—matching Candidate B's profile (Harbin-based, 40-45, state-owned enterprise manager, middle school son, photography and fishing hobbies, self-guided travel style). The content prioritizes transportation convenience from Harbin, cost-effective yet quality accommodations, and activity planning that balances elderly comfort with teen sports and photography/fishing interests, reflecting B's practical, family-oriented decision-making and interest in detailed itineraries. Candidates A and C are based in Beijing and Shanghai respectively, have different family structures (younger children or college-age kids), and lack the specific Harbin departure context and the combined photography/fishing/elderly-care focus that dominates the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27255,
+    "latency_sec": 2.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7946,
+    "output_tokens": 184,
+    "total_tokens": 8130,
+    "api_response_id": "9e0b5b5b-26e7-4242-9dc6-6ea128bb2ab7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task14_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User20",
+    "correct": false,
+    "reasoning": "The document is a beginner marathon training plan for Zhou Kai, a university student with limited running experience, emphasizing safety, gradual mileage increase, and the Galloway run-walk method. Candidate B (Xu Ke) best matches this perspective: he is a beginner runner (runs once a week, recently started morning cycling), focuses on stress relief and health maintenance, and has purchased running shoes and fitness equipment. His exercise goals align with the plan's emphasis on injury prevention and gradual progression. Candidate A practices yoga and Pilates regularly but has no running background, while Candidate C focuses on yoga and walking with no marathon or running training context. The document's framing of a structured, safe approach for a novice runner with time constraints fits Candidate B's profile most closely.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 2.11,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6432,
+    "output_tokens": 163,
+    "total_tokens": 6595,
+    "api_response_id": "e05300e2-57e6-48e4-bf4b-eb7c4db71926",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

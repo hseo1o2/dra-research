@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "文档以“劳动者如何依法解除/缩短竞业限制、欠薪补偿金未付能否拒履行、书面通知程序与仲裁诉讼抗辩要点”为核心，语气偏实操与法律条款细化，符合算法工程师这类高理性、重证据与流程的求解型用户画像。候选C在内容偏好上强调技术/逻辑推理与案例要点提取，且其岗位更可能接触竞业限制与商业秘密议题，因此匹配度最高。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 28526,
+    "latency_sec": 1.48,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7866,
+    "output_tokens": 148,
+    "total_tokens": 8014,
+    "api_response_id": "chatcmpl-Ef4fsUYJxzQbZo26jpXm8LNqrIpK1",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

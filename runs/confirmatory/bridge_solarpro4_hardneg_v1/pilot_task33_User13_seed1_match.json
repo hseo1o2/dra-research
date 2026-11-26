@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "Candidate C is the only profile that matches the specific pets mentioned in the research brief (orange tabby 'Doudou', Ragdoll 'Beibei', and Corgi 'Coco'), which are explicitly listed as her own pets. Her profile as a café owner with an artistic, design-conscious, and sustainability-oriented mindset aligns with the document's emphasis on material safety, eco-conscious design, sleek aesthetics, and curated product combinations. Additionally, her focus on customer experience and attention to detail mirrors the comprehensive, multi-dimensional comparison framework requested in the brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23810,
+    "latency_sec": 1.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4645,
+    "output_tokens": 125,
+    "total_tokens": 4770,
+    "api_response_id": "91fc4064-d007-4ed9-9831-a2f1ec36e78e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "The search queries focus on automatic litter boxes (Neakasa M1, Petkit Pura Max, Litter-Robot 4) with specific attention to specs for large cats and long hair, plus cat food recalls and omega-3/hairball concerns. Candidate A owns a single cat (Mo Mo, black short-haired) and is a freelance illustrator who researches products rationally before purchasing—matching the detailed spec-comparison framing. Candidate B owns three pets including a corgi, making the dog-camera and dog-food queries more relevant to her, but the dominant query volume is cat-centric. Candidate C recently adopted a cat but her data-analyst profile and focus on cost-effectiveness don't align as strongly with the pet-care product research emphasis shown in the queries.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25629,
+    "latency_sec": 1.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5239,
+    "output_tokens": 173,
+    "total_tokens": 5412,
+    "api_response_id": "98d1826a-1de0-4ef2-ad1d-8d4453abd21e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User18",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on smart pet products (automatic litter boxes, feeders, water fountains) with detailed specs, safety, and multi-pet considerations, which aligns with Candidate C's profile as a café owner with multiple pets (including a corgi) who values quality, design, and practical research. Candidate C's consumption characteristics emphasize rational purchasing with detailed comparison, matching the document's thorough evaluation approach. Additionally, Candidate C's interest in supporting local/independent brands and attention to aesthetics aligns with the product-focused, detail-oriented framing of the research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28122,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6061,
+    "output_tokens": 121,
+    "total_tokens": 6182,
+    "api_response_id": "83a8680d-0693-49a0-9684-400c3f9e7d94",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User13_seed1",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User18",
+      "User14"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, multi-pet household product research report that specifically names and tailors recommendations for Doudou (orange tabby), Beibei (Ragdoll), and Coco (Corgi) — exactly matching Candidate A's pet profile. The report's framing emphasizes noise-sensitive cats (Beibei), joint support for Corgis (Coco), and multi-pet isolation feeding solutions, reflecting a pet owner managing three distinct animals with specific needs. Candidate A is a café owner who uses these pets as a key attraction for customers, making pet care products a business and personal priority. The report's comprehensive evaluation across six dimensions (price, safety, smart features, convenience, maintenance, ergonomics) aligns with Candidate A's meticulous, design-conscious, and sustainability-oriented consumption style. Candidates B and C each have only one pet (Xiao Cheng the cat and Mo Mo the cat respectively), making them poor matches for a multi-pet household report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30124,
+    "latency_sec": 9.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6029,
+    "output_tokens": 215,
+    "total_tokens": 6244,
+    "api_response_id": "3192ff12-a8ea-4392-bb4d-48f2f8beeba3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

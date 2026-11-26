@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on multi-jurisdictional data compliance, AI governance, and technical regulatory frameworks, aligning with Candidate B's background as an Algorithm Engineer specializing in AI and Recommendation Systems. The document's technical depth, emphasis on legal/regulatory compliance for AI applications, and detailed analysis of data types (location, chat records, telemetry) match B's expertise in AI systems, algorithm filing, and technical decision-making. Candidate A (Data Analyst) and C (Marketing Manager) lack the technical focus on AI infrastructure and regulatory compliance that defines the document's core content.",
+    "model": "solar-pro",
+    "prompt_chars": 31526,
+    "latency_sec": 1.65,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6636,
+    "output_tokens": 141,
+    "total_tokens": 6777,
+    "api_response_id": "d97a3c18-1d48-44b2-93d6-d8cd4b00cb30",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "plan",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as a graduate student in mechanical automation seeking a structured six-month self-study plan for emotional management, which directly matches Candidate A's profile. Candidate A's analytical mindset, preference for evidence-based resources, cost-effectiveness focus, and use of platforms like Coursera/edX align perfectly with the document's requirements for books, courses, and practical strategies. Candidate B is an undergraduate law student and Candidate C is a clinical psychology graduate student, neither of whom match the stated occupation or the specific need for foundational emotional regulation training from an engineering perspective.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25505,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4934,
+    "output_tokens": 126,
+    "total_tokens": 5060,
+    "api_response_id": "d3b8f10a-9f6e-44f4-acab-e5afcd71330d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "search",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document focuses on emotion regulation models (Gross's Process Model), CBT self-help books (Feeling Good, Mind Over Mood), and well-being courses (Yale's Science of Well-Being, positive psychology) — topics that align directly with a clinical psychology graduate student's academic and professional interests. Candidate C's profile shows strong engagement with psychology learning apps, forum discussions, article collection on psychology and emotional communication, and a recent interest in pet behavior books, all of which mirror the document's therapeutic and well-being framing. In contrast, Candidate A is focused on mechanical engineering and robotics, while Candidate B is a law student with only a minor in psychology, making Candidate C the clearest match for this psychology-centered content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27330,
+    "latency_sec": 2.35,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5517,
+    "output_tokens": 157,
+    "total_tokens": 5674,
+    "api_response_id": "92ac8b50-038c-4eaa-b687-cefe4754478d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "compress",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a structured research compilation focused on psychology self-help books (CBT, DBT, MBCT, emotion regulation), with detailed attention to Chinese translations, publishers, and ISBNs. Candidate B, a graduate student in Clinical Psychology, directly aligns with this content domain and the academic yet practical framing. The document's emphasis on emotion regulation, mindfulness, and therapeutic workbooks matches B's psychology-focused learning habits, content preferences, and interest in sharing psychology popular science. Candidates A and C have only peripheral or no psychology focus, making B the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29996,
+    "latency_sec": 2.14,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6346,
+    "output_tokens": 125,
+    "total_tokens": 6471,
+    "api_response_id": "b0699d41-251a-4427-95a5-21f239e684ad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User5",
+    "correct": true,
+    "reasoning": "The document frames emotional regulation as an information-processing system with debugging metaphors, conditional execution rules, and formal state-space models—language that directly mirrors an engineering mindset. Candidate C (Mechanical Automation graduate student) is the only profile with a technical/engineering background, and his habits of using Coursera/edX for structured learning, maintaining regular routines, and approaching self-improvement systematically align with the guide's emphasis on analytical, evidence-based self-study. Candidates A and B have law and psychology backgrounds respectively, making them less likely to need this particular framing aimed at 'individuals with an analytical background—such as students or professionals in engineering and technical fields.'",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31998,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6335,
+    "output_tokens": 140,
+    "total_tokens": 6475,
+    "api_response_id": "a10ce73f-1e86-494e-89f8-896c737bb326",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

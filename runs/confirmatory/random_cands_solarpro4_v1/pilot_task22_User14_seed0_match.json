@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User14",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as 'Lin Nan, a 28-32-year-old freelance illustrator residing in Shanghai, China,' which directly matches Candidate B's basic attributes (name, age range, occupation, location). The research brief's focus on variable project-based income, moderate risk tolerance, and the need for a 30-year retirement plan with commercial annuity, supplemental medical insurance, and long-term care products aligns with Candidate B's profile as a freelancer with fluctuating income who needs to balance fixed premium commitments with irregular earnings. Candidate A (22-25, product operations, Beijing) and Candidate C (45-50, head nurse, Beijing) do not match the stated identity, age, occupation, or location.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 21047,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4168,
+    "output_tokens": 165,
+    "total_tokens": 4333,
+    "api_response_id": "783b2577-42b4-4d73-bfc5-543232dcda42",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User14",
+      "User9"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document focuses on Shanghai flexible employment social insurance, 沪惠保 (Hui Bao) supplementary medical insurance, and personal pension tax deductions—topics directly relevant to a freelancer's financial planning and social security coverage. Candidate B is a freelance illustrator living in Shanghai, making this content immediately actionable for their employment status, location, and need to navigate self-employed insurance options. The bilingual query framing and emphasis on contribution bases, rates, and supplementary insurance align with a creative freelancer who researches practical benefits and tax-advantaged retirement tools, unlike Candidates A and C who are stably employed in Beijing and have less direct relevance to Shanghai flexible employment policies.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22063,
+    "latency_sec": 1.9,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5222,
+    "output_tokens": 144,
+    "total_tokens": 5366,
+    "api_response_id": "1c21b2bd-3037-4eaf-89ca-0bdb3b287ecc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document focuses on Shanghai flexible employment social security, Huibao, and long-term care insurance, with detailed coverage of contribution bases, rates, and eligibility for non-local residents. This aligns with Candidate A (Lin Nan), a freelance illustrator in Shanghai who would need to navigate flexible employment social security as a self-employed worker. The document's practical, research-oriented framing with specific policy details matches a young professional managing their own benefits. Candidates B and C are based in Beijing and have stable employment (product operations and head nurse respectively), making them less likely to need this specific Shanghai flexible employment guidance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25485,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5864,
+    "output_tokens": 139,
+    "total_tokens": 6003,
+    "api_response_id": "c9715a68-8ec1-4989-8b0a-1601dc1f6d5e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User17",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly customized for \"Lin Nan,\" a 28-32-year-old freelance illustrator in Shanghai, matching Candidate A's identity exactly. The report's focus on flexible employment social insurance, tax-advantaged personal pension tools, and dynamic asset allocation for project-based income with medium-conservative risk tolerance aligns with the financial profile and life stage of a young freelancer. Candidate B (45-50, head nurse in Beijing) and Candidate C (22-25, product operations in Beijing) do not match the age, occupation, location, or the specific retirement planning horizon (30 years) addressed in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27487,
+    "latency_sec": 1.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8238,
+    "output_tokens": 151,
+    "total_tokens": 8389,
+    "api_response_id": "7036d84c-00ae-4dd8-af01-1ffaa21af150",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

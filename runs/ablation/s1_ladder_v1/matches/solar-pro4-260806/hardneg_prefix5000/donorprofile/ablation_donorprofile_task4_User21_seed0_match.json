@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User21",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document targets in-service professionals in internet product operations and digital communication who are in the early-to-mid career stage (1-4 years experience) and seek to break through the 'execution layer' to management/strategy via systematic learning like MBA/MSBA. Candidate A (Chen Hao, 26-30, Investment Manager) aligns with this profile: he is in the early career stage, values data-driven decision-making and rational analysis, focuses on cost-effectiveness and ROI in spending, and his content preferences (finance, economics, management articles) match the report's analytical framing. Candidates B and C are at more senior career stages (40-45 entrepreneur, 30-35 marketing manager with existing MBA) and have different priorities that don't match the document's target audience of professionals seeking to upgrade from execution to management.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27548,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7332,
+    "output_tokens": 183,
+    "total_tokens": 7515,
+    "api_response_id": "493ebbd4-1758-49d5-aa16-ff3e354dbd20",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

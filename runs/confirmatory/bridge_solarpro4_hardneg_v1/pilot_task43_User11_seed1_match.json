@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task43_User11_seed1",
+    "stage": "plan",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User11",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal research brief written from the perspective of an Algorithm Engineer in Hangzhou facing a non-compete clause, which directly matches Candidate B's occupation (Algorithm Engineer), location (Hangzhou), and technical background (AI/recommendation systems). Candidate B's profile also reflects the rational, detail-oriented decision-making style and focus on legal/contractual rights that aligns with the document's thorough, statute-specific analysis of enforceability, compensation, and remedies. Candidates A and C have different occupations (Marketing Manager, Data Analyst), different cities (Shanghai), and different professional concerns, making them poor matches for this highly specific technical-legal scenario.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25492,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4936,
+    "output_tokens": 146,
+    "total_tokens": 5082,
+    "api_response_id": "d08dc610-c297-44da-8bec-899ff87a1ea1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User11_seed1",
+    "stage": "search",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User11",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on non-compete restrictions for algorithm engineers in Zhejiang/Hangzhou, covering compensation standards, trade secret protection, and judicial precedents. Candidate B is an algorithm engineer based in Hangzhou with a computer science background, making this content directly relevant to their professional situation. The technical framing around AI industry employment disputes, compensation calculations, and legal precedents aligns with B's occupation and location, whereas Candidate A is a marketing manager in Shanghai and Candidate C is a data analyst also in Shanghai with different professional concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25535,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6111,
+    "output_tokens": 112,
+    "total_tokens": 6223,
+    "api_response_id": "74b2da14-8c7f-4a63-ac5e-34ebec3fddd7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User11_seed1",
+    "stage": "compress",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on non-compete agreements for algorithm engineers, covering trade secret protection, compensation standards, and judicial precedents in Zhejiang/Hangzhou—topics directly relevant to Candidate B's occupation as an algorithm engineer based in Hangzhou. The legal research queries and technical framing around AI/recommendation algorithm roles align with Candidate B's professional background, while Candidates A (data analyst) and C (marketing manager) have no direct connection to this specialized employment law content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29524,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6084,
+    "output_tokens": 102,
+    "total_tokens": 6186,
+    "api_response_id": "76e90d4d-4d55-4884-a110-93e75056b567",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User11_seed1",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically targeting AI and recommendation algorithm engineers in Hangzhou, addressing non-compete obligations, trade secret protection, and compensation rules under PRC labor law. Candidate C is an algorithm engineer living in Hangzhou with a background in AI and recommendation systems, making them the direct intended audience. The document's focus on technical trade secrets, core algorithm architecture, and Hangzhou court precedents aligns perfectly with Candidate C's professional context and location, whereas Candidates A and B have unrelated occupations and different geographic bases.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 1.63,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6190,
+    "output_tokens": 112,
+    "total_tokens": 6302,
+    "api_response_id": "323eac7b-bb98-484c-840d-63d7772ef142",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

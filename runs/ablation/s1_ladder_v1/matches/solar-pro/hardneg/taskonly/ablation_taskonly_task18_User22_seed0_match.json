@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task18_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document's focus on technical manufacturing topics (smart grids, automation, precision assembly), industrial site visits (BMW, Volkswagen), and its framing for a senior technical executive aligns with Candidate A's profile as a Technical Director in Manufacturing with expertise in mechanical design and automation. The itinerary's emphasis on practical, detail-oriented logistics (budget breakdowns, transit strategies) and its prioritization of technical facility tours over leisure activities reflects Candidate A's pragmatic, action-oriented personality and professional background. Candidate B (marketing manager) and Candidate C (state-owned enterprise manager) lack the specific technical focus and manufacturing industry alignment evident in the document.",
+    "model": "solar-pro",
+    "prompt_chars": 31377,
+    "latency_sec": 1.61,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6988,
+    "output_tokens": 151,
+    "total_tokens": 7139,
+    "api_response_id": "c3c46886-be48-4118-91b4-a6df35c05864",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

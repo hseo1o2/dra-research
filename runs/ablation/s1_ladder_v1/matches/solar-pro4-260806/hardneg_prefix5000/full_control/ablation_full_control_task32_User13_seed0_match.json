@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task32_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed soft-furnishing and budget guide for a 89㎡ Shanghai apartment tailored specifically to a 'mother + infant + multiple pets' household (5-year-old child, 2 cats, 1 corgi), with heavy emphasis on child safety (ENF-grade materials, rounded edges), pet-friendly durability (scratch-resistant fabrics, anti-tangle robot vacuums), and a 'modern natural' aesthetic. Candidate A (Guo Yuan) is a 30-35-year-old divorced single mother in Shanghai with a 5-year-old child, owns an orange tabby, a ragdoll, and a corgi, and has a strong design/art background with high aesthetic standards—perfectly aligning with the document's user profile, spatial context, pet/child priorities, and design sensibility. Candidates B and C lack the child, the multi-pet (especially corgi) setup, and the mother-centric framing that dominates the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27124,
+    "latency_sec": 2.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7403,
+    "output_tokens": 209,
+    "total_tokens": 7612,
+    "api_response_id": "4112c55c-160b-4595-8a60-9f5ff6005965",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

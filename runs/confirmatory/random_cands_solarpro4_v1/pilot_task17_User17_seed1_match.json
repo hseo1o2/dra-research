@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "plan",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User21",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User8",
+      "User17"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "Candidate C (Chen Fang) is the best match because she is a Beijing-based head nurse with high school and college-aged children, directly aligning with the document's departure location and multi-generational family structure. Her profile emphasizes healthy, low-oil, low-salt cooking and comfort-focused, cleanliness-prioritized travel planning, which mirrors the document's specific requests for senior-friendly dining and accessible accommodations. Additionally, her preference for self-guided trips with advance planning and emphasis on cultural/nature experiences for family members reflects the balanced, age-appropriate itinerary approach outlined in the research brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22585,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4419,
+    "output_tokens": 127,
+    "total_tokens": 4546,
+    "api_response_id": "c0d2a387-0448-489d-9483-919060491088",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "search",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User21",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User21",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel logistics (flight durations, direct vs. connecting options, booking timing) and a luxury resort (Ritz-Carlton Sanya) with emphasis on amenities and service quality. Candidate A (Chen Fang) is a head nurse who travels 1-2 times per year domestically, prefers self-guided trips with advance planning, values comfort and service quality in accommodations, and is a rational consumer who researches thoroughly before booking. Her profile aligns with the document's emphasis on flight time comparisons, practical booking advice, and resort features like rooms, spa, and dining. Candidates B and C are more business-oriented frequent travelers (quarterly international trips for B, work-focused travel for C) whose travel priorities center on business efficiency, art/cultural events, or investment-minded cost-effectiveness rather than the family-oriented, comfort-focused, practical travel planning reflected in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24936,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5157,
+    "output_tokens": 196,
+    "total_tokens": 5353,
+    "api_response_id": "c94c5bfd-4cf9-4904-824a-f92354c5940e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "compress",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User21",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User21",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel logistics (flight schedules, durations, hotel websites) for family-oriented destinations like Okinawa and Da Nang, with detailed attention to accommodation options and tourism resources. This aligns with Candidate A's profile as a head nurse who travels 1-2 times yearly, prefers self-guided trips emphasizing comfort and cultural experiences, values hotel quality and service, and has recently reduced conference travel to spend more time with family. The research queries about specific resort websites (Halekulani, Hyatt Regency, InterContinental, Four Seasons) and tourism board sites reflect a thorough, detail-oriented planning approach consistent with A's rational consumption style and preference for researching accommodations carefully. Candidates B and C are less likely matches: B travels more frequently for business (3-4 times yearly) and focuses on luxury/art destinations, while C travels mainly within China for work and prioritizes cost-effectiveness over the detailed hotel research shown in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27429,
+    "latency_sec": 2.9,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6236,
+    "output_tokens": 199,
+    "total_tokens": 6435,
+    "api_response_id": "a8f4b112-99c3-4cad-a354-d2b67e82fac6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User21",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User8",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User21",
+    "correct": false,
+    "reasoning": "The document's emphasis on ultra-luxury resort accommodations, barrier-free accessibility for elderly family members, and health-conscious dining aligns closely with Candidate A's profile as a pragmatic entrepreneur who values high-end personalized services, has elderly parents living with him, and prioritizes family-oriented travel with customized, quality-focused experiences. The multi-generational planning framework and focus on premium brands like Ritz-Carlton and Four Seasons reflect his preference for luxury, brand value, and thoughtful family experiences.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29431,
+    "latency_sec": 1.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5856,
+    "output_tokens": 107,
+    "total_tokens": 5963,
+    "api_response_id": "3cf7ba3d-613e-48cd-9244-0910151cfafb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

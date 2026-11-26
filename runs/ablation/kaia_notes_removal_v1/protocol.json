@@ -1,0 +1,51 @@
+{
+  "experiment": "KAIA supplementary notes-removal",
+  "authorization": "User explicitly requested actual API execution and manuscript integration on 2026-11-16 Asia/Seoul",
+  "cohort": "60 frozen seed-0 runs, 20 query groups, 3 personas per group",
+  "new_conditions": [
+    "profile_no_notes",
+    "task_no_notes"
+  ],
+  "reference_conditions": [
+    "nobrief",
+    "taskonly"
+  ],
+  "writer": "google_genai:gemini-3.6-flash",
+  "matcher": "solar-pro4-260806",
+  "writer_settings": {
+    "temperature": 0,
+    "max_tokens": 8192,
+    "prompt_date": "Sat Oct 31, 2026"
+  },
+  "matcher_view": "same current serializer with 8000-character cap; paired frozen candidate order",
+  "primary_supplementary_contrasts": [
+    "profile_no_notes minus nobrief",
+    "taskonly minus task_no_notes"
+  ],
+  "bootstrap": {
+    "reps": 10000,
+    "unit": "task group",
+    "seed": 20261116,
+    "intervals": [
+      0.95,
+      0.975
+    ],
+    "family_size": 2
+  },
+  "no_human_evaluation": true,
+  "no_search": true,
+  "no_quality_improvement_claim": true,
+  "estimated_token_rates_usd_per_million": {
+    "writer": [
+      0.75,
+      3.75
+    ],
+    "matcher": [
+      0.3,
+      1.2
+    ]
+  },
+  "cost_cap_usd": 28,
+  "prices_note": "Writer standard pricing checked from official Google pricing on 2026-11-16; matcher rate is an estimate and billed cash is not verified. Includes token usage from successful responses; errors can have unreported billing.",
+  "writer_pricing_source": "https://aistudio.google.com/docs/pricing#gemini-3.6-flash"
+}

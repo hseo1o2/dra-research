@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "Candidate C (Liu Lu) is the best match because she is a 25-30-year-old female data analyst in Shanghai with a statistics background, directly aligning with the document's target profile. Her rational, data-driven decision-making style and preference for detailed research mirror the document's emphasis on regulatory disclosures, actuarial research, and systematic planning. The document's focus on modular assumptions and tiered models suits her analytical mindset, while her conservative risk appetite and interest in long-term planning align with the retirement security framework. Candidates A and B differ in gender, occupation, and priorities, making them less compatible with the document's specific framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23960,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4656,
+    "output_tokens": 140,
+    "total_tokens": 4796,
+    "api_response_id": "16ec4ef8-433e-481e-858f-929ae07076eb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document focuses on insurance product mechanics (预定利率, 增额终身寿险), tax-advantaged retirement planning (个人养老金, 个税节税), and healthcare coverage comparisons (百万医疗险, 高端医疗险)—topics that align with a financially literate professional actively optimizing long-term wealth and risk management. Candidate A, an investment manager in Shanghai with strong finance training, data-driven decision habits, and a focus on cost-effectiveness and rational planning, matches this analytical, product-comparison framing far better than the café owner (B) or data analyst (C), who lack the insurance/wealth-management orientation evident in the search queries and source content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24455,
+    "latency_sec": 2.02,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5726,
+    "output_tokens": 152,
+    "total_tokens": 5878,
+    "api_response_id": "6675e0e9-e10b-4413-8e63-dc79c989fda9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document is a highly structured, data-driven analysis of China's individual pension tax-deferral mechanics, regulatory rate caps, and fixed-income yield comparisons—content that aligns with an investment/finance professional's priorities. Candidate B (Investment Manager at a Securities Company) matches this framing: he consumes finance/economics content, relies on data and expert opinions for decisions, and would find the detailed tax-bracket savings calculations and regulatory timeline directly relevant to his work and personal financial planning. Candidates A and C lack the finance-industry focus and investment-management context that the document's technical depth and regulatory/tax emphasis presuppose.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28237,
+    "latency_sec": 1.97,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6390,
+    "output_tokens": 136,
+    "total_tokens": 6526,
+    "api_response_id": "58242a66-f2d4-4145-9beb-4a7ee6ea6e75",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a 25-30-year-old female data analyst living in Shanghai with a statistics background, conservative risk preferences, and parents in Hefei — all of which directly match Candidate C (Liu Lu). Candidate C's profile aligns perfectly with the document's focus on data-driven financial planning, low-risk fixed-income products, tax-advantaged pension accounts, and family medical/retirement planning for parents in Hefei. Candidate A is male and an investment manager (not a data analyst), while Candidate B is a café owner with a child and different priorities, making neither a match for this highly specific demographic and professional targeting.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30239,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9722,
+    "output_tokens": 150,
+    "total_tokens": 9872,
+    "api_response_id": "8d8bd2b2-959b-453f-a356-8a6e118fad9d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "Candidate A (Zhou Jun) is the best match because the document's specific requirements align precisely with his profile: a 6-year-old daughter needing primary school enrollment (matching the school district focus), a pet-friendly requirement (matching his Alaskan Malamute), and a ¥6 million budget for a second-hand home in Beijing's Chaoyang/Haidian districts. His pragmatic, detail-oriented decision-making style and supply chain management background explain the document's systematic, comprehensive approach covering transaction processes, risk prevention, and budget allocation. Candidates B and C have children of different ages (middle school son, 8-year-old daughter/5-year-old son) that don't match the 'enrolling soon' urgency, and their locations (Harbin, Shanghai) don't align with the Beijing focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25728,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5038,
+    "output_tokens": 172,
+    "total_tokens": 5210,
+    "api_response_id": "a43b643e-7feb-43ee-8bc4-4935bdc06714",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on Beijing's 2024-2025 housing and education policies (1911/630 multi-school zoning, down payment ratios, provident fund loans), which directly aligns with Candidate C's profile: a marketing manager living in Shanghai's Pudong New Area with two young children (8 and 5 years old) at the critical kindergarten-to-primary and primary-to-junior high transition ages. His high-end community residence, focus on children's education expenses, and pragmatic decision-making style match the detailed policy analysis framing. Candidates A and B are based in Harbin and Chengdu respectively, with children at less relevant ages (middle school and 6 years old), making Beijing-specific school zoning policies less immediately actionable for them.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25377,
+    "latency_sec": 2.38,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6132,
+    "output_tokens": 175,
+    "total_tokens": 6307,
+    "api_response_id": "6078490a-3eb2-4c63-a109-c1dcfd6bea4c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing school district policies (Haidian 1911, Chaoyang 630) and second-hand housing recommendations for a 6 million RMB budget targeting 80-100 sqm homes, indicating a family with school-age children navigating education and housing decisions. Candidate B (Zhou Jun) is a 35-40 year old supply chain manager in Chengdu with a 6-year-old daughter, a primary school teacher wife focused on family education, and a pragmatic, research-driven decision-making style that aligns with the detailed policy analysis and neighborhood recommendations. The document's emphasis on admission priority tiers, lottery risks, and specific school district comparisons reflects the concerns of a parent actively planning for their child's educational pathway and housing investment, which matches Candidate B's family situation and rational, information-gathering approach.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29467,
+    "latency_sec": 2.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6351,
+    "output_tokens": 184,
+    "total_tokens": 6535,
+    "api_response_id": "802c6008-e504-4083-b3ce-e6e6f0116f72",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User19",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed, pragmatic guide focused on a ¥6M budget, a 6-year-old child's primary school enrollment, and pet-friendly amenities in Beijing. Candidate B matches this precisely: he is a 35-40-year-old supply chain manager (aligning with the analytical, data-driven framing), has a 6-year-old daughter and a large dog (Alaskan Malamute), and his profile emphasizes rational, cost-effective decision-making and family education priorities. Candidate A's children are 8 and 5 (not matching the 6-year-old focus), and Candidate C's son is in middle school, making B the strongest fit for the document's specific life-stage and content priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31469,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6390,
+    "output_tokens": 157,
+    "total_tokens": 6547,
+    "api_response_id": "2be97d0c-0ec0-426e-a0ce-186ef9a1dfed",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

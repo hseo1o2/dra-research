@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a specialized guide for graduate students in Psychology and Clinical Psychology planning overseas exchange or visiting programs, covering country-specific program types, clinical practice restrictions, credit transfer, visa requirements, and scholarships. Candidate B is a graduate student in Clinical Psychology with a background in Psychology, actively engaged in psychology forums, academic resource collection, and exchange events, making her the direct target audience. Candidate A is a new media graduate with no psychology focus, and Candidate C is an undergraduate computer science student interested in AI, neither of whom align with the document's disciplinary and academic level focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5951,
+    "output_tokens": 128,
+    "total_tokens": 6079,
+    "api_response_id": "7491957e-579f-4aab-b9b6-b587aa7f291a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

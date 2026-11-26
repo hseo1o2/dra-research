@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is tailored for a conservative, risk-averse data analyst in Shanghai (25-30 years old, female) focused on long-term retirement planning with fixed-income instruments, annuities, and tax optimization. Candidate C matches perfectly: she is a 25-30-year-old female data analyst in Shanghai with a statistics background, conservative financial habits, and a focus on systematic execution. The document's emphasis on low-volatility investments, tax-deferred pensions, and modular savings tiers aligns with her quantitative background, attention to detail, and preference for data-driven decision-making. Candidates A (marketing manager) and B (investment manager) have higher-risk profiles and different priorities (e.g., B's active investment focus, A's family-centric spending), making them mismatches.",
+    "model": "solar-pro",
+    "prompt_chars": 30141,
+    "latency_sec": 1.67,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6949,
+    "output_tokens": 183,
+    "total_tokens": 7132,
+    "api_response_id": "10e9e017-559a-492f-b6ad-7961d8eec5f4",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task42_User11_seed1",
+    "stage": "plan",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a research planning brief authored by an Algorithm Engineer at a Beijing-based startup, focusing on AI Agent compliance (PIPL, GDPR, CCPA), cross-border data transfers, and risk control frameworks. Candidate C matches this perspective precisely: Li Zhuo is a male Algorithm Engineer (28-32) with a strong technical background in AI and recommendation systems from Zhejiang University, works in the internet/tech industry, and exhibits the rational, data-driven, independent decision-making style and technical content preferences (AI applications, technical articles, code snippets) that align with the document's compliance-engineering focus. Candidates A (Data Analyst, female, statistics background) and B (Marketing Manager, MBA, family-oriented) do not match the technical role, AI engineering context, or the specific compliance-engineering framing of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24947,
+    "latency_sec": 2.09,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4863,
+    "output_tokens": 185,
+    "total_tokens": 5048,
+    "api_response_id": "223e21e1-51fb-465d-b941-a955bfba7a75",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User11_seed1",
+    "stage": "search",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on technical regulatory compliance for generative AI, cross-border data flows, and data breach notification under China's PIPL and CAC rules—topics directly relevant to an algorithm engineer working with AI systems and data. Candidate C's profile as an AI-focused algorithm engineer in Hangzhou, with strong technical content preferences and interest in AI applications, aligns closely with this specialized regulatory and technical framing, whereas Candidates A and B have marketing and general data analysis orientations that are less directly connected to the document's AI-specific compliance focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27031,
+    "latency_sec": 1.65,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5362,
+    "output_tokens": 116,
+    "total_tokens": 5478,
+    "api_response_id": "d7ef3afb-95fd-4bf6-a047-5b8d3b0e217b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User11_seed1",
+    "stage": "compress",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical legal compliance research summary focused on AI/chatbot data processing regulations (PIPL, GDPR, CPRA, EU AI Act), with detailed analysis of data classification, legal bases, and consent requirements. This content framing strongly aligns with Candidate A (Li Zhuo), an Algorithm Engineer with a graduate background in AI and recommendation systems, who actively engages with technical content, open-source projects, and AI applications. The document's deep technical-legal analysis, systematic search methodology, and focus on AI system compliance requirements reflect the perspective of someone building or engineering AI systems who needs to understand regulatory constraints. Candidates B and C, while analytical, have different professional focuses (data analysis/product management and marketing management respectively) that would not typically produce or consume this type of AI-specific regulatory compliance research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29524,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5970,
+    "output_tokens": 181,
+    "total_tokens": 6151,
+    "api_response_id": "4b3522ea-bfa6-4906-85f6-849907358f13",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User11_seed1",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical, compliance-focused guide addressing a Beijing-based startup deploying AI agents across China, EU, and California, with detailed legal analysis of PIPL, GDPR, and CCPA/CPRA frameworks. Candidate A (Li Zhuo, Algorithm Engineer) best matches this perspective: his technical background in AI and recommendation systems, active participation in open-source and technical forums, and interest in AI applications in social fields align with the document's deep technical-legal framing. The document's focus on algorithmic filing, content moderation, automated decision-making, and data classification reflects concerns an algorithm engineer would prioritize. Candidates B and C are marketing and data analysis professionals respectively, whose profiles lack the technical AI engineering context and regulatory compliance focus that permeates the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6173,
+    "output_tokens": 170,
+    "total_tokens": 6343,
+    "api_response_id": "75881a1c-8817-4c51-8479-62b2a2f698fe",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal research brief written from the perspective of a former Marketing Manager at a foreign enterprise in Shanghai facing a non-compete restriction. Candidate B (Liu Qiang) is the only profile matching this identity: a Marketing Department Manager in a foreign enterprise, based in Shanghai (Pudong New Area), aged 30-35. The document's focus on PRC Labor Contract Law, Shanghai judicial guidelines, and actionable defense strategies aligns with a professional, pragmatic decision-making style and a need for evidence-based legal analysis to protect career mobility. Candidates A and C have completely different occupations (SOE manager, Technical Director in manufacturing), locations (Harbin, Suzhou), and professional concerns that do not match the document's specific legal and occupational context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25135,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4869,
+    "output_tokens": 170,
+    "total_tokens": 5039,
+    "api_response_id": "6b04627f-902a-4fed-98a0-74d565e27fa6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on PRC Labor Contract Law non-compete provisions (Articles 23-24) and Shanghai court interpretations, with specific reference to Marketing Manager roles and trade secret protection. Candidate A is a Marketing Department Manager at a foreign enterprise in Shanghai, making this content directly relevant to his professional context. The legal analysis framing around executive non-compete obligations, confidentiality provisions, and recent judicial developments aligns with a manager who needs to understand employment law compliance for his department. Candidates B and C are in engineering/manufacturing roles in different cities (Harbin, Suzhou) with no marketing or Shanghai-specific legal relevance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26204,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5810,
+    "output_tokens": 134,
+    "total_tokens": 5944,
+    "api_response_id": "3b2a6a42-e239-4873-a1ef-c1ea91ca9718",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on PRC non-compete law as applied to Marketing Manager/Director roles, with detailed analysis of trade secret requirements, business scope standards, and compensation obligations. Candidate B (Liu Qiang) is a Marketing Department Manager in a foreign enterprise based in Shanghai, making this content directly relevant to his professional concerns. His profile shows he actively seeks industry information, market trends, and business management content through LinkedIn, Zhihu, and Dedao, and frequently saves market analysis reports. The document's legal analysis of non-compete enforceability for marketing roles, Shanghai court practices, and compensation standards aligns with the concerns of a marketing manager in Shanghai who may need to understand his rights and obligations regarding post-employment restrictions.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6217,
+    "output_tokens": 153,
+    "total_tokens": 6370,
+    "api_response_id": "964f1054-b3f3-42aa-844e-07ecb84f610f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically addressing non-compete agreements for a Marketing Manager in a foreign enterprise in Shanghai, directly matching Candidate C's occupation and location. The content's focus on enforceability, compensation standards, and defense strategies reflects the practical concerns of a professional in this role, while the detailed legal framing aligns with the analytical and career-oriented preferences shown in Candidate C's profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 1.35,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6096,
+    "output_tokens": 88,
+    "total_tokens": 6184,
+    "api_response_id": "ad4cfa6c-74da-4ba9-ba2f-f454ceb72000",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

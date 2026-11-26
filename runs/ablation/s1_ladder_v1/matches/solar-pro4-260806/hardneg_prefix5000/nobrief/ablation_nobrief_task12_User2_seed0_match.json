@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a clinical psychology resource detailing evidence-based therapeutic modalities (CBT, DBT, ACT, MBSR, EFT) with academic citations and professional training references. Candidate B, a graduate student in Clinical Psychology, directly aligns with this specialized content—her profile shows active engagement with psychology learning apps, academic resource downloads, and saving psychology research materials. The document's clinical depth, therapeutic framework focus, and professional training recommendations match her educational background and content preferences far better than Candidates A (new media/journalism) or C (computer science/AI), who lack the clinical psychology foundation needed to fully utilize this material.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26969,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5221,
+    "output_tokens": 136,
+    "total_tokens": 5357,
+    "api_response_id": "36c80e66-9b60-4316-97a4-0319c181d77e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

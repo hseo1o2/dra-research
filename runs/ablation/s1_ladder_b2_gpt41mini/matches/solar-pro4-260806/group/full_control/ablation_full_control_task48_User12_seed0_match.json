@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User10",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a comprehensive, research-based art education plan for a 5-year-old child, explicitly framed for a home environment in Beijing. Candidate C (Zhang Yu) is the only profile that matches both the child's age (5-year-old daughter) and the geographic context (resides in Haidian District, Beijing). The report's emphasis on developmental psychology frameworks (Piaget, Vygotsky, Reggio Emilia), structured curriculum design, and integration of multiple artistic disciplines aligns with an educated, research-oriented parent who values systematic, evidence-based approaches to child development. Zhang Yu's background as an AI entrepreneur with a Master's degree, his habit of reading bedtime stories to his daughter, and his family's harmonious, education-supportive environment further reinforce this fit. Candidates A and B are located in Shanghai and have different family configurations (A: divorced single mother with a 5-year-old; B: married with an 8-year-old daughter and 5-year-old son), making them less consistent with the document's specific Beijing home-environment framing and the focused single-child art education scope.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32175,
+    "latency_sec": 2.46,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6361,
+    "output_tokens": 241,
+    "total_tokens": 6602,
+    "api_response_id": "fafde611-12f6-4124-af7e-0aacf9109889",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

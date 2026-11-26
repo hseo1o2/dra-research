@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User13",
+      "User12"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is explicitly addressed to a single mother who owns a café in Shanghai, has a design/art background, and is raising a 5-year-old child named Xiaoyu. Candidate B matches all of these identity markers precisely: she is a divorced single mother, a café owner in Shanghai with a design education, and her child is named Xiaoyu (age 5). The curriculum's emphasis on eco-friendly materials, coffee-based art activities, local Shanghai cultural elements (Shikumen, plane trees, Jiangnan Sizhu), and flexible micro-interaction routines tailored to a busy café owner's schedule all align with Candidate B's lifestyle, values, and content preferences. Candidates A and C are married fathers with different occupations, family structures, and geographic contexts, making them poor fits for this document's framing and audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32175,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6554,
+    "output_tokens": 179,
+    "total_tokens": 6733,
+    "api_response_id": "9c8e632c-8d1e-45e9-a6a2-8278bf7bc996",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

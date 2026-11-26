@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task27_User2_seed1",
+    "stage": "plan",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User1",
+      "User21"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "Candidate A (Wang Xue) best matches the document's perspective and priorities. The research brief targets an independent music enthusiast with a limited budget (¥20,000 RMB), constrained time (10-15 hours/week), and a focus on cost-effective, practical solutions—all hallmarks of a student or early-career individual. Candidate A is a graduate student who is a rational, cost-conscious consumer, uses social platforms like Xiaohongshu, WeChat, and Weibo (explicitly mentioned in the brief's marketing section), and has a structured approach to learning and time management. Her interest in music (favorite musician Li Jian) and creative pursuits aligns with the indie pop/folk album project, while her practical, budget-aware mindset fits the equipment recommendations and low-cost promotion strategies outlined in the brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24126,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4678,
+    "output_tokens": 184,
+    "total_tokens": 4862,
+    "api_response_id": "c048a9b7-033d-4784-b1d3-a42cd883c728",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task27_User2_seed1",
+    "stage": "search",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document focuses on practical, step-by-step guidance for distributing music to Chinese platforms (NetEase, Tencent) and promoting it on Xiaohongshu, alongside technical details like audio specs and royalty structures. This aligns with Candidate C's profile as a pragmatic, cost-conscious undergraduate who shops on JD/Taobao, values detailed technical information, and is exploring independent creative pursuits. The emphasis on verification processes, upload specifications, and platform mechanics reflects a user who approaches content creation with a technical, research-oriented mindset rather than the business/art curation focus of Candidate A or the psychology/academic interests of Candidate B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25632,
+    "latency_sec": 1.67,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5079,
+    "output_tokens": 137,
+    "total_tokens": 5216,
+    "api_response_id": "812927da-ed49-4636-a31f-0c4c3665f650",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task27_User2_seed1",
+    "stage": "compress",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document is a highly detailed, technical product comparison focused on specific audio equipment (microphones, audio interfaces, studio monitors) with extensive price research across Chinese e-commerce platforms (JD, Tmall). This reflects a user who is tech-savvy, detail-oriented, and actively researching specific hardware purchases. Candidate C (Li Chen, a computer science undergraduate) best matches this profile: he is a rational consumer who values practicality and cost-effectiveness, frequently shops on JD and Taobao for electronics, and has a strong interest in technology and research. The document's exhaustive, data-driven approach to comparing technical specifications and prices aligns with Li Chen's meticulous, research-driven decision-making style and his focus on tech products. Candidates A and B are less likely matches—A is a high-end entrepreneur focused on art and business, not technical audio gear, and B is a psychology graduate student whose interests center on psychology, pets, and cost-effective daily items rather than specialized audio equipment research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28224,
+    "latency_sec": 2.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7413,
+    "output_tokens": 216,
+    "total_tokens": 7629,
+    "api_response_id": "3b0d8615-f1c8-4902-a675-1b36f6484333",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task27_User2_seed1",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document is a highly technical, step-by-step guide for independent music production with a tight budget (¥20,000 RMB) and limited weekly time (10–15 hours), targeting someone who is self-reliant, resource-conscious, and actively building creative skills alongside other commitments. Candidate C (Li Chen, a 19–21-year-old computer science undergraduate) best matches this profile: he is a rational, cost-effective consumer who uses Bilibili for learning, values practical skill-building, and fits the young independent creator demographic that would seek a DIY album production roadmap. Candidates A and B are less aligned—A is an established entrepreneur with different priorities and budget flexibility, while B is a graduate student in clinical psychology whose interests and consumption patterns are not centered on music production.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30226,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9295,
+    "output_tokens": 183,
+    "total_tokens": 9478,
+    "api_response_id": "38d0d42f-f335-4745-8f5f-28c8abd8f058",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

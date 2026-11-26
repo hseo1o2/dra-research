@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task24_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User13",
+      "User17",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User13",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a detailed, data-driven insurance comparison report focused on a high-value property (300k RMB indoor assets, coastal home) with a ¥3,000–5,000 annual budget, emphasizing technical coverage details, sub-limits, depreciation rules, and rational cost-benefit analysis. Candidate C (Zhang Yu) is a 30-35-year-old male AI entrepreneur in Beijing with strong financial literacy, a high-value property, a family with a young child, and a rational, research-driven decision-making style—aligning closely with the report's analytical framing, budget range, and focus on optimizing coverage for significant assets. Candidates A and B are female profiles with different life stages, locations, and consumption priorities that do not match the document's technical insurance focus or the implied high-asset, budget-conscious but quality-seeking profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30106,
+    "latency_sec": 2.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10241,
+    "output_tokens": 187,
+    "total_tokens": 10428,
+    "api_response_id": "0ac8921f-bcc0-46f0-8331-1b1897cddbe8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

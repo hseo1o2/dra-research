@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task43_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal analysis focused on non-compete clauses specifically addressing data analysts' rights, emphasizing that ordinary data analysts typically aren't subject to such restrictions unless they access core trade secrets. It provides practical guidance on evidence collection, compensation rights, and legal remedies—framing that directly serves a data analyst's professional interests. Candidate C (Liu Lu) is a 25-30 year old female data analyst at an internet company, whose profile aligns perfectly with the document's target audience: someone in a technical role who needs to understand their legal protections regarding non-compete agreements, especially given the document's detailed discussion of the Wind Info v. Wang case involving a data analyst. Candidates A and B are managers in different industries (SOE manager and marketing manager) who would not be the primary audience for this worker-protective legal analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26414,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7042,
+    "output_tokens": 180,
+    "total_tokens": 7222,
+    "api_response_id": "f6089ba6-9342-4251-a297-d47b0246b870",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, six-month, cross-disciplinary art education plan for a 5-year-old child, explicitly integrating Western art movements with Jiangnan (Suzhou) traditional culture. Candidate C (Liu Qiang) is the best match: he is a marketing manager in Shanghai, originally from Suzhou, with a 5-year-old son, and his profile emphasizes blending Eastern and Western thinking, investing in children's education, and valuing family-oriented, high-quality experiential activities. The document's framing—structured monthly themes, specific material lists, and a fusion of Bauhaus/Monet/Pollock with Jiangnan water towns, gardens, and crafts—aligns with a parent who is culturally literate, education-focused, and comfortable curating sophisticated, hybrid learning experiences for a young child. Candidates A and B lack the specific combination of a 5-year-old child, the Jiangnan cultural connection, and the explicit interest in structured, interdisciplinary early-childhood art education that the document presupposes.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29956,
+    "latency_sec": 2.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10659,
+    "output_tokens": 211,
+    "total_tokens": 10870,
+    "api_response_id": "e44a4fc5-90f9-4752-bf4f-f5475dd6d331",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

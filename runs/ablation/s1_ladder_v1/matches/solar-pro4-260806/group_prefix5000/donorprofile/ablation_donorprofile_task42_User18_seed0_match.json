@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User11",
+      "User18",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User1",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a professional compliance strategy report focused on deploying AI agents across multiple jurisdictions, requiring deep technical and regulatory expertise. Candidate C (Algorithm Engineer) best matches this perspective: they work directly with AI/ML systems (TensorFlow, recommendation systems), have graduate-level AI education, and demonstrate the analytical rigor needed to engage with complex regulatory frameworks. The report's emphasis on operational risk control, cross-border data flows, and AI governance aligns with an engineer's practical deployment concerns rather than a student's learning focus (B) or a data analyst's reporting orientation (A).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27966,
+    "latency_sec": 1.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5619,
+    "output_tokens": 126,
+    "total_tokens": 5745,
+    "api_response_id": "df4695d4-f47c-45c0-88b0-6c353a0e3197",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

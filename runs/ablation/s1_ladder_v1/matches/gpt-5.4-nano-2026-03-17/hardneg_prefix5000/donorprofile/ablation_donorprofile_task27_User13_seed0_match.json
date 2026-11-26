@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task27_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "该文档以“独立音乐专辑制作与发行”为核心，强调录音链路（麦克风/声卡）、声学处理、监听与混音技术、以及6个月执行规划与预算分配，属于偏制作工具与流程的技术型内容。候选人B为自由插画师，具备较强的创作工具研究与愿意投入高质量设备的倾向，且其兴趣包含艺术创作过程与设备/技术学习；相比之下，A更偏写作与文化评论，C更偏咖啡与店铺运营，均不如B与“录混音设备选型+制作计划”的框架高度一致。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 26849,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6628,
+    "output_tokens": 173,
+    "total_tokens": 6801,
+    "api_response_id": "chatcmpl-Ef4fmgi2wH1NB8WFWMMlLaKYJlBUo",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task4_User19_seed0",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "Candidate C (Zhou Jun) is the best match because the document's author explicitly identifies as a 35-40-year-old Supply Chain Manager based in Chengdu with a Logistics Management degree from Southwest Jiaotong University—details that align precisely with Candidate C's profile. The document's focus on balancing full-time work with family responsibilities (married, 6-year-old daughter) and evaluating executive education for career advancement in supply chain management further mirrors Candidate C's background as a married father of a six-year-old daughter working in supply chain leadership. Candidate A is a younger data analyst in Shanghai with different career goals, while Candidate B is a marketing manager with an MBA already completed, making neither a fit for this specific research planning brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25006,
+    "latency_sec": 1.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4860,
+    "output_tokens": 167,
+    "total_tokens": 5027,
+    "api_response_id": "8e634ca1-c301-4d96-8e23-714aca38ca87",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User19_seed0",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User19",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on MBA/EMBA tuition, admissions, and program formats at Chinese universities, with strong emphasis on Sichuan University and UESTC in Chengdu, plus supply chain management programs. Candidate B is a Supply Chain Manager based in Chengdu with a logistics background from Southwest Jiaotong University, making him the most likely audience for this content. His professional focus on supply chain optimization, location in Chengdu, and interest in business management education align closely with the document's regional and topical priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25999,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5328,
+    "output_tokens": 111,
+    "total_tokens": 5439,
+    "api_response_id": "9d469390-a1c6-410b-a684-6ea16ba8263c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User19_seed0",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on MBA/EMBA programs in Southwest China (Chengdu), specifically covering Sichuan University, UESTC, and SWJTU, with emphasis on supply chain and logistics specializations. Candidate C is a Supply Chain Manager based in Chengdu, graduated from Southwest Jiaotong University with a Logistics Management background, and shows interest in supply chain optimization content. The geographic focus on Chengdu-based programs, the supply chain theme, and the practical cost/tuition research framing align perfectly with Candidate C's professional background and location, whereas Candidates A and B are Shanghai-based with different occupational focuses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28635,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7270,
+    "output_tokens": 130,
+    "total_tokens": 7400,
+    "api_response_id": "e9032283-33ed-4259-b9de-df932e691331",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is explicitly designed for a 35–40-year-old Supply Chain Manager with an undergraduate degree in Logistics Management from Southwest Jiaotong University (SWJTU), based in Chengdu, married with a 6-year-old child. Candidate B matches all these core attributes exactly: age 35–40, occupation Supply Chain Manager, SWJTU Logistics Management graduate, Chengdu resident, married with a 6-year-old daughter. The report's focus on local Southwest China programs, weekend modular formats balancing full-time work and family life, and practical ROI considerations aligns perfectly with Candidate B's pragmatic, efficiency-focused decision-making style and family-oriented lifestyle. Candidates A and C differ significantly in age, occupation, educational background, location, and family status.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30637,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6067,
+    "output_tokens": 166,
+    "total_tokens": 6233,
+    "api_response_id": "6565b85e-36c7-4d1f-a670-bfeee202e5c9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

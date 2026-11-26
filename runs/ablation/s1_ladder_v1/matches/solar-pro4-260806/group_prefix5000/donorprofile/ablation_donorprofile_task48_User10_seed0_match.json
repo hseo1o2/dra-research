@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document is a detailed, six-month, multi-dimensional art education plan for a 5-year-old child named 'Xiaoyu' (小雨), explicitly integrating Western art movements (Impressionism, Degas, Bauhaus, etc.) with Jiangnan traditional culture (water towns, Suzhou gardens, silk-bamboo, paper-cutting, shadow puppetry). Candidate A (Guo Yuan) is a divorced single mother of a 5-year-old named Xiaoyu, a café owner with a design background, raised in Hangzhou and based in Shanghai's old town near artistic shops—her profile directly matches the child's name, age, the strong East-West aesthetic fusion, and the hands-on, process-oriented, emotionally focused parenting approach. Candidates B and C have different child ages/names, different family structures, and professional backgrounds (AI entrepreneur; marketing manager) that do not align with the document's artistic, culturally specific, and child-centered framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29175,
+    "latency_sec": 2.42,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8667,
+    "output_tokens": 204,
+    "total_tokens": 8871,
+    "api_response_id": "4979efdf-e5e9-4e41-b133-e0a3c76a088d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User10",
+      "User2"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed family vacation planning brief from a 30-something married parent with two young children (an 8-year-old daughter who enjoys painting/dancing and a 5-year-old son interested in building toys/basketball), elderly parents requiring a gentle pace, and a pet (optional). Candidate B (Liu Qiang) matches this exactly: he is 30-35, married with a wife and two children with identical age and interest profiles, has a Labrador pet, and his family includes elderly parents (he visits his Suzhou-based parents 2-3 times yearly). His pragmatic, detail-oriented decision-making style and preference for high-quality family-friendly accommodations, Jiangnan-style dining, and self-guided family trips align perfectly with the brief's emphasis on comprehensive planning, multi-generational needs, and quality service. Candidates A and C are single, younger, without children or elderly parents, and their travel preferences focus on solo/cultural trips rather than multi-generational family beach vacations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24103,
+    "latency_sec": 2.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4710,
+    "output_tokens": 214,
+    "total_tokens": 4924,
+    "api_response_id": "3c1ca7bc-0d82-4a3d-95f1-83b9aec743bf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User15",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The search queries focus on family-oriented beach resort vacations (Sanya, Okinawa, Da Nang) with specific attention to weather, flight logistics, and multi-generational travel considerations. Candidate A (Liu Qiang) is a married father of two young children who takes family vacations twice a year during school holidays, prefers natural attractions and self-guided tours, and values practical planning—all aligning closely with the document's emphasis on family-friendly destinations, weather timing, and travel logistics. Candidates B and C are single/younger with different travel frequencies and preferences (cultural trips, short Beijing-area travel), making them less consistent with the family resort and multi-destination beach vacation framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25494,
+    "latency_sec": 1.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5195,
+    "output_tokens": 153,
+    "total_tokens": 5348,
+    "api_response_id": "c6b652e2-9b8a-4b7e-8ff5-c275ee1b7342",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User10",
+      "User2"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed family vacation planning research summary comparing destinations (Sanya, Zhoushan, Xiamen) for a multi-generational family trip from Shanghai, with specific attention to children's ages (8-year-old girl interested in art/dance, 5-year-old boy interested in building toys), accessibility for grandparents (strollers, wheelchairs), flight/train logistics, and July weather/typhoon considerations. Candidate B (Liu Qiang) is the only profile that matches: he lives in Shanghai (Pudong), has a wife and two children with exactly matching ages and interests (8-year-old daughter who enjoys painting and dancing, 5-year-old son interested in building toys), takes family vacations twice a year during school holidays, and is pragmatic and detail-oriented in decision-making. The document's focus on family logistics, children's activities, multi-generational accessibility, and travel planning from Shanghai directly aligns with Liu Qiang's family vacation planning needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28102,
+    "latency_sec": 2.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5791,
+    "output_tokens": 214,
+    "total_tokens": 6005,
+    "api_response_id": "a419440a-5ee2-4c70-85b5-6ca16b6902f9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a highly structured, data-driven multi-generational family travel guide featuring detailed comparison tables, specific child profiles (8-year-old girl who loves painting/dancing, 5-year-old boy interested in building toys/basketball), and a family Labrador named Xiao Huang—all of which directly match Candidate A's family composition. The guide's pragmatic, logistics-focused framing (flight durations, accessibility features, resort amenities, cost-quality balance) aligns with Liu Qiang's MBA-trained, detail-oriented, rational decision-making style and his preference for high-end chain resorts with comprehensive services. The Shanghai departure point, July timing, and emphasis on balancing children's needs with elderly comfort further reflect a family vacation planner matching Candidate A's profile as a married father with two young children who takes quarterly family trips and values quality, well-researched travel planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30104,
+    "latency_sec": 2.63,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5879,
+    "output_tokens": 180,
+    "total_tokens": 6059,
+    "api_response_id": "d607dfaa-196f-4811-ba46-07d5d083118d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

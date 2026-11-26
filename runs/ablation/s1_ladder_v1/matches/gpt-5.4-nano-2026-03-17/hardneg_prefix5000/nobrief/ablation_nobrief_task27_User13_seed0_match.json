@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task27_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "该文档以“独立音乐专辑制作与全流程发行规划”为核心，内容高度技术化（话筒/声卡/声学处理、DAW、混音母带、LUFS 标准）并强调设备选型与工程流程，符合对创作工具与制作流程有强投入的创作者画像。候选B为自由插画师，具备艺术创作背景且偏好研究并投资高质量工具、关注制作过程与技术细节；相比之下A更偏写作与文化观察，C更偏咖啡与门店运营，均不如B与“音乐制作工程化”视角高度一致。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 26849,
+    "latency_sec": 1.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7206,
+    "output_tokens": 169,
+    "total_tokens": 7375,
+    "api_response_id": "chatcmpl-Ef4f2xJHVrCsog01YkA8XHZD3quRs",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

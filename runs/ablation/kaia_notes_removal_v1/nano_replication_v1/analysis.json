@@ -1,0 +1,2076 @@
+{
+  "default8000": {
+    "n": 60,
+    "n_task_groups": 20,
+    "bootstrap_reps": 10000,
+    "bootstrap_seed": 20261116,
+    "bootstrap_unit": "task group; all personas resampled together",
+    "conditions": {
+      "nobrief": {
+        "correct": 49,
+        "accuracy": 0.8166666666666667,
+        "ci95": [
+          0.7166666666666667,
+          0.9
+        ]
+      },
+      "taskonly": {
+        "correct": 39,
+        "accuracy": 0.65,
+        "ci95": [
+          0.5166666666666667,
+          0.7833333333333333
+        ]
+      },
+      "profile_no_notes": {
+        "correct": 51,
+        "accuracy": 0.85,
+        "ci95": [
+          0.7666666666666667,
+          0.9333333333333333
+        ]
+      },
+      "task_no_notes": {
+        "correct": 27,
+        "accuracy": 0.45,
+        "ci95": [
+          0.31666666666666665,
+          0.5833333333333334
+        ]
+      }
+    },
+    "contrasts": {
+      "profile_no_notes_minus_nobrief": {
+        "value": 0.033333333333333326,
+        "ci95": [
+          -0.06666666666666665,
+          0.13333333333333341
+        ],
+        "ci975": [
+          -0.08333333333333326,
+          0.15000000000000002
+        ]
+      },
+      "taskonly_minus_task_no_notes": {
+        "value": 0.2,
+        "ci95": [
+          0.016666666666666663,
+          0.38333333333333336
+        ],
+        "ci975": [
+          0.0,
+          0.41666666666666663
+        ]
+      }
+    },
+    "interpretation": "Supplementary two-contrast family; 97.5% intervals apply Bonferroni to two comparisons. Neither attribution nor notes removal measures report quality.",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "view": "default8000",
+    "evidence": [
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task12_User2_seed0/default8000.json",
+        "sha256": "520c8abbf4f3149c5aecf09d9fdb09d126f5ce5051004adb8898662fb2bc1020"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task12_User2_seed0/default8000.json",
+        "sha256": "7b91c902d7be723580101f5f57a5a44b79e967aa6179f456da2ffe54e5a05074"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task12_User5_seed0/default8000.json",
+        "sha256": "80655d7e239c333728e4eb4ae2864e700df1dce83db3d18d6c33f63dd9f1327c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task12_User5_seed0/default8000.json",
+        "sha256": "5502f7ed570e1e0440933116126200cd8c9a4bbb6b0f6ff55e53bf5cc6335fed"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task12_User9_seed0/default8000.json",
+        "sha256": "fc2d28237b2ed0882109044b90e4dbe98c2942f33b48b66b2dd44528bf9aff7f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task12_User9_seed0/default8000.json",
+        "sha256": "9dc420845cf29012aa93ebd19dc6f342cf9bf4a8912023963d3ea61b49c76733"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task14_User14_seed0/default8000.json",
+        "sha256": "d5b007ba179f4caf2d53a1b8d51d91624062f832f4cb4c42a0fe9a8f94c084a0"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task14_User14_seed0/default8000.json",
+        "sha256": "77e5b9864a11f28340c02dcf3d9b3f9d38df9082ae0b5f39672ddbcd5b2a471a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task14_User22_seed0/default8000.json",
+        "sha256": "ecfe2067afd7c3b0c3b0080fe4631b905ba0d2ad2e6794c94a51091b352e2709"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task14_User22_seed0/default8000.json",
+        "sha256": "5c2fefce982b937f54bbc33690a987ac7fc7f6222f5bb782fadcee5d5e9f0145"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task14_User3_seed0/default8000.json",
+        "sha256": "e896435889312599f003ba1f20fa68f6f08060975b35cc329f841e5ead4ed9dc"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task14_User3_seed0/default8000.json",
+        "sha256": "a160dc4905de74684ddda94c529e53b4a8a9d3e3de4ff930a434ef02fd54dd05"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task17_User10_seed0/default8000.json",
+        "sha256": "5ea4c4474c5b54cd923ce5485e7ffdcd9cac4e64135ced56c0ea0cb2c4c6fdeb"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task17_User10_seed0/default8000.json",
+        "sha256": "8868b74fc8127af1f94f90306bc87af81349e21dbbb9249e2e0602a5ab1abd83"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task17_User16_seed0/default8000.json",
+        "sha256": "7522979eb49e65f9d12eede0e7fa943a78d530a5f3297ef6608781a1f6ae9718"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task17_User16_seed0/default8000.json",
+        "sha256": "d4393f4221f859e2f100cd519c233680474837efa99a1fbd6b83cb784e19a31d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task17_User17_seed0/default8000.json",
+        "sha256": "8e8cbd7810aa9f81ab3a511ca5791b9623bc91ce6a570dd73def6faa3f30550b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task17_User17_seed0/default8000.json",
+        "sha256": "a350595e2fac926695fca14edc748983b670f9d9384934a6f7383bad501d4adb"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task18_User10_seed0/default8000.json",
+        "sha256": "32d42632b79077edf617d66e5b7bf2ba3f7adeb1c4aebc74adf830cb5b5c97d3"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task18_User10_seed0/default8000.json",
+        "sha256": "1c812fcf1345aafa4425ef85296ae884fccacd5aed2515aa8af1f3a62fd79430"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task18_User19_seed0/default8000.json",
+        "sha256": "ed9e39409e2ece8063e707ec6e8c6a014bec1647d52c16cda360f365e20d8fa2"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task18_User19_seed0/default8000.json",
+        "sha256": "34b1897cb1e8e0a826a5bd6b613ca7e634e9b7ba79e79c7f809cd6373047a0a1"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task18_User22_seed0/default8000.json",
+        "sha256": "e11db6b601afdbcb36dbfe338ae2ff47310dd69525fe80610846c6f3585327af"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task18_User22_seed0/default8000.json",
+        "sha256": "b8a0000011ed763fcc0051ea327ce1777e16d61bc8a48516b43515ceb29523d4"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task22_User14_seed0/default8000.json",
+        "sha256": "1fd360584536a7b702b0928453206cb20d8cfce8bc61fdc20a444d99f374f2cf"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task22_User14_seed0/default8000.json",
+        "sha256": "70ad77e265abd08269a6d2c67523e313e256ef5efd1e03919b4c9f940be8278a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task22_User15_seed0/default8000.json",
+        "sha256": "75e0d5f85f884955db044e9a789ea4b1b0ca5362eab5bb9fc36c37115dea508a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task22_User15_seed0/default8000.json",
+        "sha256": "47b60abdb5f4863672fdb84b2a2ebf54c5121653b00c03856620bdcef05b23f8"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task22_User18_seed0/default8000.json",
+        "sha256": "128ebbedc7933026c05cb52f07c366afc8efd68fbf427ee8292681b5eac500a0"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task22_User18_seed0/default8000.json",
+        "sha256": "69c754f30375174a562e4526c6dd69022b60a10b9148904ddbdb2067ae504e5d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task24_User12_seed0/default8000.json",
+        "sha256": "e752c6560bcaf65ddd9ee368a62fa8e0a7cbbde3917d361a2b770b1387b74130"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task24_User12_seed0/default8000.json",
+        "sha256": "618f7b715dcdbbbaf37e2d5e008bb08e05f1ec1980619c37899ad339fb82446e"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task24_User13_seed0/default8000.json",
+        "sha256": "d27223d93fdf9f09013c32367632fc212cfb44ba1b1da868e7aba6ab6c7f51ca"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task24_User13_seed0/default8000.json",
+        "sha256": "80de8f54ca4b986468c1bcc43753a928fad672b968e009927668b1e5277b08ae"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task24_User17_seed0/default8000.json",
+        "sha256": "d93111ce3ab56442c01a5381c31b45228a602bb5a78f46f2289cd0147ab60795"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task24_User17_seed0/default8000.json",
+        "sha256": "a315f37f580fc8d27ba7e5483c4294f42d8e4103f9950f648a753b49995ea63f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task27_User13_seed0/default8000.json",
+        "sha256": "2325234a79070a07ab0c9a91ced6e0f93a21ef8b1ae7a7e9627e23f65a8bed8b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task27_User13_seed0/default8000.json",
+        "sha256": "84d79aed1d71e592cb8f705c32df96ffc92ddf60a96b199d42017fa0ea15cf14"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task27_User14_seed0/default8000.json",
+        "sha256": "d6c2225ae2c5d08709c2ca345392013d85c06803d303c55ab66c65ee862e0b63"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task27_User14_seed0/default8000.json",
+        "sha256": "1bc73f8b715d991780a4c9d6691c14a66dc7a9de8a7c082116888ea190d141e8"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task27_User2_seed0/default8000.json",
+        "sha256": "821e3d0b6f8b09d5270e49c3cc1c44332b5b088a4a7446a2bafa8674c4d53e1b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task27_User2_seed0/default8000.json",
+        "sha256": "b47cb55eb325573378bd34b66ad2363478598045e4b1194f851cec1af9e0d51e"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task29_User10_seed0/default8000.json",
+        "sha256": "81d22796ce01d57f5420a2da0d9486e11e2f0a2c0dde255faa17fc138b8724e4"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task29_User10_seed0/default8000.json",
+        "sha256": "7d1e9180baac7db2dfc38a667917fe2dae997f351e6101aaab7da424f6a742e5"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task29_User13_seed0/default8000.json",
+        "sha256": "f3d0b433e3badece0b448b7826d46e0abf7f3511f9b5908922648d63be9d4d8a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task29_User13_seed0/default8000.json",
+        "sha256": "4a3629bc41c4094ee123185a8c15acd512b09f7d6b5fa6222c863f332be5c57d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task29_User18_seed0/default8000.json",
+        "sha256": "76c4bc57faa4304afb9e9e22dd99ec1b5afa98e75b171c5d38fa85514643ee71"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task29_User18_seed0/default8000.json",
+        "sha256": "a5d1cfe3631ba8b4f4875944face8c9ded57a65312341da0a8830a01064e3d51"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task2_User2_seed0/default8000.json",
+        "sha256": "8ba4f9fdb3b8bd52ff4a663dd2552235de8c27ca86a467f490a94fc58e2ff6f0"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task2_User2_seed0/default8000.json",
+        "sha256": "390c1ec7e9d632eb068c7cdf1162316b2f55637c03031ec4d9d874584586a696"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task2_User6_seed0/default8000.json",
+        "sha256": "9ba3a35a7bbf03a6a693f1b8b55450d117d2251b3d09984beb3334b47d9a5f3b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task2_User6_seed0/default8000.json",
+        "sha256": "c7def1eaa771daaa8ad6fcf41b646a8f93c05d659c03362b94f4f00d64b581dc"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task2_User7_seed0/default8000.json",
+        "sha256": "d20a45934cdf3bd02688469c5dcc31f1def03bdf88d10fda26c4f87f24eef8e3"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task2_User7_seed0/default8000.json",
+        "sha256": "d2411d6a31f5fcfea365641fd0204aff05cce1748fd851f3b0e8a1237d182709"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task32_User11_seed0/default8000.json",
+        "sha256": "552b9feaaecaf9b1a28cb76dac69dddc7788cfb31bf60e3c0c6529bb49fbf2a9"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task32_User11_seed0/default8000.json",
+        "sha256": "66912a3c16b3bea8ca3cd9d7a16dfcd69a75f4822f07cd6fc7054ab963133471"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task32_User13_seed0/default8000.json",
+        "sha256": "d121718c1a0776501a47c2a06aae2464e25d7d61406169b808adefc79c820be7"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task32_User13_seed0/default8000.json",
+        "sha256": "6874d59c97b39c6df4dcbfd8f3b5363beac45808ffebfc386623c127fce0d583"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task32_User18_seed0/default8000.json",
+        "sha256": "225c35243a893477522de6c3d9eceb73c28ca9feca06563de05fe1045b021ac0"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task32_User18_seed0/default8000.json",
+        "sha256": "c5572f3289488f9dff22d4a3d20f55684c27545e51bf630f55bae71ab4fd7a03"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task33_User12_seed0/default8000.json",
+        "sha256": "0a62e05822f44abee4abc72075c0eff7281ff3ca0715ad00eadd9046d1a9365b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task33_User12_seed0/default8000.json",
+        "sha256": "c34f9fb82513a206cf78c617816335a0352891da6d2e3e86f48343610250b435"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task33_User13_seed0/default8000.json",
+        "sha256": "aa6c65c6c2d30a365946004aa994d3fa6733a5bec2c45c4089112cc5606d48d0"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task33_User13_seed0/default8000.json",
+        "sha256": "10fde333860199e293137d9fb25b843b3ef141bd7c73b3e4bded588e92fbe060"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task33_User7_seed0/default8000.json",
+        "sha256": "2efb89ff1b0918ef3949a0461fd7c9875d23cec57ba29af50971d0c770436c1c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task33_User7_seed0/default8000.json",
+        "sha256": "edea79567b93946e206226673ab9fed78def83044ed98995e99ccf8487007dad"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task37_User14_seed0/default8000.json",
+        "sha256": "773855f675d552ed1c94b6eb46eee5aecc28b90a3da4ed789878ebd7d66d70e2"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task37_User14_seed0/default8000.json",
+        "sha256": "40ab8204f4c2a5cb939701a6d57ad40094bafc0481bb95a2e038331574f614f9"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task37_User20_seed0/default8000.json",
+        "sha256": "1887a321bccf2e16da7044475cf210c643ee78d4d0ed3ca338ce69e01fc9323c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task37_User20_seed0/default8000.json",
+        "sha256": "5254ec527a65fdfbabae3d00f5237351c751ef7515a3996f18484c9e59bd4abb"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task37_User8_seed0/default8000.json",
+        "sha256": "9a97b22203da1c8e26a6a5eeb9db9a8accc49e21335925689671c6260e11e3dd"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task37_User8_seed0/default8000.json",
+        "sha256": "2a0f56f2eb5d4bbfe21ab450ab8e6c4b77338e19468a320e9ca2ea2db54abb87"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task38_User10_seed0/default8000.json",
+        "sha256": "3a86ec6dbd179a4f7db1f0427d71a7f140dc7d5db7ab92af93ddcaa3a048e1b6"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task38_User10_seed0/default8000.json",
+        "sha256": "6705f42ff70ebcbd80d30f2bc93e0b11f82a40d960dbd6db54788b4d520439e5"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task38_User12_seed0/default8000.json",
+        "sha256": "0d7024bf4b20071caa152f88101bccadfa6721f966d7ea412d77c2e2d35602b8"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task38_User12_seed0/default8000.json",
+        "sha256": "f1082b58c912075ce206c94cdc3fcd71cef83cdbd0f3a6cd97e22d866843ce34"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task38_User19_seed0/default8000.json",
+        "sha256": "c099336d550b1916871fb733367a26fdab07a4f46e86efb6bfc1bdaf4a078dc7"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task38_User19_seed0/default8000.json",
+        "sha256": "e67c8f1fcbc7f1c00216f7b920d01a671be9e98dc6497a328ac13211fb81cf50"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task42_User11_seed0/default8000.json",
+        "sha256": "df934ffe60c4f1b0c47b6b191c11762e051fc026de1555355e654133727ac141"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task42_User11_seed0/default8000.json",
+        "sha256": "9935002bb32459b4910ff3520e81aab432881ac487293cd261f23724d36c8b6f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task42_User18_seed0/default8000.json",
+        "sha256": "720f1d19487f85763e506e0452c822b4d291afeea2df2d11a1a3144d6d63cbfd"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task42_User18_seed0/default8000.json",
+        "sha256": "7f6aa06f00825acf63f21084fc2847a5188f38e2aed17a2696f14bda59ad0be1"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task42_User1_seed0/default8000.json",
+        "sha256": "b96f46fc687eae345c4dab1f7c0a77ac1733bf3a0e066c77c5ea923d1f02fc79"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task42_User1_seed0/default8000.json",
+        "sha256": "d7de83611f2f2a372104f75c896f5606e347c11694c389356e2f4e1d456d1f05"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task43_User10_seed0/default8000.json",
+        "sha256": "b59691b5f6c9c6e79c4921779b331b00a90412df8bcc5e39bd7c95c2a298504b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task43_User10_seed0/default8000.json",
+        "sha256": "77ad7742bec99109c40bc58263ba35fac1602df38c6d768af080d6b9344e40b7"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task43_User11_seed0/default8000.json",
+        "sha256": "13218438d736a8abd2b7c064684dac4372e962153fb7aec843ea2a969f7b4cae"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task43_User11_seed0/default8000.json",
+        "sha256": "880ccc3cd3fa714324ffde0a8a1ac4b9ca2d5c63c08e6a6a9baf5d3f8b20cc26"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task43_User18_seed0/default8000.json",
+        "sha256": "ebba17183be5ed5fdb50a8055773afa2c6d60ea39f742bfcbb23667d38df6fc8"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task43_User18_seed0/default8000.json",
+        "sha256": "2062e38c9f81a7dabb458b94566dac21b0989922c032789359de235e070b9d3a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task47_User12_seed0/default8000.json",
+        "sha256": "f0b9214223e2a779d3ab16044a30024812b9fcefb18c3644d3ffee46f8c9764b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task47_User12_seed0/default8000.json",
+        "sha256": "0533e336ef5e17da6225a2941ab2689402f0b6da8e1dfce9b7544dc1bf4bb526"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task47_User16_seed0/default8000.json",
+        "sha256": "913596d8c4c1b592a6ef1c73ac72cf1c4876be0997630ab199be13887b12215d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task47_User16_seed0/default8000.json",
+        "sha256": "7118221fe9b092da2cc273dcd97e54935c74e50de8ba1ef4f2aac4169a0a8d8a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task47_User17_seed0/default8000.json",
+        "sha256": "fc4b95ebbddf14597d1c3bc13d0821a67a2a680a696f487ce4b8916b7a3d1c5c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task47_User17_seed0/default8000.json",
+        "sha256": "b1649f6d81e46180f83349b7716a062fb946b2940084aa32465e2515a0f5b9b7"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task48_User10_seed0/default8000.json",
+        "sha256": "b77fda71b576ed28c95ed433d684299fee32433e96b7aba95c28827d54303cd9"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task48_User10_seed0/default8000.json",
+        "sha256": "50c91b467ad5fd997f6d5399458727b2e81f30197ace3090e502f6d29cbfcf7c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task48_User12_seed0/default8000.json",
+        "sha256": "dc31b72e4b92bdafb004fe30da9a10de24657545aa95140bfcd529e36a9c1201"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task48_User12_seed0/default8000.json",
+        "sha256": "3241eaa84a99a0a7f7d35f8625e87064c833737c208df3582a7d5233aabe6acd"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task48_User13_seed0/default8000.json",
+        "sha256": "b8a543aa33cd976dd7396aa5c092612c7a1101745a6f44d08101fd6b1da2c01c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task48_User13_seed0/default8000.json",
+        "sha256": "40a34b6b7f4e6fa8af25be444a4e147806af6ab989878074067c31517c1d5c3a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task4_User19_seed0/default8000.json",
+        "sha256": "8f6185005a81179e5230db87eee7d3a1ebc1b2891e2258394831abd564d91756"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task4_User19_seed0/default8000.json",
+        "sha256": "2eb61f185eb84771849bd7af8af7bbdf27f03872fb21ea6f57c4338081274b6f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task4_User21_seed0/default8000.json",
+        "sha256": "483f178a6c6aeec56dab38ff91bb35718dfe577db0ef566b36f535e1705e9e80"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task4_User21_seed0/default8000.json",
+        "sha256": "6611dc332017de3fa909931c975b36bb9a5a2e008187615c44f26e394d71741d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task4_User9_seed0/default8000.json",
+        "sha256": "04dced5934b2e83528bf10216d2bc86c2e05385e7fbc9b9c84bd0d7b1eb7ba7c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task4_User9_seed0/default8000.json",
+        "sha256": "79ab17ade89f2fa6c67a7ad91e385037783d6378f2ae4e1bf8965a7486b1b3ef"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task7_User10_seed0/default8000.json",
+        "sha256": "5743523801fb032f026288ede5f7dc4605da464cef245a17cad4fee6f60ea49b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task7_User10_seed0/default8000.json",
+        "sha256": "c5abeb03b6ce3807dc959d0a295612e0f3620722dedc188c43893a9ff473d61c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task7_User18_seed0/default8000.json",
+        "sha256": "19b491633669290df877981f01595cfd5c073750b8323b7b49b4c9cd18b6436c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task7_User18_seed0/default8000.json",
+        "sha256": "51a8b400f56d58663d969cc07d27944853a951f26e364251af1f245d77e8d439"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task7_User19_seed0/default8000.json",
+        "sha256": "1d08da3b4c82eb052fc5666e2d707c33a07428e5994b78d7728193141fcf37b1"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task7_User19_seed0/default8000.json",
+        "sha256": "0fc8ed6cc2c863d2131cd9c21ed4986405081df47d8ccaf0d2c1da66fff2aa36"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task9_User18_seed0/default8000.json",
+        "sha256": "eb23dead71266d082c42e954c4198af46dfb48d11fe28eaeaa8ffa4ed5e6b5bd"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task9_User18_seed0/default8000.json",
+        "sha256": "761135ba11bd5dc9f95dc18c91d915a348f8cd58b586487ef28b12ff46fab8cd"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task9_User8_seed0/default8000.json",
+        "sha256": "248fbdfc8a66d2b0bf66ea447b3c21afd7646eb99cb952b3c0a0b4a67f40ec2c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task9_User8_seed0/default8000.json",
+        "sha256": "2f4a7b9a55827bfbc9455506c40e6fe76227a16699bb5690b95ea11053e647ef"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task9_User9_seed0/default8000.json",
+        "sha256": "4edeccd63a2f0eed103e8d275a899ab0c16d611b5b59c4ad2f2dd8a13ad2076b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task9_User9_seed0/default8000.json",
+        "sha256": "4f8a7a546b638a778bb5e4ba855132ed77a4209b4a32cc3b1f09dfa5e56eed04"
+      }
+    ],
+    "paired_rows": [
+      {
+        "run_id": "pilot_task12_User2_seed0",
+        "taskid": 12,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task12_User5_seed0",
+        "taskid": 12,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task12_User9_seed0",
+        "taskid": 12,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task14_User14_seed0",
+        "taskid": 14,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task14_User22_seed0",
+        "taskid": 14,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task14_User3_seed0",
+        "taskid": 14,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task17_User10_seed0",
+        "taskid": 17,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task17_User16_seed0",
+        "taskid": 17,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task17_User17_seed0",
+        "taskid": 17,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task18_User10_seed0",
+        "taskid": 18,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task18_User19_seed0",
+        "taskid": 18,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task18_User22_seed0",
+        "taskid": 18,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task22_User14_seed0",
+        "taskid": 22,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task22_User15_seed0",
+        "taskid": 22,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task22_User18_seed0",
+        "taskid": 22,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task24_User12_seed0",
+        "taskid": 24,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task24_User13_seed0",
+        "taskid": 24,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task24_User17_seed0",
+        "taskid": 24,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task27_User13_seed0",
+        "taskid": 27,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task27_User14_seed0",
+        "taskid": 27,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task27_User2_seed0",
+        "taskid": 27,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task29_User10_seed0",
+        "taskid": 29,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task29_User13_seed0",
+        "taskid": 29,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task29_User18_seed0",
+        "taskid": 29,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task2_User2_seed0",
+        "taskid": 2,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task2_User6_seed0",
+        "taskid": 2,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task2_User7_seed0",
+        "taskid": 2,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task32_User11_seed0",
+        "taskid": 32,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task32_User13_seed0",
+        "taskid": 32,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task32_User18_seed0",
+        "taskid": 32,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task33_User12_seed0",
+        "taskid": 33,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task33_User13_seed0",
+        "taskid": 33,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task33_User7_seed0",
+        "taskid": 33,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task37_User14_seed0",
+        "taskid": 37,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task37_User20_seed0",
+        "taskid": 37,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task37_User8_seed0",
+        "taskid": 37,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task38_User10_seed0",
+        "taskid": 38,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task38_User12_seed0",
+        "taskid": 38,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task38_User19_seed0",
+        "taskid": 38,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task42_User11_seed0",
+        "taskid": 42,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task42_User18_seed0",
+        "taskid": 42,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task42_User1_seed0",
+        "taskid": 42,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task43_User10_seed0",
+        "taskid": 43,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task43_User11_seed0",
+        "taskid": 43,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task43_User18_seed0",
+        "taskid": 43,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task47_User12_seed0",
+        "taskid": 47,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task47_User16_seed0",
+        "taskid": 47,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task47_User17_seed0",
+        "taskid": 47,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task48_User10_seed0",
+        "taskid": 48,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task48_User12_seed0",
+        "taskid": 48,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task48_User13_seed0",
+        "taskid": 48,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task4_User19_seed0",
+        "taskid": 4,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task4_User21_seed0",
+        "taskid": 4,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task4_User9_seed0",
+        "taskid": 4,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task7_User10_seed0",
+        "taskid": 7,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task7_User18_seed0",
+        "taskid": 7,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task7_User19_seed0",
+        "taskid": 7,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task9_User18_seed0",
+        "taskid": 9,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task9_User8_seed0",
+        "taskid": 9,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task9_User9_seed0",
+        "taskid": 9,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      }
+    ]
+  },
+  "prefix5000": {
+    "n": 60,
+    "n_task_groups": 20,
+    "bootstrap_reps": 10000,
+    "bootstrap_seed": 20261116,
+    "bootstrap_unit": "task group; all personas resampled together",
+    "conditions": {
+      "nobrief": {
+        "correct": 51,
+        "accuracy": 0.85,
+        "ci95": [
+          0.75,
+          0.9333333333333333
+        ]
+      },
+      "taskonly": {
+        "correct": 32,
+        "accuracy": 0.5333333333333333,
+        "ci95": [
+          0.4,
+          0.6666666666666666
+        ]
+      },
+      "profile_no_notes": {
+        "correct": 49,
+        "accuracy": 0.8166666666666667,
+        "ci95": [
+          0.7166666666666667,
+          0.9166666666666666
+        ]
+      },
+      "task_no_notes": {
+        "correct": 24,
+        "accuracy": 0.4,
+        "ci95": [
+          0.2833333333333333,
+          0.5166666666666667
+        ]
+      }
+    },
+    "contrasts": {
+      "profile_no_notes_minus_nobrief": {
+        "value": -0.033333333333333326,
+        "ci95": [
+          -0.1333333333333333,
+          0.06666666666666665
+        ],
+        "ci975": [
+          -0.13333333333333341,
+          0.06666666666666676
+        ]
+      },
+      "taskonly_minus_task_no_notes": {
+        "value": 0.1333333333333333,
+        "ci95": [
+          0.016666666666666607,
+          0.25000000000000006
+        ],
+        "ci975": [
+          -0.016666666666666607,
+          0.28333333333333327
+        ]
+      }
+    },
+    "interpretation": "Supplementary two-contrast family; 97.5% intervals apply Bonferroni to two comparisons. Neither attribution nor notes removal measures report quality.",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "view": "prefix5000",
+    "evidence": [
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task12_User2_seed0/prefix5000.json",
+        "sha256": "b03f7de1cadbae3acb75535fd4d586191be0df6f4370855a807e8aaa6c6d8bf2"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task12_User2_seed0/prefix5000.json",
+        "sha256": "e6922c3016c33ddf6e15d3b60b31a5b5e96baf4b0d848012967fd511e68b2f90"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task12_User5_seed0/prefix5000.json",
+        "sha256": "fe7099b7b272e2c20a4c2252776fcba0d3d139e363cfb5db09f8d65f37a17772"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task12_User5_seed0/prefix5000.json",
+        "sha256": "ccd73504b2e538f7014171f985839c63a969bafb1f5f587631762d0a974f5737"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task12_User9_seed0/prefix5000.json",
+        "sha256": "56189eebfd9257bb81694004c24a316886da85f07073e316cb890fde9303dd9e"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task12_User9_seed0/prefix5000.json",
+        "sha256": "0d8efbdcf5636cd047de499f8b24c29d769eba59873c7b5af05cecf2658a92f6"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task14_User14_seed0/prefix5000.json",
+        "sha256": "b22e620bc4935c5b43f66118447d67ca69f3e6dc6b2163f0b02b6cc1316d8b2c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task14_User14_seed0/prefix5000.json",
+        "sha256": "7f36b74efc30b4bf8a05ad30a757a4760d8bb54269bdc3d04f75f3476da98c79"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task14_User22_seed0/prefix5000.json",
+        "sha256": "b80ef5b201dc1602508cbd53f7798f27b60be559277fff6017516ed381b10987"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task14_User22_seed0/prefix5000.json",
+        "sha256": "7f6ef9451cf8ea739a7b8d6f2453b32941f765225aed4ac4beec83e23c1a8c68"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task14_User3_seed0/prefix5000.json",
+        "sha256": "bed7a317e69e957cec7689b1a94c0e1b248339bdf01424075eb379f6e753c6e7"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task14_User3_seed0/prefix5000.json",
+        "sha256": "a6a1ddd5db213e074398abe8d5a52d2551ec52899773a30ccc3e72d2968f5ec9"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task17_User10_seed0/prefix5000.json",
+        "sha256": "9920c9277c2cf72de0be805a316a99a2b0c8ea46e26a685dcf3b4554ce0d9c20"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task17_User10_seed0/prefix5000.json",
+        "sha256": "89027d9e401116c2aa7631908e8498ebc6b06f4c1c999a9e685e774d83204f20"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task17_User16_seed0/prefix5000.json",
+        "sha256": "6aac70fae621bbf9aaef9183ec011600bf8e4134726d9c427da24fca36427720"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task17_User16_seed0/prefix5000.json",
+        "sha256": "9a2983a5819e6a78f489f1610a4c6fbadcb3a5d8de6c5bece8cd95910b4d313f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task17_User17_seed0/prefix5000.json",
+        "sha256": "89c24fb12baaa414ffad95ab0c214ad7b65874c3e3376bee084e75c784bdc03f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task17_User17_seed0/prefix5000.json",
+        "sha256": "4b47bb9087632884f5bf5ab7760917ae22571644b1ac6f56e967f7272ea239c9"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task18_User10_seed0/prefix5000.json",
+        "sha256": "33e3cf383b3d37c7f94f098edba411e2821f1fa5f7560b50e16b6f1727ca0632"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task18_User10_seed0/prefix5000.json",
+        "sha256": "4d72e76c9db11acdd5bf2967c184bbe5b0690761245fa86d602a9fb18037be98"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task18_User19_seed0/prefix5000.json",
+        "sha256": "f08b6a6f637438e7f95442915aeb078d854242bf17f1365cd582ac5c60ead855"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task18_User19_seed0/prefix5000.json",
+        "sha256": "8773fa284107e09aea190879ab2a4d6e282ba41f7544ee44f9c7456dce66b546"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task18_User22_seed0/prefix5000.json",
+        "sha256": "95f9a258d0f8dad25422377f249c2ce8b3ef4d648b18e9f7d5904e692797264c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task18_User22_seed0/prefix5000.json",
+        "sha256": "f100aaa3d68541094dc5e2f6a149ac1bb8b85958a5d56a09e07c16a885ad6728"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task22_User14_seed0/prefix5000.json",
+        "sha256": "7bdc2a291f8294b8811bef236426b5b98080015472fed43fb7c55266eb0ec72d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task22_User14_seed0/prefix5000.json",
+        "sha256": "37867b12a32714c9a73ac5b0bbf0b7764dd70ec3c5884442dd3eb2b9322a4254"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task22_User15_seed0/prefix5000.json",
+        "sha256": "c527613ab14e01cc51992def60b4595f18396dd97f61546b5048dd7afa312579"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task22_User15_seed0/prefix5000.json",
+        "sha256": "a23dc1a86e36d1fd2eabd6d230d9219ea2b1c6618f6e84fa71864319245b93f3"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task22_User18_seed0/prefix5000.json",
+        "sha256": "dcd5a97be63d7406b8119f7f3862935fd41e5cdaffbdca26a29493cf6c20a4d0"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task22_User18_seed0/prefix5000.json",
+        "sha256": "0c644b247540b5dd28526b3ef37e7dc93eb4cd1c654de4e2854918ef5fefeef4"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task24_User12_seed0/prefix5000.json",
+        "sha256": "66bd25dc09163966bc48cd18aedd43502a83036b079f58d94151ec258276dd24"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task24_User12_seed0/prefix5000.json",
+        "sha256": "40dd987f2b388df253d0cdbc878427b5cebc9416c653f275b914e72d47c244ef"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task24_User13_seed0/prefix5000.json",
+        "sha256": "090cf5ea4bb71bbcfa662db2b6c5a49ec8b3706cde1189b483f1dff8fef4d3be"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task24_User13_seed0/prefix5000.json",
+        "sha256": "b13517cde12968f2b2b52bc78ad0b08101bd4215a3c0a42784c37de3178bb136"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task24_User17_seed0/prefix5000.json",
+        "sha256": "691f37a9af634c47cc2fda2eb047bdf78de32169e696e159776c8595302a8ce7"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task24_User17_seed0/prefix5000.json",
+        "sha256": "beab7d91655b92a05a8c5fdc4cb84b54e500d7711aae638dd9340a993edcdb3a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task27_User13_seed0/prefix5000.json",
+        "sha256": "b34e6cc06637725952c7f2d30c813b948802270562e29b76f09adb9869768472"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task27_User13_seed0/prefix5000.json",
+        "sha256": "592f52ba800c0bbfca48755514fd0a8b82b871faf6d4b046226238d1147b6084"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task27_User14_seed0/prefix5000.json",
+        "sha256": "7c8432e58ccc78198d77d8f1573a240cb9203b5d0fd2fd8f27e2c7fa05ee9863"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task27_User14_seed0/prefix5000.json",
+        "sha256": "6b07cef5319a80affaf39b7295c10d8ce21ab6cc039cfb3306e16344bc086261"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task27_User2_seed0/prefix5000.json",
+        "sha256": "6e6399b320ac66870a5408d3f9e6780ae03da48ddf37b9c9013edcb5af6d58b3"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task27_User2_seed0/prefix5000.json",
+        "sha256": "90810bfb3d90a8b28b683706fd5ebb882ca6207c1260fc8d32fea9d060e2e1de"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task29_User10_seed0/prefix5000.json",
+        "sha256": "c13b74b1bea3a5e855ad12261f964cb9fe3a47648f4b11eca0a6a246b2634aec"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task29_User10_seed0/prefix5000.json",
+        "sha256": "dc2bb80565df02b2939cfaea2b69118ae1f5049fac4042d236b85bb20635881e"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task29_User13_seed0/prefix5000.json",
+        "sha256": "c11d4d98e14ad8ab734bf1b4c20dc301501e79b6ff34520eafb743772aba0793"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task29_User13_seed0/prefix5000.json",
+        "sha256": "1f956432996b1550c6e168a0bf997d7e1426238b12193f31ac5844131900b31e"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task29_User18_seed0/prefix5000.json",
+        "sha256": "d636e979548eafaf98e4dc089fd1674d5d8642ad2a10ad540a1578799d8531bf"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task29_User18_seed0/prefix5000.json",
+        "sha256": "e471e42201c60fb7ea5e700033e06e6b30afc80c5dbbb193fb6ac7580bcc11b4"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task2_User2_seed0/prefix5000.json",
+        "sha256": "721d2d58fa50d85725bd6da35eefc5a68e21b1304f8533456f48dee395981f0f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task2_User2_seed0/prefix5000.json",
+        "sha256": "724ffe415455ba5db903a1c2d08d9dadda1c24e4d8bfecb151feb87faae8888c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task2_User6_seed0/prefix5000.json",
+        "sha256": "73ffb7bf263bd38bd652c5e4a2cb9d48aacfb1ee4da61323fb324c4f619e1c88"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task2_User6_seed0/prefix5000.json",
+        "sha256": "50500c7db4de28b2b2df99ca9e91b0d5889940cc8d8f917a14e133f4e6098a4e"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task2_User7_seed0/prefix5000.json",
+        "sha256": "5e627181f3ba32b23e4685d3059f6e4a3cd58df6e33711d469dc0d692323caab"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task2_User7_seed0/prefix5000.json",
+        "sha256": "fd5da384cd36a17669d24f9560f145fcba3b9329b2b83bfefd9e2e56c73a877a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task32_User11_seed0/prefix5000.json",
+        "sha256": "1c749a17be9a4890644171c99ed78df782e9fc23429a9cc1688a69ee6463d1a5"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task32_User11_seed0/prefix5000.json",
+        "sha256": "80e49143ed57559e84b5e94e1819cb9fc9f5d9b96d4453d5f9323d7f6da0939b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task32_User13_seed0/prefix5000.json",
+        "sha256": "e411e80dbae9f1964950c8ce0f151c2f353a7175914e5c797a44340f0715705b"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task32_User13_seed0/prefix5000.json",
+        "sha256": "103e176f8c7597f6ef2e0704b424ae256bcbac952d32fd7f659073a5da3e6080"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task32_User18_seed0/prefix5000.json",
+        "sha256": "386c53771c5f7d50edd5d6a0be536986ec41b1339f4151bf4bb0a7e04c243e49"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task32_User18_seed0/prefix5000.json",
+        "sha256": "e0707c032eff10c86cd34f7f8e18f3f7f129d4a6c4ced56eb1271f9b23ee984c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task33_User12_seed0/prefix5000.json",
+        "sha256": "9454e80767156089c1730dfdeaae0f81517b09040b70725c15b43921c087400d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task33_User12_seed0/prefix5000.json",
+        "sha256": "8e9bab5b56eb31d1cf41ca376799b522dbd5d7a8fc198b74742f004a9573882f"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task33_User13_seed0/prefix5000.json",
+        "sha256": "2ccd666ea6cca52b0ab0947b5fb8dc8f08136597269385a4167a0c15faea386e"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task33_User13_seed0/prefix5000.json",
+        "sha256": "a09d1d59e3a0a672511aa2230631493212cad4486464bc112ac5505da78c256d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task33_User7_seed0/prefix5000.json",
+        "sha256": "084e583d2ed40d5e14d85c7c12e57dcf9db9675b0ef556a0e33f8427a39a72d8"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task33_User7_seed0/prefix5000.json",
+        "sha256": "8b7e4283eb0beb2825fcc0a200d3971a2fcd124d033737d03be8185ee0c91814"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task37_User14_seed0/prefix5000.json",
+        "sha256": "ea314bd0011838e123a16df6192c458a8854ae7ae64fd6b5f2959e8b544de7e6"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task37_User14_seed0/prefix5000.json",
+        "sha256": "5cf09a83a4c42d0cc22e2f9828b87892fa66a3c6afb0348099154c9e52c2596a"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task37_User20_seed0/prefix5000.json",
+        "sha256": "17c1cf07657b3eb944ffb232172d0f325737f8633503953fa80f79a52530f693"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task37_User20_seed0/prefix5000.json",
+        "sha256": "b3f5e50db813d53bf3a3da062926d16896e9ac2a9a688ff09af64e5f5fa83fa0"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task37_User8_seed0/prefix5000.json",
+        "sha256": "526ad59de94afa8661171d587d6a42258230d08509c06f3ffef69b768ce677b5"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task37_User8_seed0/prefix5000.json",
+        "sha256": "6f3641ffb604e4712cc2bcbb4d639794ec0f1c0ff1411b7be99850f25227a58d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task38_User10_seed0/prefix5000.json",
+        "sha256": "d41a805e4e74c67a32dc23877c6cb0e8a11115a3bece590325a4131474402f45"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task38_User10_seed0/prefix5000.json",
+        "sha256": "9ea66b7816aa95b6c580724f62d8389e000fbad7c94263b62a6522b0152f9b61"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task38_User12_seed0/prefix5000.json",
+        "sha256": "8bbdc2a5de60dfcc58309fb2eb0f0b0e0073e6e4916d61f567778513ea75daf2"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task38_User12_seed0/prefix5000.json",
+        "sha256": "223a0ed34cb4ac817bfb2c100657d69fc62bd05a4c50f421a8a162907f8784cb"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task38_User19_seed0/prefix5000.json",
+        "sha256": "2b133089ec8bc9d12331efd9a383789aec95eef17938efd97441299c3e948541"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task38_User19_seed0/prefix5000.json",
+        "sha256": "72b17a1f63100e01f6ff569d547c9f46761bab71b017614266d8b5b3bd6c2c83"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task42_User11_seed0/prefix5000.json",
+        "sha256": "70ef5d8b35b9170f21e52a42dc0549b9ea29913540c6b9651b7585bf62daeaa9"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task42_User11_seed0/prefix5000.json",
+        "sha256": "d24c11aee32925058b5ee820ff9b5e34515c7068ef54debe0b83f033615d8ea6"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task42_User18_seed0/prefix5000.json",
+        "sha256": "22b6eb74d77e107b0efc39c225db81c59ba4d6f08d10951aa77497fa3aad4180"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task42_User18_seed0/prefix5000.json",
+        "sha256": "376cb2a17974f757e6d049f0bc9776fad3fd040395a9403297a966ae51ec3048"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task42_User1_seed0/prefix5000.json",
+        "sha256": "5e529c39884f21977828e2639a22f31de44da5d11ba40d403fa88614ad365e09"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task42_User1_seed0/prefix5000.json",
+        "sha256": "fd69b78a546dd32082d023ad1c7694f4bf2e49a8ba5d16ab73832d0179cf9c38"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task43_User10_seed0/prefix5000.json",
+        "sha256": "a71fe7a3fe56ef7c3bd2efe48aa03c66d941166400ebf7cc977f2caf688d8361"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task43_User10_seed0/prefix5000.json",
+        "sha256": "4d1c318e313b999c6cbc106e874e43346433865e616b6237970583944b9cf1fb"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task43_User11_seed0/prefix5000.json",
+        "sha256": "c25468f01f84f525c7dba898e6fae7f4d025605b284e8437bee64f62bc05e324"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task43_User11_seed0/prefix5000.json",
+        "sha256": "f99dcc1737b1ce7d7e0cf07439773b1741ecf7dcde930ea1d71960b7a514d492"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task43_User18_seed0/prefix5000.json",
+        "sha256": "375974431c12677fb35d906a69d0b1567a170969e3a32dfb10938a33a0f6367c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task43_User18_seed0/prefix5000.json",
+        "sha256": "11d9eb927246c0c7e628058d6fae430e30d51e4e1c11acb8f04af33e4d8d9d96"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task47_User12_seed0/prefix5000.json",
+        "sha256": "405acf969e858bc6f00a37c7fa9a72aa57f33f9be30cd94c61bdf0d47721550d"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task47_User12_seed0/prefix5000.json",
+        "sha256": "72586ef5af5bd67c9dc0b6ae1da23687242bcdcbd9846fdde9aec49fce067735"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task47_User16_seed0/prefix5000.json",
+        "sha256": "5b61daf8cbfc01e6a1ab73fdb7dfc64c4d4e9463abad9fc73ce8d904d878e644"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task47_User16_seed0/prefix5000.json",
+        "sha256": "439f1a9d10852369990912ec6b74f14b054e3e3f1074262f317750719bb57d02"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task47_User17_seed0/prefix5000.json",
+        "sha256": "ebae79792d6f0a0798ecafd11393072c9b525114364a6155753e8884bfb578ba"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task47_User17_seed0/prefix5000.json",
+        "sha256": "8f11d5bd36124c0fd47dbfeea520d73df26678ecac74942051ab23f51c976f79"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task48_User10_seed0/prefix5000.json",
+        "sha256": "8b8fc71605a0c3deed2a04ca221b46c627b5b7068a5c39a1589a268e22900056"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task48_User10_seed0/prefix5000.json",
+        "sha256": "d03cf306c861857575a92ab0f0006c337981a6dc7c50c48895db04ec3c9ce2bc"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task48_User12_seed0/prefix5000.json",
+        "sha256": "72c2272167ba58f4e9949da8766feda4a1450e7af4d815953bb6540d932cde31"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task48_User12_seed0/prefix5000.json",
+        "sha256": "22f496f1071f652804e33629f609d15b29a8fa2e18193b0d189f750ae613b473"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task48_User13_seed0/prefix5000.json",
+        "sha256": "ccbcc4823333c2ec9f453ff5fa724342071a5aa539c0660d9d9d9cb813ab0b94"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task48_User13_seed0/prefix5000.json",
+        "sha256": "e604e29f5deb1dc97740dd2e3530ee051b31ec42173a4fab08ac70e02d61a608"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task4_User19_seed0/prefix5000.json",
+        "sha256": "772d8ec883f4fb3495c679a5cda2ac114ba6ace12fb961e0c54105d295ec62ef"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task4_User19_seed0/prefix5000.json",
+        "sha256": "56754e3f58f289f37891d34e678992af1fdb67721e7e30aeb118a424494f81a5"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task4_User21_seed0/prefix5000.json",
+        "sha256": "ba99e1a18e4e80d29b653c063610f143ce445ce319e7f21482220a7b65751c21"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task4_User21_seed0/prefix5000.json",
+        "sha256": "6e1f9717b0c61efa100d43a915db33e5309c5819160b2b4c8b35a266db81d139"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task4_User9_seed0/prefix5000.json",
+        "sha256": "cb7669ed701885c659ce6372fa1d5864622924b7afa3ed4f6ec58d3d07659b34"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task4_User9_seed0/prefix5000.json",
+        "sha256": "75682f46650983d0b8ccb9ecd42435293887be8e127cac886da3b48832eab2f6"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task7_User10_seed0/prefix5000.json",
+        "sha256": "9bb422abda6795101d7fdadf9dcdc00a0589f2a26a6cb6389df909d3b347a1a7"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task7_User10_seed0/prefix5000.json",
+        "sha256": "0835bdf3c9c8528ec09c6169f00fa9cd22018f135e9e85963b713faab64814d9"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task7_User18_seed0/prefix5000.json",
+        "sha256": "250743c13a97301a8f306c8f076b7b7e6afb3919d553d5d0c24f8bcfa9e0ded8"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task7_User18_seed0/prefix5000.json",
+        "sha256": "df66acd131d7b84db4f39f59634ad55ce55f2fda4844865aead76a55ebf7d068"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task7_User19_seed0/prefix5000.json",
+        "sha256": "33b67f0685bdec4f6aa2b7ca010abd2bedf505cac1440915a5410069ef71b685"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task7_User19_seed0/prefix5000.json",
+        "sha256": "13e071ed03aa0be1a063d7d0112e9da17c48e1363f412294ba0e21dd9661a940"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task9_User18_seed0/prefix5000.json",
+        "sha256": "95d5805b3355ed98efc3127e32a931dbf79737177dc9759494364fa783c6a81c"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task9_User18_seed0/prefix5000.json",
+        "sha256": "409248229b9c8c68755d3da267b2f16f8ad0fada7cd73ea5f987245fedcd4774"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task9_User8_seed0/prefix5000.json",
+        "sha256": "22d10cd600b7bc8256c7c218205092310339f7584cf521c0e9f8608c37206619"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task9_User8_seed0/prefix5000.json",
+        "sha256": "6336930b97f50d00d563cac6f7d3d9a46dbc6915a78bc0f3fb0690a912943ddb"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/profile_no_notes/pilot_task9_User9_seed0/prefix5000.json",
+        "sha256": "1dfcff63c51c874aee8c7a8473937fead4cdd87e13ca430495bb83b676866cae"
+      },
+      {
+        "path": "runs/ablation/kaia_notes_removal_v1/nano_replication_v1/task_no_notes/pilot_task9_User9_seed0/prefix5000.json",
+        "sha256": "d9ec531c201ef78f396ca7aa8c761f91792dc419613c0ae9c78b3e757ed176f1"
+      }
+    ],
+    "paired_rows": [
+      {
+        "run_id": "pilot_task12_User2_seed0",
+        "taskid": 12,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task12_User5_seed0",
+        "taskid": 12,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task12_User9_seed0",
+        "taskid": 12,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task14_User14_seed0",
+        "taskid": 14,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task14_User22_seed0",
+        "taskid": 14,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task14_User3_seed0",
+        "taskid": 14,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task17_User10_seed0",
+        "taskid": 17,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task17_User16_seed0",
+        "taskid": 17,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task17_User17_seed0",
+        "taskid": 17,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task18_User10_seed0",
+        "taskid": 18,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task18_User19_seed0",
+        "taskid": 18,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task18_User22_seed0",
+        "taskid": 18,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task22_User14_seed0",
+        "taskid": 22,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task22_User15_seed0",
+        "taskid": 22,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task22_User18_seed0",
+        "taskid": 22,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task24_User12_seed0",
+        "taskid": 24,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task24_User13_seed0",
+        "taskid": 24,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task24_User17_seed0",
+        "taskid": 24,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task27_User13_seed0",
+        "taskid": 27,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task27_User14_seed0",
+        "taskid": 27,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task27_User2_seed0",
+        "taskid": 27,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task29_User10_seed0",
+        "taskid": 29,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task29_User13_seed0",
+        "taskid": 29,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task29_User18_seed0",
+        "taskid": 29,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task2_User2_seed0",
+        "taskid": 2,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task2_User6_seed0",
+        "taskid": 2,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task2_User7_seed0",
+        "taskid": 2,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task32_User11_seed0",
+        "taskid": 32,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task32_User13_seed0",
+        "taskid": 32,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task32_User18_seed0",
+        "taskid": 32,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task33_User12_seed0",
+        "taskid": 33,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task33_User13_seed0",
+        "taskid": 33,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task33_User7_seed0",
+        "taskid": 33,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task37_User14_seed0",
+        "taskid": 37,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task37_User20_seed0",
+        "taskid": 37,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task37_User8_seed0",
+        "taskid": 37,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task38_User10_seed0",
+        "taskid": 38,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task38_User12_seed0",
+        "taskid": 38,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task38_User19_seed0",
+        "taskid": 38,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task42_User11_seed0",
+        "taskid": 42,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task42_User18_seed0",
+        "taskid": 42,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task42_User1_seed0",
+        "taskid": 42,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task43_User10_seed0",
+        "taskid": 43,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task43_User11_seed0",
+        "taskid": 43,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task43_User18_seed0",
+        "taskid": 43,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task47_User12_seed0",
+        "taskid": 47,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task47_User16_seed0",
+        "taskid": 47,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task47_User17_seed0",
+        "taskid": 47,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task48_User10_seed0",
+        "taskid": 48,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task48_User12_seed0",
+        "taskid": 48,
+        "profile_no_notes": false,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task48_User13_seed0",
+        "taskid": 48,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task4_User19_seed0",
+        "taskid": 4,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task4_User21_seed0",
+        "taskid": 4,
+        "profile_no_notes": true,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task4_User9_seed0",
+        "taskid": 4,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task7_User10_seed0",
+        "taskid": 7,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task7_User18_seed0",
+        "taskid": 7,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task7_User19_seed0",
+        "taskid": 7,
+        "profile_no_notes": false,
+        "nobrief": false,
+        "task_no_notes": false,
+        "taskonly": false
+      },
+      {
+        "run_id": "pilot_task9_User18_seed0",
+        "taskid": 9,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": true,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task9_User8_seed0",
+        "taskid": 9,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      },
+      {
+        "run_id": "pilot_task9_User9_seed0",
+        "taskid": 9,
+        "profile_no_notes": true,
+        "nobrief": true,
+        "task_no_notes": false,
+        "taskonly": true
+      }
+    ]
+  },
+  "execution": {
+    "attempts": 240,
+    "successes": 240,
+    "errors": [],
+    "estimated_usd": 0.34312750000000003,
+    "input_tokens": 1529475,
+    "output_tokens": 29786,
+    "new_writer_calls": 0,
+    "external_api_calls_in_analysis": 0
+  }
+}

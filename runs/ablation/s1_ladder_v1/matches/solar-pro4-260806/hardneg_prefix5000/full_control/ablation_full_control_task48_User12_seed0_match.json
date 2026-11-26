@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured, and evidence-based educational plan for a 5-year-old, emphasizing developmental milestones, scientific frameworks (Piaget), and practical curriculum design. Candidate A is a pragmatic, detail-oriented marketing manager with an MBA who values in-depth analysis, case studies, and systematic planning. He has a 5-year-old son, invests generously in children's education, and prefers rational, well-organized content—aligning closely with the report's developmental focus, structured format, and educational investment priorities. Candidates B and C have different family structures (B's child is also 5 but B is an AI entrepreneur focused on tech/entrepreneurship content; C has a middle-school son and is less focused on early childhood education), making A the strongest match for this early-childhood developmental and educational planning document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29527,
+    "latency_sec": 2.47,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5882,
+    "output_tokens": 181,
+    "total_tokens": 6063,
+    "api_response_id": "8ef54e53-368a-4c8c-8460-71ff732d26a8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

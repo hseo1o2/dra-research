@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed six-month interdisciplinary art education plan specifically designed for an 8-year-old girl (who prefers painting, expressive dance, fine observation, and visual narrative) and a 5-year-old boy (who prefers building, sports, gross motor activities, and 3D structures). Candidate C (Liu Qiang) is the only profile whose children match these exact ages and interests: his daughter is 8 and enjoys painting and dancing, and his son is 5 and is interested in building toys and basketball. Additionally, the document integrates Western art movements with Jiangnan water town traditional culture, which aligns with Liu Qiang's upbringing in a traditional Jiangnan cultural environment and his current residence in Shanghai's Pudong New Area, where such cross-cultural educational approaches would be highly valued. The document's emphasis on structured planning, dual-track activities tailored to different developmental stages, and family integration projects also reflects Liu Qiang's pragmatic, detail-oriented personality and his focus on children's educational development.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9845,
+    "output_tokens": 213,
+    "total_tokens": 10058,
+    "api_response_id": "1deda596-ae30-4d04-a607-ebfb2d22f5cb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

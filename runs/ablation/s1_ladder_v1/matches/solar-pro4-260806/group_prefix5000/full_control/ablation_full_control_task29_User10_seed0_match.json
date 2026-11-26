@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task29_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User18",
+      "User13",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a business plan with market analysis, competitive positioning, and strategic opportunity framing—content that aligns with a marketing/business manager's professional interests. Candidate B (Liu Qiang, Marketing Department Manager with an MBA) matches this perspective: he saves market analysis reports, follows business management content, and makes data-driven decisions. The document's focus on CBD office worker demographics, pricing strategy, and brand positioning matrix reflects a marketing professional's analytical lens rather than a data analyst's technical focus (A) or a café owner's creative/artisanal orientation (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27391,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5505,
+    "output_tokens": 128,
+    "total_tokens": 5633,
+    "api_response_id": "06c010d1-55c0-45fb-b2cc-01da35cd14cc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

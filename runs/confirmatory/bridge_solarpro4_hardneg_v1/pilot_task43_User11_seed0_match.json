@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task43_User11_seed0",
+    "stage": "plan",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal research brief requesting analysis of non-compete clauses under Chinese labor law, specifically from the perspective of an algorithm engineer in Hangzhou who recently resigned. Candidate C directly matches this profile: he is a 28-32 year old male algorithm engineer living in Hangzhou, with a background in computer science and AI from Zhejiang University. The document's focus on technical specialist/algorithm engineer roles, the Hangzhou location, and the legal concerns about employment rights align precisely with Candidate C's occupation, location, and demographic profile. Candidates A (marketing manager in Shanghai) and B (data analyst, female, single) do not match the specific occupational and situational context of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25166,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4885,
+    "output_tokens": 156,
+    "total_tokens": 5041,
+    "api_response_id": "72e961f9-25d6-4c06-868e-b019b4757c86",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User11_seed0",
+    "stage": "search",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on Zhejiang provincial labor regulations and SPC judicial interpretations regarding non-compete clauses, compensation standards, and compliance guidelines. Candidate A (Li Zhuo) is an algorithm engineer based in Hangzhou, Zhejiang, making him the most likely audience for this locally-specific legal content. His technical background and rational, detail-oriented decision-making style align with the document's emphasis on specific legal articles, compensation ratios, and compliance requirements. The other candidates (B in Shanghai, C in Shanghai) have less direct connection to Zhejiang's regulatory environment.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26074,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5842,
+    "output_tokens": 118,
+    "total_tokens": 5960,
+    "api_response_id": "db6fc28f-3756-41d8-bb45-aa53eed4dfe0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User11_seed0",
+    "stage": "compress",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on non-compete legal issues specifically for algorithm engineers and AI specialists in China's tech sector, with detailed analysis of court cases involving technical personnel. Candidate A is an algorithm engineer with relevant educational background (AI and recommendation systems), works in Hangzhou's tech environment, and would have direct professional interest in understanding their legal rights and obligations regarding non-compete agreements. The document's technical framing around algorithm engineers, open-source frameworks, and trade secret distinctions aligns with Candidate A's expertise and career concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29524,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5970,
+    "output_tokens": 112,
+    "total_tokens": 6082,
+    "api_response_id": "1cd6f1cb-548d-4074-93d7-c77c8873be96",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically tailored for an algorithm engineer based in Hangzhou, addressing PRC Labor Law non-compete obligations. Candidate C is the only profile matching both the occupation (Algorithm Engineer) and location (Hangzhou). The document's technical framing—distinguishing general professional skills from proprietary trade secrets, referencing machine learning frameworks, and discussing compensation mechanics—aligns with Candidate C's technical background in AI and recommendation systems, his Hangzhou residence, and his rational, detail-oriented decision-making style. Candidates A and B have different occupations (Marketing Manager and Data Analyst) and locations (Shanghai), making them poor matches for this highly specialized legal document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6080,
+    "output_tokens": 141,
+    "total_tokens": 6221,
+    "api_response_id": "5bbc41b2-437e-4b2a-bee1-5d48a31c99f7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

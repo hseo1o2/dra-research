@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "plan",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User7",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly framed for a graduate student in Clinical Psychology in Beijing planning an overseas exchange, which directly matches Candidate C's profile (Wang Xue, 22-25, female, master's in Clinical Psychology at a Beijing university). The brief's emphasis on budget-consciousness, cost-effectiveness, credit transfer to a Chinese home institution, and detailed practical guidance for clinical psychology research and cross-cultural adaptation aligns with Candidate C's rational, practical consumption style and psychology-focused academic interests. Candidates A and B are in unrelated fields (computer science and new media/public opinion) and do not match the clinical psychology context or the specific regional/visa/scholarship framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24940,
+    "latency_sec": 8.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4739,
+    "output_tokens": 154,
+    "total_tokens": 4893,
+    "api_response_id": "3b986444-7299-4281-ad4e-22011edf21e6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "search",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User7",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on J-1 visa clinical practicum restrictions, psychology graduate exchange programs, and credit transfer rules—topics directly relevant to a clinical psychology graduate student planning international academic mobility. Candidate A is a clinical psychology master's student in Beijing with interest in exchange opportunities, making her the clear match. Candidates B (new media) and C (computer science undergrad) have no alignment with the clinical psychology and visa/credit transfer content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25474,
+    "latency_sec": 2.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5020,
+    "output_tokens": 100,
+    "total_tokens": 5120,
+    "api_response_id": "d451b1fc-9275-467c-bc65-12ca2e321ac6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "compress",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User1",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on visiting graduate student policies for clinical psychology programs, covering J-1 visa clinical restrictions, HIPAA compliance, NHS Honorary Contracts, HCPC registration, and BIG/Approbation requirements across the US, UK, Netherlands, and Germany. Candidate C is a graduate student in Clinical Psychology, making this content directly relevant to her field and potential interest in international visiting research opportunities. The document's emphasis on clinical practice restrictions, regulatory frameworks, and cross-country comparisons aligns with the priorities of someone in clinical psychology training who would need to understand these barriers. Candidates A (new media/public opinion) and B (computer science/AI) have no relevant connection to clinical psychology or the specific regulatory content covered.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27967,
+    "latency_sec": 8.44,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5492,
+    "output_tokens": 160,
+    "total_tokens": 5652,
+    "api_response_id": "a0d3e485-819a-43de-9648-276cb64ad8ea",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User7",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a specialized research guide for graduate students in Clinical Psychology pursuing exchange/visiting programs abroad, with detailed coverage of clinical practice restrictions, credit transfer, visa requirements, and funding options like CSC. Candidate A is a master's student in Clinical Psychology at a Beijing university, actively engaged in psychology learning and academic exchange, making her the direct target audience. Candidates B (new media/public opinion) and C (undergraduate computer science) lack the relevant academic background and program-level focus that the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 8.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5813,
+    "output_tokens": 123,
+    "total_tokens": 5936,
+    "api_response_id": "866a143c-d65b-48b6-a483-e87f9af01e00",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

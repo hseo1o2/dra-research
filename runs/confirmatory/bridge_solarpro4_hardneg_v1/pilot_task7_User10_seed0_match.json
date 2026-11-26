@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task7_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a structured, comprehensive business planning request covering market research, business plan frameworks, tech strategy, GTM, business model analysis, and operations/finance/risk. Candidate A (Liu Qiang) is a marketing department manager with an MBA, strong business management background, and a pragmatic, detail-oriented decision-making style—aligning closely with the document's emphasis on structured frameworks, market research design, and strategic planning. Candidate B is a data analyst focused on technical execution and personal skill development, while Candidate C is an investment manager focused on finance and personal investing; neither matches the entrepreneurial, multi-dimensional business strategy framing as well as Candidate A.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24375,
+    "latency_sec": 2.23,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4722,
+    "output_tokens": 144,
+    "total_tokens": 4866,
+    "api_response_id": "2d771bde-6488-4d68-a3b7-05715191f955",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task7_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document focuses on unit economics (LTV/CAC, churn, gross margins), pricing research methods (Van Westendorp, conjoint analysis), and technical architecture (RAG, LMS integration, FERPA compliance) for an AI EdTech startup targeting university students. Candidate A, a data analyst with a statistics background, is the best match because her professional expertise directly aligns with the quantitative and technical depth of the content. Her career goal of transitioning to product roles also fits the startup-oriented, product-market-fit framing. Candidate B (investment manager) would more likely focus on financial returns and market sizing rather than operational unit economics and pricing methodology, while Candidate C (marketing manager) would emphasize go-to-market strategy and customer acquisition rather than the technical architecture and pricing research methods detailed here.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25646,
+    "latency_sec": 2.13,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5098,
+    "output_tokens": 169,
+    "total_tokens": 5267,
+    "api_response_id": "a013dcfa-f6e1-4fc1-ac61-c63f69527903",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task7_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a highly technical, methodology-focused market research report on edtech AI startups, featuring detailed quantitative techniques (Van Westendorp PSM, Choice-Based Conjoint Analysis, MaxDiff, Hierarchical Bayes estimation) and structured research design. Candidate B, a data analyst with a Statistics background who uses Python, R, SQL, and Tableau daily and values data-driven decision-making, aligns most closely with this analytical framing and methodological depth. The report's emphasis on rigorous econometric survey techniques, feature prioritization, and willingness-to-pay measurement mirrors the analytical mindset and content preferences of a quantitatively trained professional who regularly engages with structured research and data modeling.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5607,
+    "output_tokens": 139,
+    "total_tokens": 5746,
+    "api_response_id": "b9947ce7-36b5-4b01-9e05-fc7348c6a5ac",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task7_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a strategic market research and product planning blueprint for an AI education platform targeting university students, emphasizing rigorous methodologies (Van Westendorp PSM, MaxDiff, conjoint analysis), data-driven decision-making, and detailed feature prioritization. Candidate A (Liu Lu) is a data analyst with a statistics background, strong analytical and research-oriented habits, and a rational, detail-focused decision-making style that aligns closely with the document's methodological depth and product-market fit framing. Candidates B and C are more oriented toward marketing management and investment/finance respectively, making them less directly aligned with the document's core focus on structured market research design and AI learning platform feature strategy.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.02,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5798,
+    "output_tokens": 145,
+    "total_tokens": 5943,
+    "api_response_id": "e56b4b22-6083-4d2c-935e-3946717757f2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

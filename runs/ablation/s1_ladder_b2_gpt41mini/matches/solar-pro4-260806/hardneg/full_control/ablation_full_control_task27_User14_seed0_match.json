@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task27_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored to Lin Nan, a freelance illustrator planning an indie music album, matching Candidate A's identity, age, occupation, and Shanghai residence. The report's emphasis on leveraging illustration skills for visual marketing, using Bilibili/Weibo/Instagram, and purchasing art-adjacent equipment aligns with Candidate A's creative workflow, social media habits, and rational consumption patterns. Candidate B (writer) and Candidate C (café owner) lack the specific music production focus and illustrator-driven promotional strategy central to the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28181,
+    "latency_sec": 1.8,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7612,
+    "output_tokens": 118,
+    "total_tokens": 7730,
+    "api_response_id": "6aa033d3-b13c-48d9-b96a-0f56798a64bc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

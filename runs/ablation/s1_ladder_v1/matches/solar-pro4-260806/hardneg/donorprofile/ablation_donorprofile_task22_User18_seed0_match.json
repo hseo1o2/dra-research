@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a personalized retirement security plan for a 30-year-old freelance illustrator in Shanghai with conservative-to-moderate risk appetite, focused on capital preservation, health protection, and eldercare for parents. Candidate A (Liu Qiang) best matches this profile: he is 30-35, male, lives in Shanghai (Pudong), has parents in Suzhou, and exhibits pragmatic, detail-oriented decision-making with a focus on quality and long-term planning. While his occupation differs (marketing manager vs. illustrator), the document's framing around family responsibilities, health/lifestyle priorities, and conservative financial planning aligns more closely with A's profile than B's investment-focused, single, frugal persona or C's female data analyst profile with different geographic and lifestyle patterns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5997,
+    "output_tokens": 169,
+    "total_tokens": 6166,
+    "api_response_id": "a47cc38b-fab7-4ef4-bd24-3ef2c356c107",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

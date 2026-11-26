@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task37_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, budget-conscious home renovation plan (15万元, 12-week timeline) for an 80㎡ Japandi-style apartment with integrated cat-friendly design (cat walkways, hidden litter box, scratch-resistant materials). Candidate A (Lin Nan) is a freelance illustrator living in a small Shanghai apartment with a single cat, values aesthetic design and quality materials, and exhibits rational consumption with budget planning—all aligning closely with the document's focus on a single-cat owner optimizing a compact urban space within a fixed budget. Candidate B owns multiple pets and runs a café, making the single-cat, residential focus less relevant. Candidate C is a copywriter with a newly adopted cat but lacks the strong design/illustration background and detailed material specification focus that permeates the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28046,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7777,
+    "output_tokens": 173,
+    "total_tokens": 7950,
+    "api_response_id": "bbf47ea5-19f9-401d-bbc0-f7985fb31123",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

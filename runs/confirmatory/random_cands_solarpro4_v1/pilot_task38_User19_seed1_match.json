@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed, practical home-buying planning brief focused on a family with a 6-year-old daughter, a ¥6 million budget, and specific needs around school districts, subway access, and pet-friendly amenities. Candidate A (Zhou Jun) matches this profile precisely: he is a married father with a six-year-old daughter, owns a large dog (Alaskan Malamute), prioritizes family education, and exhibits a pragmatic, detail-oriented decision-making style suited to comprehensive financial and logistical planning. Candidates B and C do not align—the former is a young student with no family or home-buying context, and the latter, while having a daughter and a dog, has adult children and no indication of primary-school enrollment concerns or a Beijing home purchase within this budget and timeframe.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24970,
+    "latency_sec": 2.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4853,
+    "output_tokens": 170,
+    "total_tokens": 5023,
+    "api_response_id": "8578d0c8-7d4e-4982-95b1-070b2d1ebae3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User19",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing's 2024-2025 housing and school enrollment policies (1911/630 policies, down payment ratios, provident fund loans), which are highly relevant to a family-oriented professional with school-age children navigating urban education and housing decisions. Candidate B (Zhou Jun, 35-40, married with a 6-year-old daughter, pragmatic consumer focused on family education and practical housing/financial decisions) aligns closely with this content's priorities. Candidates A (undergraduate student) and C (empty-nest technical director) lack the immediate family education and home-buying decision context that the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24619,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5947,
+    "output_tokens": 151,
+    "total_tokens": 6098,
+    "api_response_id": "38f3f33a-392a-456d-a39f-ff6060628df7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User19",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing school district policies (1911/630), multi-school zoning, and second-hand housing recommendations for 80-100 sqm homes under 6 million RMB—content highly relevant to a parent with a young child navigating education and housing decisions. Candidate B (Zhou Jun, 35-40, married with a 6-year-old daughter, supply chain manager) is the only profile with a school-age child and family-oriented housing/education concerns. Candidates A (undergraduate student) and C (adult children in Germany/university) have no dependent children in primary school age, making the document's focus on 小升初 pathways, 学区房, and admission priority tiers irrelevant to their life stage.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28709,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6166,
+    "output_tokens": 170,
+    "total_tokens": 6336,
+    "api_response_id": "29552b4a-4ecd-4420-b263-23f16cc46b0b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User19_seed1",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User22",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User19",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed second-hand home purchasing guide for Beijing with a ¥6M budget, specifically targeting families with a 6-year-old child entering primary school and a large dog. Candidate B (Zhou Jun) is a 35-40 year old supply chain manager with a six-year-old daughter and a three-year-old Alaskan Malamute, making him the only candidate whose family profile directly matches the document's core demographic. The document's emphasis on school district policies (Haidian vs. Chaoyang), subway commute efficiency, and pet-friendly green spaces aligns with B's priorities as a parent and pet owner focused on education, commute, and family amenities. Candidate A is 50-55 with adult children and lives in Suzhou, while Candidate C is a 19-21 year old undergraduate student with no children or pets—neither fits the document's target audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30711,
+    "latency_sec": 2.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6205,
+    "output_tokens": 195,
+    "total_tokens": 6400,
+    "api_response_id": "d2396c14-12f8-4ef5-9138-98266e73ac77",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

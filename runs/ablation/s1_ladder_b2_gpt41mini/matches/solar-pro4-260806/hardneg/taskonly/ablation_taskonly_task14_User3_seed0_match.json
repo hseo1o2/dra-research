@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is a beginner marathon training plan that emphasizes safety, injury prevention, budget-friendly nutrition (DIY electrolyte drinks, cheap carb sources), and a structured 12-week progression using the Galloway run/walk method. Candidate A (Zhou Kai) best matches this framing: he is a budget-conscious undergraduate who prioritizes cost-effectiveness, has limited exercise experience (occasional jogging, ping-pong), values practical and safe approaches, and would benefit from a plan that accommodates limited time and basic equipment. The document's emphasis on injury prevention, gradual progression, and affordable nutrition aligns with a cautious, frugal beginner runner rather than an experienced cyclist (Candidate B) or a tech-focused student with gym memberships and more athletic experience (Candidate C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30362,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6259,
+    "output_tokens": 162,
+    "total_tokens": 6421,
+    "api_response_id": "5e98467b-2067-483d-be98-50ec5ecd5a8e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

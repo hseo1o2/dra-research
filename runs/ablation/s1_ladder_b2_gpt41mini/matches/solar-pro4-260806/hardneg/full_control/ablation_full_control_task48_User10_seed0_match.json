@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "Candidate C is the best match because the document is a detailed, structured 6-month art education plan for an 8-year-old daughter and a 5-year-old son, which exactly matches Liu Qiang's family profile (daughter 8, son 5, with the same stated interests in painting/dancing and building toys/sports). The plan's emphasis on blending Western art movements with Jiangnan/Suzhou traditions aligns with Liu Qiang's cultural background from Suzhou and his pragmatic, planning-oriented personality. Additionally, the document's focus on family collaboration, educational investment, and interdisciplinary learning reflects Liu Qiang's role as a hands-on father who values quality education and family bonding, consistent with his profile as a marketing manager in a foreign enterprise who combines Eastern and Western thinking.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.57,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6059,
+    "output_tokens": 168,
+    "total_tokens": 6227,
+    "api_response_id": "e48cb0f7-2b3f-41b3-9969-6cf29ccb179d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

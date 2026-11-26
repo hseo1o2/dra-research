@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task12_User9_seed1",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "Candidate A matches the document's framing precisely: a 22-25 year old female in product operations with an advertising/new media background and psychology minor, seeking emotional regulation and self-awareness resources. Her morning routine (7-9 AM for reading, meditation, exercise) aligns with the brief's integration request, and her creative, outgoing personality with low stress tolerance explains the focus on emotional management. The document's emphasis on interpersonal relationships and decision-making also fits her collaborative, advice-seeking decision style.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23228,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4552,
+    "output_tokens": 113,
+    "total_tokens": 4665,
+    "api_response_id": "6fa62c21-0db2-494f-96bb-91dff77c946b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User9_seed1",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document focuses on psychology podcasts, emotional regulation, and CBT frameworks, which aligns with Candidate A's minor in Psychology and interest in mental health content. Candidate A's recent shift from short videos to podcasts and long-video platforms matches the document's podcast-centric sources, and her low stress tolerance with need for emotional support makes emotional regulation content highly relevant. Candidate B's engineering background and technical content preferences, and Candidate C's art-focused interests, are less aligned with the psychology and emotional wellness framing of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24345,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5377,
+    "output_tokens": 114,
+    "total_tokens": 5491,
+    "api_response_id": "3e9725cf-f325-4af2-a0be-a1165a5134d3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User9_seed1",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User14",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly targets a 22–25-year-old female Product Operations professional with a Psychology minor and Advertising/New Media background, which directly matches Candidate A's profile. The content framing emphasizes evidence-based psychology resources (CBT/ACT, emotional regulation, self-awareness) applied to product lifecycle management and high-pressure operational environments, aligning with Candidate A's work context and interest in mental health content. Candidates B and C differ significantly in age, gender, occupation, and educational background, making them poor matches for this highly specific persona-driven curation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27835,
+    "latency_sec": 1.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5764,
+    "output_tokens": 121,
+    "total_tokens": 5885,
+    "api_response_id": "8b804a81-a8fd-47a3-a805-8bf50587cd07",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User9_seed1",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User9",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly targets a Product Operations professional with an advertising/new media communication background and a psychology minor, which directly matches Candidate B's profile. The emphasis on a 7:00 AM–9:00 AM morning routine, emotional management, and evidence-based psychological frameworks aligns with B's morning time preference and interest in mental health content. The operational mindset and systematic approach to self-improvement also fit B's rational consumption and structured planning habits.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29837,
+    "latency_sec": 1.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5802,
+    "output_tokens": 102,
+    "total_tokens": 5904,
+    "api_response_id": "b417f9db-35df-4523-8e04-90d879ed7f4b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task29_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User19",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a detailed business plan for a health-focused fast-casual restaurant in Shanghai CBD, targeting 25-30-year-old fitness enthusiasts and office white-collar workers who value data-driven nutrition, efficient delivery, and cost-effective meals. Candidate C (Liu Lu) is a 25-30-year-old female data analyst living in Shanghai, who exercises regularly, focuses on healthy eating with low-calorie/high-protein meals, uses food delivery services, and has a rational, data-driven decision-making style—all of which align closely with the target customer profile and the document's emphasis on quantified nutrition, efficiency, and modern urban lifestyle. Candidates A and B are older, have different geographic bases (Pudong/Suzhou background and Chengdu), and their professional focuses (marketing management and supply chain) do not match the document's core audience and content framing as precisely as Candidate C does.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30637,
+    "latency_sec": 2.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8669,
+    "output_tokens": 193,
+    "total_tokens": 8862,
+    "api_response_id": "a164542c-dd71-4082-8498-165dfb1e9a9e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

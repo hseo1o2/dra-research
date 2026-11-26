@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task47_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive, evidence-based children's exercise and lifestyle planning guide citing WHO, ACSM, AAP, and HHS guidelines, with detailed weekly schedules for ages 6-12 and 13-17. Candidate B (Liu Qiang) is the best match: he is a marketing manager in a foreign enterprise with an MBA, married with two children aged 8 and 5, and his profile shows a strong orientation toward structured planning, evidence-based decision-making, and investment in children's development (extracurricular classes, educational resources). The document's professional framing, emphasis on multi-sport participation, injury prevention, and structured weekly planning aligns with a parent who values systematic, science-backed approaches to child development. Candidate A's son is in middle school (13-15), which only partially overlaps with the 13-17 plan, and his profile emphasizes personal health/exercise rather than child-focused planning. Candidate C's children are older (high school and college), making the 6-12 and 13-17 plans less relevant, and her exercise focus is on square dancing and personal wellness rather than structured youth athletic development.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 2.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7857,
+    "output_tokens": 258,
+    "total_tokens": 8115,
+    "api_response_id": "df6b8ef2-560a-4203-8f1a-1c13f2ab152b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

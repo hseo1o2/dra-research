@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing second-hand home purchase guide targeting a two-child family with children aged 8 and 5, focusing on school district policies (Haidian vs. Chaoyang), budget allocation under 600万, and transaction processes. Candidate A (Liu Qiang) matches this profile precisely: he is a 30-35 year old male with a wife who is a primary school teacher, two children aged 8 and 5, and is described as pragmatic and detail-oriented—traits reflected in the guide's systematic financial planning and policy analysis. Although Candidate A currently lives in Shanghai, the document's focus on educational priorities, family-oriented decision-making, and thorough cost-benefit analysis aligns with his profile. Candidate B has only one child and lives in Haidian already, while Candidate C has one child and lives in Chengdu, making them less aligned with the document's specific two-child Beijing school district focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29421,
+    "latency_sec": 2.35,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7907,
+    "output_tokens": 203,
+    "total_tokens": 8110,
+    "api_response_id": "140efa77-445d-4398-b789-15a7319f6515",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

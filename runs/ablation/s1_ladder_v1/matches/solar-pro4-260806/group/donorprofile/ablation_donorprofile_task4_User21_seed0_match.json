@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User9",
+      "User19",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User9",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User9",
+    "correct": false,
+    "reasoning": "The document explicitly targets '在职专业人士' at the '起步与上升期' stage, specifically naming '互联网产品运营及数字传播从业人员' with 1-3 years of experience, and provides a career path map starting from this exact phase. Candidate B (Zhao Li) matches this profile precisely: she is 22-25 years old, works as a Product Operations professional at an internet company, has a background in Advertising/New Media with a Psychology minor (aligning with '用户行为分析'), and the document's advice to avoid EMBA at this stage and pursue online certificates or MSBA directly addresses her career stage. Candidate A is too senior (entrepreneur, 40-45) for the primary target, and Candidate C is in a different industry (supply chain) with a different career stage.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29240,
+    "latency_sec": 2.65,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8600,
+    "output_tokens": 191,
+    "total_tokens": 8791,
+    "api_response_id": "17c6fe28-329f-4600-b7ec-74de2207308c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

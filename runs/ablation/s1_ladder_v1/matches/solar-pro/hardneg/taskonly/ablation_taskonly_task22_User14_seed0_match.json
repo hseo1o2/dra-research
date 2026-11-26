@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document focuses on comprehensive retirement planning, risk management, and dynamic asset allocation tailored for individuals with irregular income (freelancers/self-employed). Candidate B, a café owner in Shanghai, aligns most closely with this profile. Her role as a business owner involves income volatility, necessitating structured financial planning for long-term stability. The document's emphasis on 'three-tank cash flow isolation' and 'liquidity tools' directly addresses her need to balance business expenses, personal savings, and family responsibilities (e.g., supporting her child and elderly parents). Additionally, her interest in sustainability and local culture mirrors the document's integration of social security systems (e.g., Shanghai-specific insurance schemes) and community-focused solutions (e.g., CCRC partnerships). Candidates A and C, while creative professionals, lack the entrepreneurial and financial management demands central to the document's framing.",
+    "model": "solar-pro",
+    "prompt_chars": 31046,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10212,
+    "output_tokens": 197,
+    "total_tokens": 10409,
+    "api_response_id": "25474ec1-cc95-4e85-bf66-e3c070508e9b",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

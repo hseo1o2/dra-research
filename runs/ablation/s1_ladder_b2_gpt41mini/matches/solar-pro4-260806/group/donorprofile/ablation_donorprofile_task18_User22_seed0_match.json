@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task18_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": false,
+    "reasoning": "The document is explicitly titled \"Comprehensive Travel Plan for Zhou Jun's Business Trip to Berlin,\" directly matching Candidate C's name. The content framing aligns with Candidate C's profile as a Supply Chain Manager: the itinerary emphasizes supply chain technology meetings, logistics-relevant venues (EUREF-Campus, BMW Motorrad Plant, DRIVE Volkswagen Forum), and cost-effective budget planning within ¥30,000 RMB. The travel style—self-planned, balancing business with cultural/leisure activities, and focusing on efficiency and cost-effectiveness—matches Candidate C's preferences. Candidate A (Liu Qiang, Marketing Manager in Shanghai) and Candidate B (Ma Jianping, Technical Director in Manufacturing, son in automotive research in Germany) do not match the named traveler or the supply chain-focused business priorities reflected in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31271,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6506,
+    "output_tokens": 184,
+    "total_tokens": 6690,
+    "api_response_id": "88e76cfc-5ccd-4739-a31e-ee2622e4d1f3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

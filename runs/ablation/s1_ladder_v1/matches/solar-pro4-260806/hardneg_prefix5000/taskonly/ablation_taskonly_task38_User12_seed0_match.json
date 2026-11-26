@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, data-driven Beijing housing guide targeting a 600万 budget, 5-person three-generation family with a 5-year-old child, prioritizing education districts (Haidian vs. Chaoyang), metro-adjacent second-hand homes (80–100㎡), and precise financial/tax/loan calculations. Candidate A matches this profile almost exactly: a 30–35-year-old male in Beijing, married with a 5-year-old daughter, living with parents, already a homeowner with a mortgage, financially sophisticated, and focused on balancing education, living quality, and rational cost planning. The report's framing—technical policy parsing, loan/fee breakdowns, school-district risk assessment, and emphasis on family living space—aligns with A's analytical, data-oriented decision-making style and his specific life stage and location. Candidates B and C are based in Shanghai/Suzhou, have different family structures and ages, and lack the Beijing-specific, budget-constrained, school-district-driven home-buying context that dominates the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29329,
+    "latency_sec": 2.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8075,
+    "output_tokens": 228,
+    "total_tokens": 8303,
+    "api_response_id": "ddef961f-785c-42ef-9033-7746d20a1ad8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

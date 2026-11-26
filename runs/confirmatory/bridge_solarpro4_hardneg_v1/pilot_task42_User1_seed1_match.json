@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "plan",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User22",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a detailed legal compliance research brief focused on GDPR, CCPA/CPRA, and PIPL, with emphasis on regulatory frameworks, consent mechanisms, and official guidance—priorities that align with a law student's training and interests. Candidate A (Tang Jing) is an undergraduate law student in Beijing with a strong focus on legal research, case analysis, and regulatory topics, making her the most likely audience for this compliance-oriented, legally detailed document. Candidates B and C are engineering/manufacturing and computer science profiles whose content preferences center on technical and manufacturing topics rather than multi-jurisdiction privacy law compliance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25636,
+    "latency_sec": 2.46,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4979,
+    "output_tokens": 135,
+    "total_tokens": 5114,
+    "api_response_id": "340f6b68-b70c-4234-b0cf-dec71bad0517",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "search",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document focuses on China's PIPL, CAC regulations, and EU AI Act compliance, emphasizing legal consent requirements, incident reporting timelines, and regulatory frameworks. Candidate A (Tang Jing), an undergraduate law student in Beijing with a focus on civil/criminal law, legal research habits, and interest in judicial reforms and regulatory analysis, aligns directly with this legal-regulatory content. Candidates B and C are technology/engineering-focused and would more likely engage with the technical implementation or operational aspects rather than the compliance-legal framing presented.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26652,
+    "latency_sec": 1.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5179,
+    "output_tokens": 115,
+    "total_tokens": 5294,
+    "api_response_id": "c4557a26-6f03-4d12-972d-077e03b5b7dc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "compress",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User4",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a research report focused on privacy regulations (PIPL, GDPR, CCPA/CPRA), automated decision-making, and data compliance, with detailed legal citations and regulatory analysis. Candidate B is an undergraduate law student with a minor in psychology, actively studying legal topics, participating in debate and mock court activities, and collecting legal articles and case analyses. This profile aligns closely with the document's legal/regulatory focus, citation-heavy structure, and analytical framing. Candidates A (manufacturing technical director) and C (computer science student focused on AI/programming) would be more interested in technical implementation or engineering aspects rather than the legal compliance and regulatory analysis presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29145,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6909,
+    "output_tokens": 148,
+    "total_tokens": 7057,
+    "api_response_id": "5bc60db7-c563-469f-a814-777b2aaae95f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document is a technical compliance strategy report focused on AI agent data pipelines, privacy frameworks (GDPR, CCPA/CPRA, PIPL), and implementation details like vector DBs, prompt stripping, and NER modules. Candidate A, a computer science undergraduate focused on AI, deep learning, and NLP, is the most likely audience—his technical background aligns with the report's emphasis on data processing flows, SDK tracking, and machine unlearning. Candidates B (law student) and C (manufacturing technical director) would find the content either too implementation-heavy or outside their core interests, respectively.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31147,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6176,
+    "output_tokens": 131,
+    "total_tokens": 6307,
+    "api_response_id": "b811b6b3-98f3-4008-919c-13ed244f773c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

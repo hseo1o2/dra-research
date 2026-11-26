@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, multi-generational family beach vacation plan that specifically tailors activities to an 8-year-old girl who loves arts and crafts and a 5-year-old boy who enjoys building blocks and splash pools. Candidate A (Liu Qiang) is the only profile whose children match these exact ages and interests (daughter 8, loves painting; son 5, interested in building toys). The document's emphasis on high-end resort infrastructure, step-free accessibility for elderly family members, private pool villas, and a structured 7-day itinerary reflects a pragmatic, detail-oriented planner who values quality and family comfort—traits consistent with Liu Qiang's profile as a marketing manager who plans family trips twice a year, prefers self-guided tours with detailed itineraries, and invests in high-quality family experiences. The other candidates (B and C) have different family structures (teenage son, adult children) and do not align with the specific child-focused activity framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6327,
+    "output_tokens": 215,
+    "total_tokens": 6542,
+    "api_response_id": "badbd8f0-4fa9-4b7a-8fbe-7ae611069c9c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

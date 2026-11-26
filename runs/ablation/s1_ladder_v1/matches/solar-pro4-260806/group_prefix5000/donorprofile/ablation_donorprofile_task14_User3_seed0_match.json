@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User14",
+      "User3",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User22",
+      "User3"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured 12-week marathon training plan emphasizing injury prevention, scientific principles (10% rule, Galloway method), and practical execution for beginners with work/life balance. Candidate B (Ma Jianping, 50-55, Technical Director) best matches this profile: he is a pragmatic, detail-oriented professional who already runs 3x/week, values physical strength and endurance, prefers rational and science-backed approaches, and has the discipline and life structure (early routine, family responsibilities, weekend park walks) to follow a structured 5-day/week plan. The document's emphasis on safety, gradual progression, injury prevention (shin splints, runner's knee, ITBS), and balancing training with work/family aligns with a mature, health-conscious runner like B, rather than a young student (C) or a creative freelancer focused on yoga/Pilates and stress relief (A).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27450,
+    "latency_sec": 3.03,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8110,
+    "output_tokens": 207,
+    "total_tokens": 8317,
+    "api_response_id": "18eff6e7-7ae6-42ae-a4ed-01f906a6861a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

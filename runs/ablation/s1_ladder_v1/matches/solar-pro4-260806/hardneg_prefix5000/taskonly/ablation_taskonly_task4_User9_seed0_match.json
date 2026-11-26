@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task4_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User6",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a comprehensive guide to graduate and professional education (MBA, EMBA, MSBA) tailored for working professionals in high-growth tech hubs like Beijing, with detailed coverage of technical credentials (SQL, Python, AWS, data analytics) and career ROI. Candidate A is a 28-32 year old Algorithm Engineer with a strong technical background (Computer Science/AI), working in Hangzhou's internet company environment, who actively engages with technical content, values rational cost-effective decisions, and is at the typical career stage (early-to-mid career) for considering MBA/MSBA programs. The document's emphasis on bridging non-STEM backgrounds, technical data analytics pathways, and employer recognition in China's technology sector directly aligns with Candidate A's profile as a technical professional evaluating educational advancement options. Candidates B (undergraduate environmental student) and C (product operations with advertising background) have less alignment with the document's technical depth and career-stage focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26821,
+    "latency_sec": 3.38,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5256,
+    "output_tokens": 204,
+    "total_tokens": 5460,
+    "api_response_id": "2a7fb75d-1b51-4637-8eef-9927da1d20cd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

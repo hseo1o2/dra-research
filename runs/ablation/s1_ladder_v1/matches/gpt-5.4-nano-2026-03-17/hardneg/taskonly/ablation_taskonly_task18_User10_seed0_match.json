@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The excerpt is framed as a one-week business-and-leisure trip with detailed budgeting, executive dining, and meeting-focused logistics (co-working spaces, central Mitte hotels, transit passes), matching a mid-career business traveler managing client meetings. The emphasis on planning, quality/cost tradeoffs, and interest in photography/autumn landscapes aligns best with the marketing manager persona (B) rather than a technical director (A) or state-owned enterprise manager with a stronger photography hobby focus (C).",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 31377,
+    "latency_sec": 1.3,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6375,
+    "output_tokens": 121,
+    "total_tokens": 6496,
+    "api_response_id": "chatcmpl-Ef4RexUnaIB7pHYlidahXfW7gupbh",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg"
+  }
+]

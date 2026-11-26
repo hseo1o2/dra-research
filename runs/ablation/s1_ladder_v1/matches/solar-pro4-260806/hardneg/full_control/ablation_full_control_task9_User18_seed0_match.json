@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task9_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a career transition guide from Data Analyst to AI Product Manager, explicitly referencing a Statistics degree from Shanghai University of Finance and Economics (SUFE), PMP certification, and skills in Python, SQL, and Tableau—all of which directly match Candidate C's profile as a Data Analyst with a Statistics background from SUFE pursuing certifications and aiming to transition into product roles. The technical depth (RAG, LLM evals, token economics) aligns with Candidate C's data-focused, analytical mindset and career development goals, whereas Candidates A and B have unrelated occupations (marketing manager, investment manager) and different educational backgrounds.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5764,
+    "output_tokens": 134,
+    "total_tokens": 5898,
+    "api_response_id": "cb729b56-836a-46cc-bcbb-b5aaf6391c0e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

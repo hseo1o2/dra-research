@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report specifically tailored for a \"Marketing Manager at a foreign enterprise in Shanghai\" facing non-compete obligations upon resignation. Candidate C (Liu Qiang) matches this profile exactly: he is a 30-35 year old Marketing Department Manager at a foreign enterprise, living in Shanghai's Pudong New Area, with an MBA from Shanghai Jiao Tong University. The report's focus on non-compete legal validity, compensation standards, and practical response strategies aligns with the professional concerns of a mid-level foreign enterprise manager navigating career transitions, which is Candidate C's exact occupational situation. Candidates A and B are in different industries (state-owned enterprise management and manufacturing technical director) and locations (Harbin and Suzhou), making them poor matches for this Shanghai foreign enterprise-specific legal guidance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 1.97,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8320,
+    "output_tokens": 179,
+    "total_tokens": 8499,
+    "api_response_id": "d33f606c-b533-4bd4-ac76-e0d6cc915195",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

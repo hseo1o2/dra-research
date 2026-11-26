@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task24_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a highly practical, risk-focused insurance guide tailored to a specific coastal location (Xiamen), a defined budget (¥3,000–¥5,000), and a household with significant indoor assets (~¥300,000) and dependents/pets. Candidate C (Guo Yuan) best matches this profile: she is a 30–35-year-old female café owner in Shanghai with a 5-year-old child, multiple pets, and a background in business/design that aligns with the document's structured, service-oriented, and risk-management framing. Her life stage (homeowner/renter with family and pets, budget-conscious but quality-seeking) and practical decision-making style fit the guide's emphasis on comprehensive coverage, claims efficiency, and value-added services. Candidates A and B are younger, single, creative professionals in Shanghai with no indication of coastal property ownership, high-value household assets, or family/pet insurance needs, making them a poor fit for this document's specific context and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28387,
+    "latency_sec": 2.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8429,
+    "output_tokens": 224,
+    "total_tokens": 8653,
+    "api_response_id": "cf5500d7-d576-41ac-bf16-783b7dad9a97",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

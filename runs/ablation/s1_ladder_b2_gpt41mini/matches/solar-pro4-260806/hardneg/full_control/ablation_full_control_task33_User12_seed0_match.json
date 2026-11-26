@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task33_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, product-specific research report focused on smart pet essentials for a British Shorthair cat named \"Doudou,\" with emphasis on premium pricing, smart features, material safety, and breed-specific suitability. Candidate A is the only profile that owns a blue British Shorthair named Doudou, matching the pet's name and breed exactly. A's profile also aligns with the report's framing: he is a tech-savvy entrepreneur who values high-end smart devices, cost-effectiveness, and quality-of-life improvements for his family, and he occasionally purchases specialized pet care products. Candidates B and C do not own a cat (B is considering adoption, C has a Labrador), and neither profile references the specific pet name or breed focus that dominates the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31925,
+    "latency_sec": 1.65,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6463,
+    "output_tokens": 177,
+    "total_tokens": 6640,
+    "api_response_id": "26c8ba10-4d65-4264-b095-d55f5422e7a2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

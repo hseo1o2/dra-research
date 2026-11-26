@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task24_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a highly practical, budget-conscious insurance guide tailored to a coastal homeowner with specific property values (¥300k indoor assets, ¥3k–5k annual premium) and disaster-risk concerns (typhoons, floods, earthquakes). Candidate C (Guo Yuan, café owner, 30–35, divorced single mother, Shanghai-based, with pets and a focus on practical services, budgeting, and risk-aware consumption) best matches this framing: she is an adult property owner likely to prioritize real-world coverage, service quality, and cost-effectiveness, and her profile reflects the responsible, detail-oriented, service-reliant decision-making style the guide addresses. Candidates A and B are younger, single, creative professionals in Shanghai with no indication of coastal homeownership, high-value property, or the specific insurance-budget and disaster-risk context that drives the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28046,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8229,
+    "output_tokens": 187,
+    "total_tokens": 8416,
+    "api_response_id": "8650a26b-56eb-40b6-bd01-65b6faf2c317",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

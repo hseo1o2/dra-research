@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis focused on non-compete enforceability for marketing managers/directors under PRC law, directly addressing the professional concerns of a marketing department manager in a foreign enterprise. Candidate C (Liu Qiang) matches this profile precisely: he is a Marketing Department Manager in a foreign enterprise, based in Shanghai (a key commercial jurisdiction mentioned in the report), and his content preferences include business management articles and market analysis. The report's tactical framing around protecting employment rights and compensation obligations aligns with C's pragmatic, detail-oriented decision-making style and focus on career development. Candidates A and B are in manufacturing/technical roles with no marketing relevance to the document's specific subject scope analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6039,
+    "output_tokens": 156,
+    "total_tokens": 6195,
+    "api_response_id": "79cb6791-17d2-4880-8dc1-2a0ccf552b72",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

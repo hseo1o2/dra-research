@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task2_User7_seed0",
+    "stage": "plan",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User20",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The research planning brief explicitly identifies the user as a graduate student in Beijing specializing in new media technology and public opinion research with a journalism/communication background and Python proficiency. Candidate A (Xu Yang) matches this profile exactly: a Beijing-based graduate student in new media and public opinion with a journalism/communication degree and Python data analysis skills. The brief's focus on academic exchange programs, curriculum analysis, and research skill development aligns with Candidate A's academic orientation, content preferences (saving communication studies research articles), and rational, data-driven decision-making style. Candidates B and C are clearly mismatched—B is an advertising copywriter in Shanghai, and C is a working data analyst in Shanghai—neither of whom fits the graduate student identity or the academic exchange planning context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24414,
+    "latency_sec": 2.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4719,
+    "output_tokens": 165,
+    "total_tokens": 4884,
+    "api_response_id": "1b82c5ae-9956-4bdc-a318-288cd43d5e3b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User7_seed0",
+    "stage": "search",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User7",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document focuses on visiting student/scholar programs at top universities (Annenberg, Columbia, Oxford, UvA, NTU) in fields like computational social science, journalism, and communication—aligning directly with Candidate B's identity as a graduate student in new media and public opinion research. Candidate B's academic focus, use of data analysis tools (Python), and interest in communication studies make them the most likely audience for this type of program information, whereas Candidates A and C have creative/industry profiles less connected to academic exchange programs in these specific domains.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26106,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5179,
+    "output_tokens": 125,
+    "total_tokens": 5304,
+    "api_response_id": "c0bd065f-7d21-4255-8877-0081da9a81ff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User7_seed0",
+    "stage": "compress",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User7"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document is a research-oriented guide focused on visiting graduate student pathways, computational social science, and media analytics at top U.S. universities, with detailed attention to tuition, J-1 visa requirements, and academic labs. Candidate C is a graduate student specializing in new media and public opinion research, with a background in Journalism and Communication, and actively follows academic resources and communication studies trends—aligning closely with the document's scholarly framing, topic focus, and research-oriented priorities. Candidates A (creative copywriter) and B (data analyst focused on career advancement) lack the academic research context and specific interest in visiting scholar programs that the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28599,
+    "latency_sec": 20.45,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5765,
+    "output_tokens": 142,
+    "total_tokens": 5907,
+    "api_response_id": "942b32bc-5832-4f0e-a701-de4cd977fd39",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User7_seed0",
+    "stage": "write",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User20",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document is explicitly framed for a \"graduate student based in Beijing specializing in New Media Technology and Public Opinion Research\" with a \"foundational background in Journalism and Communication alongside technical proficiency in Python data analysis.\" Candidate A matches this identity precisely: a Beijing-based graduate student in new media and public opinion with a Journalism/Communication background and Python proficiency. The document's focus on academic program selection, credit transfer, research infrastructure, and strategic career alignment aligns with Candidate A's academic orientation, rational decision-making style, and content preferences (saving articles on social issues and communication research trends). Candidates B and C are a copywriter and a working data analyst respectively, neither of whom matches the target academic profile or the document's purpose of guiding overseas exchange/visiting program selection for graduate study.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30601,
+    "latency_sec": 8.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6099,
+    "output_tokens": 176,
+    "total_tokens": 6275,
+    "api_response_id": "bee1a619-fbe0-478c-847b-712347cc2cd4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is a highly structured, safety-first 12-week marathon training plan for beginners, emphasizing injury prevention, cost-effective training (no gym required), and pragmatic scheduling around work/family. Candidate A (Zhou Kai) best matches this framing: he is a pragmatic, budget-conscious undergraduate with a regular routine, modest exercise background (occasional jogging, ping-pong), and a preference for self-guided, low-cost, health-focused activities. The report's emphasis on gradual progression, injury avoidance, and fitting training into a busy life aligns with his cautious, cost-effective decision-making style and beginner-level fitness goals. Candidates B and C are more advanced/specialized (graduate research, AI/CS focus) and have more established exercise habits (cycling, basketball, yoga), making them less aligned with a beginner-targeted, safety-first marathon plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27362,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8059,
+    "output_tokens": 182,
+    "total_tokens": 8241,
+    "api_response_id": "39741a72-a707-4cd9-a8f0-8716c09e64fb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

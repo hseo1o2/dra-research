@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": false,
+    "reasoning": "The document is a highly practical, budget-constrained (600万元) second-hand home buying guide for Beijing, emphasizing rational financial planning, cost-effectiveness, school district policies, and pet-friendly living considerations. Candidate A (Zhang Jianguo) best matches this profile: he is a middle-aged, rational consumer with a stable family (wife, middle-school son, and a pet dog), values practical cost-effectiveness, plans budgets carefully, and prioritizes education and living amenities. The guide's focus on detailed fee breakdowns, loan combinations, and pet-friendly indicators aligns with his pragmatic, family-oriented decision-making style. Candidates B and C are based in Shanghai/Suzhou and have different life stages or priorities that do not align with the Beijing-specific, budget-sensitive, self-use home buying scenario presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8608,
+    "output_tokens": 175,
+    "total_tokens": 8783,
+    "api_response_id": "f6ff2d4d-7f46-4e6d-92d2-754b629fbc94",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

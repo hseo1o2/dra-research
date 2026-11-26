@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a detailed legal compliance report focused on data protection laws (PIPL, GDPR, CCPA) and regulatory frameworks for AI applications, which aligns closely with Candidate A's background as a law student with strong interest in legal systems, regulatory analysis, and in-depth legal/political content. The report's emphasis on legal obligations, consent requirements, cross-border data transfer mechanisms, and compliance audit roadmaps reflects the analytical and detail-oriented approach typical of a law student researching regulatory frameworks. Candidate A's profile shows she actively collects legal articles, participates in debate teams, and has interest in both Chinese and Western legal systems - matching the document's multi-jurisdictional analysis. Candidates B and C are technology/engineering focused and would be less likely to produce or consume such a legally-oriented compliance document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31147,
+    "latency_sec": 2.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6017,
+    "output_tokens": 173,
+    "total_tokens": 6190,
+    "api_response_id": "335db59f-ef0f-4e54-9b2a-2c205384cf87",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

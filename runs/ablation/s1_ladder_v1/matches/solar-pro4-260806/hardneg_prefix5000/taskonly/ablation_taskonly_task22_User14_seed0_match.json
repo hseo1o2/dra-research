@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is a comprehensive 30-year retirement planning guide tailored for Shanghai-based flexible workers/freelancers, featuring detailed cash flow management strategies like the 'three-bucket' system and policy-specific insurance configurations. Candidate A (Lin Nan, freelance illustrator in Shanghai) directly matches this target audience: he is a freelancer in Shanghai who would need the flexible employment insurance guidance, has the financial capacity for the described commercial insurance products, and the document's focus on long-term planning aligns with his life stage of building stability while maintaining creative independence.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28046,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7793,
+    "output_tokens": 121,
+    "total_tokens": 7914,
+    "api_response_id": "53092a93-aa43-4f85-906b-716c5e7a79fa",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

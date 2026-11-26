@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task48_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed, interdisciplinary art curriculum for a 5-year-old that heavily features Shanghai-specific cultural references (Shikumen architecture, Suzhou Creek, plane trees), eco-friendly/reclaimed café materials (coffee grounds, burlap sacks, coffee sleeves), and Bossa Nova/Jazz music—all of which directly align with Candidate A's profile as a Shanghai-based café owner with a design background, a 5-year-old child, strong sustainability values, and a documented appreciation for Bossa Nova and art. Candidates B and C have different family structures (B has a daughter but no café/eco-art connection; C has a 5-year-old son but a marketing/management focus and no alignment with the café-centric, sustainability-driven, Shanghai-localized art plan), making A the clear best match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32175,
+    "latency_sec": 2.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6345,
+    "output_tokens": 174,
+    "total_tokens": 6519,
+    "api_response_id": "3cec3a85-7184-4677-8a68-381b2d748967",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "Candidate C (Lin Nan) is the best match because the document explicitly describes a 28-32 year old freelance illustrator living in Shanghai with zero running experience, yoga/Pilates practice, evening creative work hours, and a 12-week marathon goal—all of which align precisely with Lin Nan's profile. Candidate A is a copywriter with different exercise habits (weekly running, morning cycling) and a different age range, while Candidate B is a café owner and single mother with a different occupation, exercise routine (yoga/walking only), and lifestyle context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24270,
+    "latency_sec": 2.03,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4731,
+    "output_tokens": 129,
+    "total_tokens": 4860,
+    "api_response_id": "66016da4-64ed-4ebb-b41a-892ef69bc3f0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User20",
+    "correct": false,
+    "reasoning": "The document focuses on marathon training with the Galloway run/walk method, including specific run/walk ratios, pace charts, and a 12-week beginner training plan. Candidate B (Xu Ke) is the best match because he is described as a runner who runs once a week, has purchased running shoes and a fitness tracker, and has exercise goals focused on improving endurance and physical fitness—aligning directly with marathon training interests. His profile as a creative professional who values self-improvement and structured planning also fits the detailed, methodical nature of the training content. Candidate A focuses on yoga, Pilates, and light exercise for relaxation rather than endurance running, while Candidate C's exercise profile centers on yoga, walking, and light cycling without any running or marathon-related interests.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25519,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5081,
+    "output_tokens": 168,
+    "total_tokens": 5249,
+    "api_response_id": "c742788d-4757-4dec-9bfb-23961551ba15",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User20",
+    "correct": false,
+    "reasoning": "The document is a highly structured, safety-conscious beginner marathon plan that emphasizes injury prevention, time caps, and a balanced weekly schedule integrating yoga and Pilates. Candidate A matches this framing best: they are a beginner-level exerciser who runs once a week, practices yoga at home, has purchased running shoes and a fitness tracker, and views exercise primarily as stress relief and health maintenance. Their urban Shanghai lifestyle, early-to-bed routine, and preference for low-impact, sustainable fitness align with the plan's cautious progression and cross-training focus. Candidates B and C are more advanced or differently oriented (B already does Pilates/yoga regularly and is an illustrator; C is a café owner focused on wellness and business), making A the strongest fit for a first-time marathon beginner plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29044,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6381,
+    "output_tokens": 167,
+    "total_tokens": 6548,
+    "api_response_id": "f3d36949-5c3a-4db3-a699-89efbed7bd58",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly tailors a marathon training plan to a 'beginner freelancing in Shanghai' with an '8:00 AM wake-up schedule' and 'evening peak creative hours,' which directly matches Candidate A's profile as a freelance illustrator in Shanghai who recently adjusted to waking at 8 a.m. and has evenings as peak creative time. The guide integrates the user's existing yoga (2-3 times/week) and Pilates practice into the training schedule, aligning with Candidate A's exercise habits, while Candidate B is a copywriter with only weekly running and Candidate C is a café owner with a 7 a.m. wake-up and different exercise patterns. The document's focus on creative workflow integration, urban running routes like Century Park and West Bund, and lifestyle alignment with artistic pursuits further supports Candidate A as the intended audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6719,
+    "output_tokens": 181,
+    "total_tokens": 6900,
+    "api_response_id": "5ed50d5b-1a80-4b62-bd65-f09e2ae9a177",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

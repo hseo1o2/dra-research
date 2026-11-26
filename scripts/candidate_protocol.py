@@ -8,7 +8,7 @@ from typing import Any
 def parse_pdr_run_id(run_id: str) -> tuple[int, str]:
     parts = run_id.split("_")
     task_token = next(
-        (part for part in parts if part.startswith("task")), None
+        (part for part in parts if part.startswith("task") and part[4:].isdigit()), None
     )
     user_token = next(
         (part for part in parts if part.startswith("User")), None

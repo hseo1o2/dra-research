@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is a personalized 30-year retirement and financial security plan explicitly titled for \"Lin Nan,\" a 28-32-year-old male freelance illustrator in Shanghai with zero debt and moderate-to-conservative risk tolerance. Candidate A is the only profile matching all these core attributes: the same name, age range, gender, occupation, and city. The document's focus on transforming variable freelance income into long-term capital, addressing the lack of employer benefits, and building multi-layered health/eldercare protections directly reflects the financial realities and priorities of a self-employed creative professional like Lin Nan. Candidates B and C differ in name, occupation, gender, and financial context, making them inconsistent with the document's explicit subject and framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28046,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5434,
+    "output_tokens": 166,
+    "total_tokens": 5600,
+    "api_response_id": "bd8f7dbb-4174-4988-a659-80ad76b8c86b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

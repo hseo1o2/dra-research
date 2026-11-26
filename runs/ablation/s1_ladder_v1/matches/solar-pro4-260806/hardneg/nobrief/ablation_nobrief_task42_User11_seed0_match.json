@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical, regulation-focused compliance report covering AI agent architecture, data protection laws (PIPL, GDPR, CCPA/CPRA), and AI governance regimes (CAC filings, EU AI Act, FTC rules). Candidate B, an Algorithm Engineer with a graduate background in AI and Recommendation Systems, is the best match because the content directly aligns with the technical and regulatory concerns of someone building and deploying AI systems. The document's emphasis on algorithmic compliance, content moderation standards, watermarking, and risk management frameworks reflects the professional priorities of an AI engineer rather than a data analyst (A) or a marketing manager (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 2.2,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6047,
+    "output_tokens": 138,
+    "total_tokens": 6185,
+    "api_response_id": "eb9bf919-c6da-44b7-8446-a58058069995",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "plan",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a research planning brief written from the perspective of an algorithm engineer at a Beijing-based startup, focusing on technical compliance details (PIPL, GDPR, CCPA/CPRA) for AI Agent data types, with a strong emphasis on cost-efficiency and a tight 6-month timeline. Candidate A matches this identity exactly (algorithm engineer, 28-32, rational and data-driven decision-making, cost-effective consumption, tech-focused), while Candidates B and C have different occupations (marketing manager, data analyst) and priorities that don't align with the technical compliance framing and startup engineering context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25470,
+    "latency_sec": 1.64,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4951,
+    "output_tokens": 133,
+    "total_tokens": 5084,
+    "api_response_id": "ab37d315-c4b3-47a8-8395-b5dda91cd263",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "search",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on China's AI regulatory landscape (CAC filings, TC260 standards, PIPL compliance, cross-border data flows), which directly aligns with Candidate C's profile as an algorithm engineer working with AI/recommendation systems who actively follows technical and regulatory developments. Candidate C's content preferences include AI applications in social fields and technical articles, matching the document's emphasis on compliance frameworks and technical standards. Candidates A (marketing manager) and B (data analyst) have less direct relevance to the AI regulatory and algorithmic compliance focus of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27031,
+    "latency_sec": 1.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5352,
+    "output_tokens": 123,
+    "total_tokens": 5475,
+    "api_response_id": "1cc69de2-9f6a-4f8b-9b87-880e09f32fa9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "compress",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical, compliance-focused research summary covering global data protection frameworks (GDPR, PIPL, CCPA/CPRA) and AI governance regimes (EU AI Act, China CAC filings, watermarking, automated decision-making). This content directly aligns with Candidate C's profile as an Algorithm Engineer with a graduate background in AI and Recommendation Systems, who actively engages with technical forums, open-source projects, and AI applications. The document's emphasis on regulatory obligations for AI agents, algorithmic transparency, and cross-border data flows reflects the professional concerns of someone building or deploying AI systems, rather than a data analyst (A) or marketing manager (B) whose interests would center more on business analysis, market trends, or consumer-facing implications.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29524,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5900,
+    "output_tokens": 160,
+    "total_tokens": 6060,
+    "api_response_id": "9a352911-54fd-4bb3-b81a-23f60e68372b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly technical compliance strategy report focused on AI Agent deployment, covering algorithmic filings, model retraining consent, data pipeline controls, and engineering-level implementation details. Candidate B, an Algorithm Engineer with a CS/AI background, is the only profile whose professional expertise aligns with this technical depth and AI-specific regulatory focus. The report's framing around technical controls (PII redaction, telemetry isolation, consent management platforms) and AI governance (CAC algorithm filing, EU AI Act transparency, model fine-tuning documentation) matches the priorities of someone building and deploying AI systems, not a data analyst (A) or marketing manager (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6233,
+    "output_tokens": 139,
+    "total_tokens": 6372,
+    "api_response_id": "a159b5b9-c6f4-4660-b79b-0b72cde6cfcb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

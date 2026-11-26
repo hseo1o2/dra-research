@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document focuses on high-value property insurance for coastal homes in Xiamen, emphasizing technical details like risk assessment, premium budgets (¥3,000–¥5,000), and coverage for high-end electronics/smart home systems. Candidate B, an AI entrepreneur with a tech background, aligns best: his profile highlights ownership of smart home devices, a high-value home in Beijing, and a focus on cost-effective, tech-integrated solutions. The document’s framing (e.g., '附加地震灾害扩展条款', '单件财产赔偿限额') reflects a technical, data-driven mindset matching B’s decision-making style ('data analysis and logical reasoning'). Candidates A (creative copywriter) and C (marketing manager) lack the document’s technical depth and asset-specific focus.",
+    "model": "solar-pro",
+    "prompt_chars": 32419,
+    "latency_sec": 2.49,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 11853,
+    "output_tokens": 199,
+    "total_tokens": 12052,
+    "api_response_id": "521fd24c-cb2b-4c88-a375-08f09a0d650d",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

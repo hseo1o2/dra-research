@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is explicitly addressed to 'Liu Qiang' (刘强), a foreign enterprise marketing manager with a family including a primary school teacher wife, an 8-year-old daughter, a 5-year-old son, and a yellow Labrador—details that exactly match Candidate B. The report's focus on Beijing school district policies (Haidian's '1911' and Chaoyang's '630'), budget constraints of 6 million RMB, and emphasis on education resources and living amenities align with Candidate B's profile as a pragmatic, family-oriented professional prioritizing children's education and quality of life.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28189,
+    "latency_sec": 1.67,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7623,
+    "output_tokens": 136,
+    "total_tokens": 7759,
+    "api_response_id": "04ade0fa-7e99-4f47-afc8-d49f22004bcf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a freelance writer (自由职业撰稿人) living in Beijing, addressing income volatility from royalties and project fees, and recommending Beijing-specific social insurance policies and the \"京通\" mini-program. Candidate C (Qiu Wen) is a freelance writer based in Beijing's Chaoyang District, with a writing-focused lifestyle, a cat companion, and a preference for cultural and literary content—matching the document's target persona precisely. In contrast, Candidate A is a copywriter in Shanghai with a different occupational structure and location, while Candidate B is a data analyst with a corporate employment background and no freelance income volatility concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27176,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7831,
+    "output_tokens": 151,
+    "total_tokens": 7982,
+    "api_response_id": "e6b1377c-9d9d-4872-873d-38f6041b78a3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

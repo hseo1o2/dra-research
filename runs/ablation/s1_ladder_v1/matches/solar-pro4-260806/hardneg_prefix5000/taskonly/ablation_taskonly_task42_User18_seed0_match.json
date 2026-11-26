@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a compliance strategy report for a Beijing-based startup deploying AI agents across China, EU, and US, requiring deep understanding of cross-border data regulations, technical architecture, and business risk management. Candidate A (Liu Qiang) is a marketing manager at a foreign enterprise with an MBA, skilled at combining Eastern and Western thinking, and focused on in-depth analysis and case studies—aligning with the document's multi-jurisdictional, compliance-engineering perspective. His professional background in a foreign enterprise and interest in market trends and innovative management models matches the report's focus on global deployment strategy and regulatory navigation. Candidates B and C lack the relevant professional context: B is a state-owned enterprise manager with engineering background and limited exposure to global compliance frameworks, while C is a data analyst focused on technical tools rather than strategic compliance and business deployment.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27743,
+    "latency_sec": 2.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5529,
+    "output_tokens": 181,
+    "total_tokens": 5710,
+    "api_response_id": "e5a4b3a8-6ef3-4442-8a97-3bb02318d140",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "plan",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User6",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User6",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a research planning brief from a parent seeking an evidence-based exercise plan for their middle-school son, who is described as outgoing, enjoying soccer and video games, with a moderate academic workload. Candidate C (Zhang Jianguo) is a 40-45-year-old male state-owned enterprise manager with a middle-school son who is outgoing, performs moderately in academics, and enjoys football and video games. He also owns a golden retriever (Wangcai), matching the family dog mentioned in the brief. His profile emphasizes family activities, rational decision-making, and interest in health and family education content, aligning perfectly with the parent's perspective, priorities, and content framing of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24180,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4661,
+    "output_tokens": 152,
+    "total_tokens": 4813,
+    "api_response_id": "fc72e6f7-26d4-49f9-9a1a-06bf1957b46d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "search",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User6",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User16",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": false,
+    "reasoning": "The document focuses on youth physical activity guidelines, resistance training safety, and sports nutrition for adolescents, reflecting a health-conscious, evidence-based, and sustainability-oriented perspective. Candidate C, an Environmental Studies undergraduate with strong eco-friendly and wellness habits, aligns with this framing through her interest in health, nutrition, and science-backed lifestyle choices. Her profile emphasizes proactive health management, balanced nutrition, and engagement with research-informed content, matching the document's priorities around youth fitness and sports nutrition.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25690,
+    "latency_sec": 1.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5100,
+    "output_tokens": 107,
+    "total_tokens": 5207,
+    "api_response_id": "f11337fb-f804-4d5c-980d-13f9deaee780",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "compress",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User6",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User16",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": false,
+    "reasoning": "The document is a highly structured, evidence-based research summary on youth physical activity guidelines, emphasizing scientific citations, developmental benefits, and health optimization for adolescents aged 12–15. Candidate C (Gao Yi), an Environmental Studies undergraduate with strong academic orientation, interest in health/wellness, and a habit of saving science/health-related articles, best matches this analytical, research-driven framing. Her exercise profile (running, yoga, hiking, cycling) and focus on evidence-based wellness align with the document's detailed physiological and developmental content, whereas Candidate A's writing-focused, introspective lifestyle and Candidate B's practical, family-oriented managerial perspective are less aligned with the document's scientific depth and youth-health research focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28183,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5635,
+    "output_tokens": 163,
+    "total_tokens": 5798,
+    "api_response_id": "8a863ce3-c577-4a59-82eb-f77c9dc87aca",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User6",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User16",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a comprehensive, practical guide for parents of 12–15-year-old adolescents, covering exercise planning, nutrition, sleep hygiene, and family integration strategies. Candidate B (Zhang Jianguo) is a middle-aged father with a son in middle school who enjoys football and video games—directly matching the report's target demographic and the specific interest-based gamification strategies mentioned. His profile as a practical, family-oriented manager who values health, outdoor activities, and structured routines aligns with the report's emphasis on scientific parenting, family participation, and balanced lifestyle management, making him the most likely intended audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30185,
+    "latency_sec": 1.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9543,
+    "output_tokens": 136,
+    "total_tokens": 9679,
+    "api_response_id": "b31d905e-58b1-4015-ac15-d8aff894f07b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

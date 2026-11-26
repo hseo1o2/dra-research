@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a specialized legal guide on non-compete restrictions specifically tailored for algorithm engineers and technical personnel, using industry-specific terminology (PyTorch, TensorFlow, model parameters, etc.) and addressing concerns directly relevant to this profession. Candidate C is an algorithm engineer with a computer science background from Zhejiang University, working in Hangzhou's internet industry environment, making them the exact target audience. The document's focus on technical skill classification, model architecture secrets, and practical legal strategies for tech workers aligns perfectly with Candidate C's professional identity and likely information needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27104,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7196,
+    "output_tokens": 120,
+    "total_tokens": 7316,
+    "api_response_id": "e98349c2-d763-4233-8123-b358b4a8b990",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

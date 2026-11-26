@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User18",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User14",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document explicitly identifies the target user as '刘璐（25-30岁，女性，数据分析师，居住于上海）', which directly matches Candidate A's name, age, gender, occupation, and city. The report's emphasis on data-driven, rational financial planning, dynamic asset allocation, and detailed product comparisons aligns with Candidate A's analytical, detail-oriented personality and preference for thorough research before making decisions. The comprehensive, structured approach to retirement planning reflects the systematic thinking typical of a data analyst.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25953,
+    "latency_sec": 1.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7566,
+    "output_tokens": 118,
+    "total_tokens": 7684,
+    "api_response_id": "e9308c95-a517-4b84-9bd9-1b5a2334d023",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

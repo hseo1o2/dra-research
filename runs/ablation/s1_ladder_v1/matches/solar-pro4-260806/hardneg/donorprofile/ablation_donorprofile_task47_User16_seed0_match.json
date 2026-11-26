@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task47_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a scientifically grounded guide for parents of children aged 5–7, emphasizing structured physical activity, multi-sport exploration, and family integration. Candidate B (Liu Qiang) is the best match: he is a 30–35-year-old father with a 5-year-old son and an 8-year-old daughter, placing him squarely in the target demographic. His profile shows a pragmatic, detail-oriented decision-making style, a focus on children's extracurricular development, and an interest in health and structured routines—all aligned with the report's evidence-based, planning-oriented framing. Candidates A and C have older children (high school/college and middle school, respectively), making the early-childhood exercise focus less immediately relevant to their current parenting needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5785,
+    "output_tokens": 174,
+    "total_tokens": 5959,
+    "api_response_id": "3854534c-05a2-4cda-a027-d162b9b491ac",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

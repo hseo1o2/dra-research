@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task4_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User6",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document focuses on postgraduate education options for an early-career Product Operations professional (22–25 years old) with an Advertising (New Media Communication) background and a Psychology minor, working in Beijing’s internet sector. Candidate C matches this profile exactly: she is 22–25, works in Product Operations at an internet company, and has the same educational background (Advertising in New Media Communication with a Psychology minor). The document’s emphasis on skill gaps (SQL, Python, data analytics) and career acceleration aligns with Candidate C’s role and location. Candidates A (Algorithm Engineer) and B (Environmental Studies student) do not match the document’s target audience.",
+    "model": "solar-pro",
+    "prompt_chars": 29821,
+    "latency_sec": 1.8,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6444,
+    "output_tokens": 163,
+    "total_tokens": 6607,
+    "api_response_id": "fb02ab96-af43-4d89-87cb-19cf4094afa1",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

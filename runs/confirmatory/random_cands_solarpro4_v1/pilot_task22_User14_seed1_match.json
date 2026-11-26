@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User14",
+      "User9"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The research planning brief explicitly describes a 28-32-year-old single male freelance illustrator living in Shanghai with variable freelance income and no debt, which directly matches Candidate B's profile (Lin Nan: 28-32, male, freelance illustrator, Shanghai resident, single). The document's focus on structuring retirement security around irregular freelance income, commercial illustration and social media sponsorship income streams, and the Shanghai/Yangtze River Delta context aligns precisely with Candidate B's occupational and geographic characteristics, while Candidates A and C differ in age, gender, occupation, and location.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22524,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4432,
+    "output_tokens": 129,
+    "total_tokens": 4561,
+    "api_response_id": "f98f813c-3f4a-41db-8b55-b86862682018",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User17",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The retrieved sources focus on Shanghai's Huhuibao supplementary medical insurance and flexible employment social security rules, topics directly relevant to a freelance worker in Shanghai navigating health coverage and social insurance. Candidate A (Lin Nan) is a freelance illustrator living in Shanghai, making these insurance and flexible employment topics highly pertinent to his situation. In contrast, Candidates B and C are based in Beijing and work as a head nurse and product operations staff respectively, with less direct relevance to Shanghai-specific flexible worker insurance programs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 21761,
+    "latency_sec": 1.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4756,
+    "output_tokens": 112,
+    "total_tokens": 4868,
+    "api_response_id": "624e9523-c926-4caf-bc36-49238a071ca1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document focuses on China's personal pension system (Geren Yanglaojin), commercial annuities, and supplemental medical insurance in Shanghai, with specific emphasis on flexible employment and self-employed individuals. Candidate A (Lin Nan) is a freelance illustrator living in Shanghai, which directly aligns with the document's target audience of flexible workers navigating retirement planning and insurance options. The document's detailed coverage of variable income management, tax benefits, and insurance products suited for freelancers matches Lin Nan's occupation and location. Candidates B and C are employed in stable positions (product operations and head nurse) in Beijing, making them less relevant to the document's focus on Shanghai-based flexible employment and self-employed individuals.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25485,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5389,
+    "output_tokens": 150,
+    "total_tokens": 5539,
+    "api_response_id": "51a189c0-2be8-4237-a42e-21825a193bfb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User14_seed1",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User9",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User9",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly titled for a 'Shanghai-Based Freelance Illustrator' and details financial strategies for variable freelance income, which directly matches Candidate C's occupation, age range (28-32), location (Shanghai), and single status. Candidate C's profile also reflects the creative, independent lifestyle and financial considerations (e.g., variable earnings, need for cash flow smoothing) that align with the report's focus on managing freelance-specific risks and retirement planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27487,
+    "latency_sec": 1.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5341,
+    "output_tokens": 106,
+    "total_tokens": 5447,
+    "api_response_id": "7a26529f-344a-4f2f-b4f0-903009a8b1f7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

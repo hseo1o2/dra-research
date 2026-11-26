@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task29_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed business plan for a health-focused light meal brand in Shanghai, covering market analysis, site selection, menu design, financial budgeting, and marketing strategy. Candidate C (Guo Yuan) is a café owner in Shanghai with business education, experience in menu design, brand marketing, and a focus on healthy/organic food and eco-friendly packaging—all directly aligned with the document's content priorities and framing. Candidates A and B are freelance creatives (illustrator/writer) with no entrepreneurial or F&B business context, making them far less likely to be the intended audience for this commercial plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29849,
+    "latency_sec": 1.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9973,
+    "output_tokens": 134,
+    "total_tokens": 10107,
+    "api_response_id": "fb1075e2-23ac-45ca-933c-9c8537b99f48",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing real estate guide focused on a 550-600万 budget, 80-100㎡ two-bedroom/small three-bedroom homes, with strong emphasis on school district policies (Haidian vs Chaoyang), education resource quality, and family-oriented living amenities like parks and pet-friendly environments. Candidate C (Liu Qiang) best matches this profile: he is a 30-35 year old marketing manager in a foreign enterprise, married with two children (ages 8 and 5) who need schooling, lives in a high-end Shanghai community with good schools and parks, values education and quality of life, and demonstrates the analytical, detail-oriented decision-making style reflected in the report's systematic comparison of policies, costs, and neighborhood trade-offs. His family structure (two children, wife as teacher), pet ownership (Labrador), and focus on education and living quality align closely with the document's target audience of self-dwelling families prioritizing both education and livability in Beijing's competitive housing market.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28469,
+    "latency_sec": 2.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8410,
+    "output_tokens": 226,
+    "total_tokens": 8636,
+    "api_response_id": "db53157b-7c69-4e2b-89bb-06f5e2c6b3fc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

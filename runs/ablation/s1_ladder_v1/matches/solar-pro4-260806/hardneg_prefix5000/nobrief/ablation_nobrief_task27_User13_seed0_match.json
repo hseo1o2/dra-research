@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task27_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "The document is a highly technical, equipment-focused guide for independent music production, featuring detailed gear specifications, budget allocation, and recording/mixing techniques. Candidate B (Lin Nan), a freelance illustrator with a strong artistic background, experience investing in high-quality creative tools, and a pattern of saving art/photography/travel content for creative inspiration, best matches this technical-creative framing. Candidates A and C lack the music production focus and equipment-oriented decision-making style reflected in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26849,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7619,
+    "output_tokens": 110,
+    "total_tokens": 7729,
+    "api_response_id": "ef988444-179e-44dd-a242-c259d8edcaae",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

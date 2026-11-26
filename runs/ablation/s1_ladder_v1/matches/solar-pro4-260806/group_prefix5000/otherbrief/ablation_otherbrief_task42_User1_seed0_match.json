@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User11",
+      "User18",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a technical compliance guide for deploying AI agents across multiple jurisdictions, written for a Beijing-based 20-person algorithm team using China-Singapore infrastructure. Candidate B (Li Zhuo) is an algorithm engineer with a CS/AI background from Zhejiang University, matching the technical depth and professional context. The document's focus on algorithm filings, data pipelines, and multi-jurisdictional compliance aligns with B's expertise in AI systems and regulatory-aware engineering. Candidate A is a data analyst with less technical AI focus, and Candidate C is an undergraduate student—neither matches the seniority or operational scope implied by the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27966,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5416,
+    "output_tokens": 138,
+    "total_tokens": 5554,
+    "api_response_id": "a18b3276-5c85-4d7d-95f5-7030e986cb8e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

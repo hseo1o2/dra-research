@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task22_User15_seed0",
+    "stage": "plan",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User13",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document explicitly describes a 26-to-30-year-old freelance writer living in Beijing with variable income, no debt, low risk tolerance, and interest in sustainable/ESG investments—attributes that directly match Candidate C (Qiu Wen: 26-30, freelance writer, Beijing, introverted/thoughtful, eco-friendly consumption, single). Candidate A is a 50-55-year-old manufacturing technical director in Suzhou, and Candidate B is a 30-35-year-old café owner in Shanghai with children and pets—neither aligns with the stated age, occupation, location, or self-employed financial profile. The document's focus on retirement planning for a self-employed person, scalable percentage-based contributions, and low-risk stable instruments also fits Candidate C's practical, rational consumption style and need for flexible financial planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23970,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4644,
+    "output_tokens": 190,
+    "total_tokens": 4834,
+    "api_response_id": "8261b782-1674-4279-ba4e-3c7651c81b62",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User15_seed0",
+    "stage": "search",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document focuses on Beijing's flexible employment social insurance (pension, medical, unemployment) contribution bases, procedures, and the personal pension tax deduction policy (12,000 RMB annual limit, 3% tax rate). This content strongly aligns with Candidate A, a 50-55 year old Technical Director in manufacturing who is pragmatic, detail-oriented, and likely planning for retirement security and tax optimization. The emphasis on contribution base limits (6,821-35,283 RMB), specific fee amounts, and procedural details matches a rational, cost-conscious professional evaluating practical financial decisions. Candidate B (26-30 freelance writer) and Candidate C (30-35 café owner) are younger and less likely to be focused on flexible employment insurance in Beijing or detailed retirement planning at this life stage.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24369,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5965,
+    "output_tokens": 191,
+    "total_tokens": 6156,
+    "api_response_id": "dddbdeb1-51f5-4d6a-8e07-78c1904f8bb6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User15_seed0",
+    "stage": "compress",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User22",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing-specific social security and personal pension policies, including detailed tax incentive calculations and retirement planning—topics highly relevant to a Beijing-based freelancer like Qiu Wen (Candidate C) who needs to manage her own social insurance and retirement savings. The document's analytical, detail-oriented framing with structured tables and policy breakdowns aligns with C's thoughtful, research-oriented personality and interest in in-depth articles on social issues. Candidates A (Shanghai café owner) and B (Suzhou manufacturing technical director) have different geographic focuses and occupational contexts that make this Beijing-centric policy document less directly relevant to their immediate needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28366,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6233,
+    "output_tokens": 135,
+    "total_tokens": 6368,
+    "api_response_id": "b054189c-375a-4826-ba73-397be169b063",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User13",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User22",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a late-20s freelance writer in Beijing with variable income, zero debt, low risk tolerance, and ESG investment preferences. Candidate C matches all these core attributes: age 26-30, freelance writer occupation, Beijing residence (Chaoyang District), single status, and eco-friendly/sustainable consumption values. The document's focus on percentage-based allocation for income volatility, literary/writing lifestyle references, and Beijing-specific pension/insurance products align perfectly with Candidate C's profile, while Candidates A (café owner in Shanghai) and B (manufacturing technical director in Suzhou, age 50-55) diverge significantly on occupation, location, age, and financial priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30368,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5753,
+    "output_tokens": 157,
+    "total_tokens": 5910,
+    "api_response_id": "c156dc3d-8676-4eb2-9031-beed9bfd6bf4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

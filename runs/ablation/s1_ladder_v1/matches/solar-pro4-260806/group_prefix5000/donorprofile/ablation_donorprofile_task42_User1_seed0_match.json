@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User11",
+      "User18",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a compliance master plan for a Beijing-headquartered startup deploying a global AI Agent application, requiring deep technical understanding of AI systems, data streams, and multi-jurisdictional legal frameworks. Candidate B (Li Zhuo), an algorithm engineer with a graduate degree in AI and recommendation systems, extensive programming experience, and active engagement in technical forums and open-source projects, best matches the technical depth and professional context needed to produce or utilize such a document. The document's focus on AI-specific regulations (Generative AI Interim Measures, EU AI Act), technical risk controls, and operational compliance strategy aligns with B's AI engineering background and interest in AI applications in social fields, whereas Candidate A is a data analyst focused on business analysis and Candidate C is an undergraduate student with less professional experience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27966,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5397,
+    "output_tokens": 170,
+    "total_tokens": 5567,
+    "api_response_id": "1b859d77-715a-43db-915a-aa1c714c3a24",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

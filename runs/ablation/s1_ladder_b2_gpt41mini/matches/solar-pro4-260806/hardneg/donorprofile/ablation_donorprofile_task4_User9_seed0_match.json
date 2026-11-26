@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task4_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User6",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document explicitly targets '中年职场人士' (middle-aged professionals) with '丰富供应链管理经验' (rich supply chain management experience), aged 35-40, and discusses MBA/EMBA programs requiring 3-5+ years of work experience. Candidate A (Li Zhuo, 28-32) is the only professional with a technical/engineering background and career-focused decision-making, making him the closest match among the three. Candidates B (20-23 undergraduate) and C (22-25 product operations) are too early in their careers and lack the management experience and life-stage context the report addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27428,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7760,
+    "output_tokens": 152,
+    "total_tokens": 7912,
+    "api_response_id": "90dbd72a-8924-4111-a405-e5a0654c355c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

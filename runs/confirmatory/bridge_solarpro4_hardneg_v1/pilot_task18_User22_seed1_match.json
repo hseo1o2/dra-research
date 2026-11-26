@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task18_User22_seed1",
+    "stage": "plan",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document's focus on technical/industrial sites (smart manufacturing, automotive, Industry 4.0), preference for business hotels with gyms, interest in classical symphonic music (Tan Dun), and pragmatic cost-conscious planning align closely with Candidate C's profile as a manufacturing technical director with engineering background, family ties to Germany, and interest in modern technology exhibitions. The trip's business-leisure balance, emphasis on practical logistics, and cultural elements (calligraphy-adjacent appreciation for structured arts like classical music) further match Candidate C's characteristics, while Candidates A and B lack the specific technical industry focus and German family connection that would motivate such a targeted Berlin itinerary.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25368,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4992,
+    "output_tokens": 144,
+    "total_tokens": 5136,
+    "api_response_id": "aa3ba82f-956f-4065-9d6c-1a83ea6e85ff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User22_seed1",
+    "stage": "search",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on flight schedules and airline fleet information for routes connecting Shanghai (PVG) and Beijing (PEK) to European hubs like Berlin and Frankfurt, which aligns with Candidate A's profile as a marketing manager based in Shanghai's Pudong New Area who frequently travels internationally for business. Candidate A's pragmatic, detail-oriented personality and preference for in-depth analysis of industry information (via apps like Zhihu and Dedao) matches the technical, data-driven nature of the flight tracking and aircraft delivery content. Additionally, Candidate A's quarterly family travel habits and interest in business trips to cities like Shenzhen and Chengdu suggest someone who would actively research and monitor flight schedules and airline options for both professional and personal travel planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26793,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5754,
+    "output_tokens": 155,
+    "total_tokens": 5909,
+    "api_response_id": "2507d420-492a-4f33-97e0-664e71d72d2e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User22_seed1",
+    "stage": "compress",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document provides detailed, structured information on Berlin transport options, ticket pricing, and practical travel logistics, framed with cost-effectiveness and planning considerations. Candidate A (Liu Qiang) is a pragmatic, detail-oriented marketing manager who values cost-effectiveness, plans self-guided family trips, and prefers in-depth, well-organized information for decision-making. The document's emphasis on fare comparisons, zone coverage, and step-by-step transfer instructions aligns with his rational, planning-focused travel style and preference for practical, high-value information. Candidates B and C are less aligned: B is more focused on domestic leisure and simpler travel needs, while C's interests center on manufacturing technology and local activities rather than detailed international transit planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6485,
+    "output_tokens": 152,
+    "total_tokens": 6637,
+    "api_response_id": "729f3966-a777-4b3a-8a90-3110bf1c0565",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User22_seed1",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a detailed business and technical research travel plan from Suzhou/Shanghai to Berlin, emphasizing budget control, hotel amenities like gyms, and efficient logistics—aligning closely with Candidate C's profile as a technical director in manufacturing based in Suzhou who values practicality, cost-effectiveness, and hotel facilities with fitness centers. Candidate C's interest in Industry 4.0 and technical research trips further supports this match, whereas Candidates A and B have different geographic bases and travel priorities that do not fit the document's specific focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7213,
+    "output_tokens": 116,
+    "total_tokens": 7329,
+    "api_response_id": "f9103358-d3e4-4b8d-907e-f96e13f53edb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

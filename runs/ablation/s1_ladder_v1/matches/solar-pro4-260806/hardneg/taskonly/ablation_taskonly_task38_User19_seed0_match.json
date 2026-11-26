@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed, pragmatic guide for purchasing a second-hand home in Beijing within a 550–600万 budget, focusing on 80–100㎡ units, with heavy emphasis on school district policies, subway access, and pet-friendly community features. Candidate A (Zhou Jun) aligns closely: he is a pragmatic, efficiency-driven professional with a 6-year-old daughter (matching the '幼升小' focus), owns a large dog (Alaskan Malamute, matching the pet-friendly park emphasis), and values rational, data-driven decision-making for major family purchases. The report's structured financial breakdowns, risk mitigation clauses, and focus on balancing education quality with living quality reflect his analytical yet family-oriented approach. Candidates B and C are less aligned—B is in Harbin with a middle-school son and different priorities, while C is in Shanghai with two children and a more premium lifestyle focus that doesn't match the specific Beijing budget-constrained, policy-heavy framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31469,
+    "latency_sec": 2.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9718,
+    "output_tokens": 214,
+    "total_tokens": 9932,
+    "api_response_id": "b388fd29-fadf-49f1-9580-6a9b60726a9b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

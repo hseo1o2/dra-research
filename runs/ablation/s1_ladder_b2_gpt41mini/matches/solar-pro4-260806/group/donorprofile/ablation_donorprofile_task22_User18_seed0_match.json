@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User15",
+      "User18",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "The document explicitly names 'Lin Nan' as the subject and tailors the retirement planning to a 28-32-year-old male freelance illustrator in Shanghai with conservative risk preferences, matching Candidate A's identity, age, occupation, location, and risk profile exactly. The report's focus on long-term financial security, medical coverage, and nursing care for a freelancer with stable but diverse income aligns with Candidate A's profile, while Candidates B and C differ in name, gender, occupation, and location.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26132,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7664,
+    "output_tokens": 115,
+    "total_tokens": 7779,
+    "api_response_id": "21f12bad-5244-428e-9477-98771350b1b3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

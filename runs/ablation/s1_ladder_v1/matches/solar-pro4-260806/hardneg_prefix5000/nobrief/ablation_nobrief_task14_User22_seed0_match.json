@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a personalized 12-week marathon training plan explicitly designed for 'Masters Runners (Age 50–55)' with physiological considerations like declining VO2 max, slower connective tissue adaptation, and a 3:1 periodization model for recovery. Candidate C (Ma Jianping, age 50–55) is the only profile matching this age bracket and has exercise habits that include running three times a week with goals of improving physical strength, endurance, and stress relief—directly aligning with the document's focus on sustainable progression and injury prevention. The document's emphasis on lumbar protection protocols also resonates with Candidate C's pragmatic, detail-oriented personality and technical background, which would appreciate the biomechanical analysis and structured exercise protocols. Candidates A (30–35) and B (40–45) fall outside the target age range and have different exercise priorities (golf/yoga for A, walking/jogging for general health for B), making them less likely recipients of a plan specifically engineered for masters runners' physiological needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5642,
+    "output_tokens": 226,
+    "total_tokens": 5868,
+    "api_response_id": "c26c3fe5-512e-4022-8e62-e65f6e4a3c27",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, multi-generational family beach vacation plan from Shanghai, emphasizing logistics, accessibility for elderly, and age-appropriate activities for children aged 5 and 8. Candidate A (Liu Qiang) is a Shanghai-based marketing manager with a wife who is a primary school teacher, two children aged 8 and 5, and parents in Suzhou (Jiangnan region) who would be the elderly members. His pragmatic, detail-oriented, planning-focused personality and preference for self-guided family trips with high-quality accommodations align perfectly with the report's comprehensive, logistics-heavy framing and focus on balancing comfort for seniors with engaging activities for young children. The other candidates (B in Harbin with a middle-school son; C in Suzhou with adult children) do not match the specific family structure, children's ages, or Shanghai departure context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6390,
+    "output_tokens": 180,
+    "total_tokens": 6570,
+    "api_response_id": "9a4364c0-1574-4517-baba-976eb15f2e2b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

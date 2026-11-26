@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "plan",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User15",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User15",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a technical compliance research brief written from the perspective of an algorithm engineer planning a global AI Agent launch, which directly matches Candidate A's occupation, educational background in AI/computer science, and rational, data-driven decision-making style. Candidate A's profile reflects the technical depth, startup context, and cost-efficiency focus needed to produce and consume this type of structured compliance analysis, whereas Candidates B and C are non-technical professionals (writer, psychology graduate student) whose interests and expertise would not align with the document's regulatory, architectural, and budget-planning content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25281,
+    "latency_sec": 1.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4895,
+    "output_tokens": 132,
+    "total_tokens": 5027,
+    "api_response_id": "6b21387c-c4de-4f3f-914e-4ee92a4a8a2d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "search",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User15",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User2",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on China's AI regulatory framework (CAC filings, TC260 standards, cross-border data flows) and global data privacy laws (PIPL, GDPR, CPRA), which aligns with Candidate C's background as an algorithm engineer working with AI systems and recommendation algorithms. The technical depth and regulatory compliance focus matches someone who needs to understand legal requirements for deploying AI services, unlike Candidates A and B whose interests center on writing, psychology, and lifestyle content rather than technology regulation.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26842,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5296,
+    "output_tokens": 111,
+    "total_tokens": 5407,
+    "api_response_id": "ea538e6c-1ca8-4d77-b5e4-fa9f215974d3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "compress",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User15",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User15",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a technical research summary focused on AI governance, data privacy compliance (GDPR, PIPL, CPRA), and regulatory frameworks (EU AI Act, CAC filings), with detailed analysis of algorithmic transparency, watermarking, and automated decision-making. Candidate C (Li Zhuo), an Algorithm Engineer with a background in AI and recommendation systems, is the only profile whose professional expertise, content preferences (AI applications, technical articles), and rational, data-driven decision-making style align with this highly specialized regulatory-technical content. Candidates A and B are in psychology and writing/journalism respectively, with interests centered on humanities, lifestyle, and social observation, making them unlikely audiences for this compliance-focused AI governance research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29335,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5844,
+    "output_tokens": 153,
+    "total_tokens": 5997,
+    "api_response_id": "f6646a06-5777-4cd8-8e5f-463f723d0c63",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User15",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User11",
+      "User15"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a technical compliance strategy for a Beijing-based AI startup launching an AI Agent across China, EU, and US, covering legal frameworks (PIPL, GDPR, CCPA), data types (location, chat, usage behavior), and technical controls (CMPs, PII redaction, telemetry). Candidate B (Li Zhuo, Algorithm Engineer) best matches this perspective: his occupation and educational background in AI/computer science align with the technical implementation focus, his rational and data-driven decision-making style mirrors the document's structured compliance analysis, and his interest in AI applications in social fields and technical content consumption reflects the document's framing. Candidates A and C are non-technical profiles (psychology graduate student and freelance writer) whose interests center on psychology, writing, and lifestyle rather than AI compliance, data governance, or multi-jurisdictional regulatory frameworks.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31337,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6177,
+    "output_tokens": 191,
+    "total_tokens": 6368,
+    "api_response_id": "968b5637-c492-4ea9-855c-6da23f2d1847",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

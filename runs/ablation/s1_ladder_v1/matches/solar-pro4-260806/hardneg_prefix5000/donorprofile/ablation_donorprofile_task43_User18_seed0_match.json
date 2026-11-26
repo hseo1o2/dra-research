@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task43_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a specialized legal analysis focused on non-compete clauses for technical roles like algorithm engineers and data analysts, with detailed references to Shanghai court precedents and practical compliance SOPs. Candidate C (Liu Lu) is a 25-30 year old female data analyst working at a well-known internet company in Shanghai, whose professional background, career stage, and location directly align with the document's target audience and jurisdictional focus. The report's emphasis on protecting individual labor rights, navigating compensation rules, and avoiding legal risks in job transitions is highly relevant to a young professional in this exact role, whereas Candidates A and B have profiles (SOE manager, marketing manager) that do not match the technical-position focus or the specific legal concerns addressed.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27743,
+    "latency_sec": 2.34,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8094,
+    "output_tokens": 167,
+    "total_tokens": 8261,
+    "api_response_id": "e3608eef-126c-4074-b63f-475fccec2f72",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

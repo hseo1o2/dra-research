@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal analysis focused on non-compete clauses, with specific emphasis on algorithm engineers and technical personnel, citing cases like 'Baidu v. Jingwei Zhihang Algorithm Engineer.' Candidate C is an algorithm engineer with a background in AI and recommendation systems, working in Hangzhou's internet industry, making this document directly relevant to his professional situation. The report's focus on whether technical staff qualify as 'high-level technical personnel,' the reasonableness of non-compete scope for algorithm work, and compensation obligations aligns with the concerns of someone in Candidate C's position. Candidates A (marketing manager) and B (data analyst) have less direct relevance to the specific technical personnel focus and case examples presented.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26566,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6682,
+    "output_tokens": 150,
+    "total_tokens": 6832,
+    "api_response_id": "070a8b9c-3d03-4f5d-9581-fd8a7185f8b5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

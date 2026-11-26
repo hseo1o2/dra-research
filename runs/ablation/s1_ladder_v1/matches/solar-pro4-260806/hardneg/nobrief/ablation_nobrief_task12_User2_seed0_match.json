@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a clinical psychology resource featuring detailed protocols (CBT 7-Column Thought Record, DBT Behavior Chain Analysis) and references to foundational texts by Beck, Linehan, Greenberg, and Hayes. Candidate B, a graduate student in Clinical Psychology, is the only profile whose academic training and content preferences (saving psychology research materials, following psychology lectures, reading psychology books) directly align with the document's technical depth and therapeutic framework. The other candidates lack this clinical psychology background and would be less likely to engage with such specialized therapeutic protocols and literature.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5927,
+    "output_tokens": 124,
+    "total_tokens": 6051,
+    "api_response_id": "d06de6a7-e09b-47eb-9904-5be35917c913",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

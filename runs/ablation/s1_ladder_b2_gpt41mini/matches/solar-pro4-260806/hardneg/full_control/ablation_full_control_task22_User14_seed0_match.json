@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly titled for 'Lin Nan, Freelance Illustrator in Shanghai' and tailors retirement strategies to variable freelance income, moderate conservative risk tolerance, and Shanghai-specific social security and insurance products. Candidate A matches this identity exactly (name, age 28-32, occupation, Shanghai residence, single status with supportive parents), while Candidates B and C differ in occupation, age range, and family situation. The report's focus on building foundational protection, emergency funds, and staged wealth accumulation aligns with the financial profile and life-stage priorities of a young freelance creative like Lin Nan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6256,
+    "output_tokens": 133,
+    "total_tokens": 6389,
+    "api_response_id": "d61bce9b-6969-4cb1-8404-49188761a804",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

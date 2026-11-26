@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task14_User14_seed1",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "Candidate C (Lin Nan) is a freelance illustrator living in Shanghai who practices yoga 2-3 times a week and Pilates, directly matching the document's stated user profile. The document's emphasis on creative flexibility, adaptable routines, and integrating existing wellness habits (yoga, Pilates, hiking) aligns with Lin Nan's introverted, intuition-driven personality and his focus on stress relief and health maintenance through exercise. The other candidates have different occupations (copywriter, café owner) and exercise patterns that don't match the specific combination of freelance illustration, Shanghai residence, and the yoga/Pilates/hiking routine described.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24018,
+    "latency_sec": 2.09,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4667,
+    "output_tokens": 138,
+    "total_tokens": 4805,
+    "api_response_id": "56a62c3c-faf5-4aac-b0b5-0cc37b2aedb5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User14_seed1",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User20",
+    "correct": false,
+    "reasoning": "The document focuses on practical marathon training advice (Galloway run/walk ratios, AQI thresholds for running, specific Shanghai running routes) which aligns with Candidate B's exercise profile of running once a week with goals of stress relief and improving endurance. Candidate B's Shanghai residence, interest in running routes, and practical approach to fitness equipment purchases match the document's location-specific and technique-oriented content. Candidate A focuses on yoga/walking for relaxation rather than marathon training, while Candidate C's exercise routine centers on yoga, Pilates, and hiking rather than running-specific training.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25709,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5193,
+    "output_tokens": 127,
+    "total_tokens": 5320,
+    "api_response_id": "cff896f8-5a67-4b30-a442-eafa97f8317e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User14_seed1",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User20",
+    "correct": false,
+    "reasoning": "The document is a detailed, research-backed marathon training plan for a beginner, emphasizing safety, structured progression, and specific run/walk ratios. Candidate C (Xu Ke) is the best match because he is a copywriter who values structured, research-driven content, has recently started running and cycling for stress relief and health, and shows a preference for detailed planning and self-improvement. His profile aligns with the document's focus on beginner-friendly, methodical exercise guidance, while Candidates A and B have exercise habits more centered on yoga, Pilates, and walking rather than running training.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29044,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6518,
+    "output_tokens": 128,
+    "total_tokens": 6646,
+    "api_response_id": "9e6237d6-1690-4fcd-90bc-c5ae617a7ba1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User14_seed1",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User20",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly states it is 'customized for a freelance illustrator living in Shanghai,' which directly matches Candidate C's occupation and location. The training plan integrates existing habits of Yoga 2–3 times a week, Pilates, and hiking—exactly matching Candidate C's exercise profile. The document also references cat companionship on rest days, aligning with Candidate C's cat 'Mo Mo.' The content framing prioritizes injury prevention, creative energy balance, and completion over speed, which suits a freelance creative professional's lifestyle and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6753,
+    "output_tokens": 117,
+    "total_tokens": 6870,
+    "api_response_id": "9ccbb5fa-cc56-40ab-b78a-6788752b95b7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document's emphasis on high-end chain hotels in central Berlin, structured business meeting scheduling, professional co-working spaces, and a detailed budget breakdown aligns closely with Candidate A's profile as a pragmatic, detail-oriented marketing manager who values quality, cost-effectiveness, and efficient planning. Candidate A's preference for high-end chain hotels for business trips, focus on balancing business and leisure, and rational budgeting style match the document's framing. Candidates B and C, while also pragmatic, have different occupational backgrounds (manufacturing technical director, state-owned enterprise manager) and travel preferences that are less aligned with the specific business-leisure hybrid trip structure and high-end urban business travel focus of this document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25461,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5008,
+    "output_tokens": 148,
+    "total_tokens": 5156,
+    "api_response_id": "23e77ab3-e7c7-4e18-9b8e-04f7a9cc9239",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel logistics (flight prices, airport transportation zones, hotel closure dates, museum reopening timelines, and free attraction reservations), which aligns with Candidate A's pragmatic, detail-oriented, and cost-conscious travel style. Candidate A is a marketing manager based in Shanghai who frequently travels for business and family vacations, values self-guided planning, and prioritizes quality and cost-effectiveness—matching the document's emphasis on comparing airlines, checking schedules, and tracking operational status changes. The content framing of researching specific airports, fare zones, and attraction availability reflects a planner who gathers precise, actionable information before trips, consistent with Candidate A's preference for thorough itinerary planning and rational decision-making.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26865,
+    "latency_sec": 1.94,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5504,
+    "output_tokens": 147,
+    "total_tokens": 5651,
+    "api_response_id": "3369abaa-1a9b-407a-8ee8-62f01180673f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a detailed, self-guided travel planning summary for a trip from Shanghai (PVG) to Berlin (BER), with a strong emphasis on cost-effectiveness, practical logistics (flight options, ground transport, budget breakdown), and a budget cap of ¥30,000 RMB. Candidate A (Ma Jianping) is a pragmatic, detail-oriented technical director who prefers self-guided tours, focuses on cost-effectiveness and practical planning, and has a son in Germany—making a Berlin trip highly relevant. His profile aligns with the document's rational, budget-conscious, and logistics-heavy framing, as well as the preference for comfortable but practical accommodation and independent itinerary planning. Candidates B and C are less consistent: B is a marketing manager in Shanghai with a different travel context and budget style, while C is based in Harbin with a more family/leisure-oriented, less internationally focused travel pattern.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6613,
+    "output_tokens": 193,
+    "total_tokens": 6806,
+    "api_response_id": "6e2b7cae-4c6f-45ce-bf4e-96424f4e639a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a comprehensive business-leisure travel plan for Shanghai to Berlin with a ¥30,000 budget, emphasizing high-end hotels, executive workspaces, and efficient flight options. Candidate B (Liu Qiang) is the best match: he lives in Shanghai's Pudong New Area (near PVG), works as a Marketing Manager in a foreign enterprise (aligning with international business travel needs), and has a strong preference for high-end chain hotels and self-guided travel planning. His profile includes photography interests (matching the document's mention of scenic autumn photography), golf and yoga (reflecting the leisure components), and a pragmatic, detail-oriented decision-making style consistent with the document's structured, data-rich format. Candidates A and C are based in Suzhou and Harbin respectively, making Shanghai PVG less central to their travel patterns, and their profiles emphasize more domestic, family-oriented, or nature-focused travel rather than the international business-leisure blend presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 7.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6585,
+    "output_tokens": 216,
+    "total_tokens": 6801,
+    "api_response_id": "50b8fc3d-90fb-4847-8e39-91f740293cfd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

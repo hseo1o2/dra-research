@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed regulatory compliance and implementation roadmap for deploying an AI agent across China, EU, and US jurisdictions, targeting a Beijing-based startup. Candidate A (Liu Qiang) is a marketing manager in a foreign enterprise with an MBA, strong cross-cultural business orientation, and a focus on in-depth analysis, case studies, and market trends—aligning with the document's multi-jurisdictional, compliance-driven, and strategic framing. His professional background and content preferences (HBR, management cases, industry trends) match the audience likely to need and engage with such a structured regulatory and implementation analysis. Candidates B and C lack the international business/compliance focus and the analytical, strategy-oriented framing reflected in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 1.6,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6051,
+    "output_tokens": 165,
+    "total_tokens": 6216,
+    "api_response_id": "32efd480-dfa1-4c05-b743-ec08590857a1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

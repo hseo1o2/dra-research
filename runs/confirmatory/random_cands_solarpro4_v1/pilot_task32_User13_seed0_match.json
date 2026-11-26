@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task32_User13_seed0",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User13",
+      "User25"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document's focus on a Shanghai apartment, a 5-year-old child, two cats and a corgi, and a soft furnishing plan with an eco-friendly, artistic, modern natural aesthetic directly matches Candidate B (Guo Yuan), who is a Shanghai-based café owner, single mother to a 5-year-old, and owns exactly those pets. Her profile emphasizes design aesthetics, niche/designer and eco-friendly brands, and a budget-conscious but quality-oriented approach, aligning with the document's request for designer brands, product comparisons, and a ¥100,000 budget allocation. Candidates A and C differ in city, family structure, pet types, and aesthetic priorities, making them poor fits.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25099,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4949,
+    "output_tokens": 155,
+    "total_tokens": 5104,
+    "api_response_id": "4b2abc98-c9e8-4148-9feb-49a1c355d4fe",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task32_User13_seed0",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User25",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The search queries focus on specific appliance models (Haier refrigerator with exact model number, dimensions, and price) and furniture materials (cat-scratch fabric, solid wood TV stand), reflecting a pragmatic, detail-oriented consumer who values technical specifications and cost-effectiveness. Candidate A (Ma Jianping) is a technical director in manufacturing who prefers physical store shopping for appliances, values practicality and quality, and has a pet (German Shepherd) that would motivate cat-scratch fabric research. His rational, specification-driven decision-making style aligns with the precise model-number and dimension-focused queries, unlike Candidates B (retired, more health/travel-focused) or C (café owner, more design/aesthetic-focused).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25372,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6287,
+    "output_tokens": 152,
+    "total_tokens": 6439,
+    "api_response_id": "db95ce6d-6b16-4869-89f6-fd7bac350066",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task32_User13_seed0",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User13",
+      "User25"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed soft-furnishing budget and appliance recommendation for an 89 sqm Shanghai apartment housing a family with a 5-year-old child and three pets (2 cats, 1 Corgi), with heavy emphasis on pet-hair removal, child safety, and modern design. Candidate B (Guo Yuan) is a 30-35-year-old female café owner living in Shanghai, a single mother with a 5-year-old child, and owns exactly two cats and a Corgi—matching the household composition, location, and pet profile precisely. Her aesthetic sensibility (design background, café décor focus) and content consumption habits (Xiaohongshu, design/art interest) align with the document's modern-style, design-conscious framing and detailed product specification approach. Candidates A and C differ in location (Suzhou/Beijing), household structure, pet types, and lack the Shanghai + 5-year-old + 3-pet combination that the document centers on.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29336,
+    "latency_sec": 2.42,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6770,
+    "output_tokens": 217,
+    "total_tokens": 6987,
+    "api_response_id": "84aaf8ed-664b-40bd-afee-65ca8fe19d54",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task32_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User25",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed soft furnishing plan for an 89㎡ Shanghai apartment with a ¥100,000 budget, explicitly designed for a single-parent household with a 5-year-old child and three pets (two cats and a Corgi). Candidate A (Guo Yuan) is a divorced single mother in Shanghai with a 5-year-old child named Xiaoyu and exactly matches the pet profile (orange tabby, ragdoll cat, and Corgi). The document's emphasis on non-toxic ENF/E0 materials, pet-resistant fabrics, child-safe rounded ergonomics, and the \"Modern Natural\" aesthetic aligns with Candidate A's background in design, her café's nature-infused industrial style, and her preference for sustainable, high-quality local products. The technical appliance recommendations (zero-clearance refrigerators, pet-hair removal washer-dryers, anti-tangle robot vacuums) reflect a sophisticated, detail-oriented consumer who values both functionality and design—consistent with Candidate A's rational yet aesthetically-driven shopping preferences. Candidates B and C do not match the single-parent status, child age, pet composition, or Shanghai location central to the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31338,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6781,
+    "output_tokens": 257,
+    "total_tokens": 7038,
+    "api_response_id": "a7219f29-f596-4634-b06d-c7dfb290c5b7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

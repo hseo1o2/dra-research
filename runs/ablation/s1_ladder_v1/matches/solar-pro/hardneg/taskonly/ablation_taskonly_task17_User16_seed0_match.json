@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "Candidate A (Liu Qiang) is a marketing manager with an MBA from Shanghai Jiao Tong University, emphasizing family and career balance. The document's focus on multi-generational family vacation planning, detailed destination comparisons, and prioritization of accessible beaches, clean water, and youth/teen activities aligns with A's profile as a pragmatic, detail-oriented planner who values quality family experiences. A's preference for natural attractions, self-guided tours, and deep family interactions matches the document's emphasis on balancing senior accessibility with engaging activities for children. Additionally, A's background in Western management concepts and cost-effectiveness aligns with the structured, data-driven analysis of destinations in the report. Candidates B and C, while also family-oriented, lack A's specific focus on combining Eastern/Western approaches to problem-solving and the detailed, analytical planning style evident in the document.",
+    "model": "solar-pro",
+    "prompt_chars": 31377,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7448,
+    "output_tokens": 191,
+    "total_tokens": 7639,
+    "api_response_id": "0d7cf283-4ea7-4343-8e11-32ad62000d84",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

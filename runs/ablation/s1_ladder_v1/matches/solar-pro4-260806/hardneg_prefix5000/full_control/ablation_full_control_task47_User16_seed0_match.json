@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task47_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a soccer-centric exercise and nutrition guide tailored for a middle-school boy in Harbin, addressing Zhongkao PE requirements and local climate. Candidate C (Zhang Jianguo) is a Harbin-based father with a middle-school son who enjoys football, making him the most likely audience for a guide that aligns sports training with academic testing pressures and regional environmental factors. His profile's emphasis on family-oriented, practical health planning and his son's specific interests directly match the document's focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5325,
+    "output_tokens": 112,
+    "total_tokens": 5437,
+    "api_response_id": "16f8010c-d4ba-4861-ba12-b9eba0f65eb4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

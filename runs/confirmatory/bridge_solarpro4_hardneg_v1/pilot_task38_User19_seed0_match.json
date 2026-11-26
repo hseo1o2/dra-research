@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "Candidate B (Liu Qiang) is the best match because his profile aligns precisely with the document's core requirements: he is a 30-35 year-old professional with a young family (daughter aged 8, son aged 5) where the children are at the exact age for imminent primary school enrollment, making the detailed school district policy analysis (multi-school zoning, 1911 policy, etc.) immediately relevant. His family owns a Labrador (Xiao Huang) that needs park walks, matching the document's requirement for nearby parks for a large dog. His wife is a primary school teacher, which adds a layer of educational awareness to the household. His pragmatic, detail-oriented decision-making style and MBA background suit the comprehensive, analytical nature of the research brief covering neighborhood comparisons, financial breakdowns, and transaction workflows. While Candidate A also has a dog and a teacher wife, his son is in middle school (not entering primary school soon), and he lives in Harbin with no indication of Beijing relocation plans. Candidate C has a 6-year-old daughter and a large dog (Alaskan Malamute), but he lives in Chengdu with no Beijing connection, and his supply chain focus doesn't align as closely with the real estate/school district research priorities as Liu Qiang's marketing management background and Shanghai-based high-end community experience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25670,
+    "latency_sec": 3.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5012,
+    "output_tokens": 284,
+    "total_tokens": 5296,
+    "api_response_id": "099eb61d-f56a-4c48-9943-716f721987c2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on Beijing real estate prices (550-600万, 80-100平, 2-3居), school district policies (海淀1911, 朝阳630), and mortgage down payment ratios—topics directly relevant to a family with school-age children navigating urban property purchase decisions. Candidate C (Liu Qiang) is a marketing manager in Shanghai with two children (8 and 5 years old), a wife who is a primary school teacher, and lives in a high-end community with good schools, making him the most likely reader seeking comparative insights on Beijing's housing and education policies. His profile emphasizes rational, data-driven decision-making, family education investment, and high-value property considerations, which align with the document's detailed price points, policy interpretations, and mortgage ratio information. Candidates A (Chengdu-based, one child) and B (Harbin-based, son in middle school) have less immediate relevance to Beijing's competitive school district housing market and the specific age-appropriate enrollment concerns reflected in the search queries.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25810,
+    "latency_sec": 2.49,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6086,
+    "output_tokens": 233,
+    "total_tokens": 6319,
+    "api_response_id": "77152ef2-631e-44f6-b568-2038eb0ba90e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing housing search analysis focused on a 5.5–6.0M RMB budget for 80–100 sqm units, with explicit emphasis on school districts (对口小学), dog-friendly parks, and specific community comparisons—priorities that align closely with Candidate A's profile as a married father of two school-aged children (8 and 5), a Labrador owner who walks the dog in parks, and a pragmatic, data-driven decision-maker. Candidate A's family structure, pet ownership, focus on children's education, and preference for in-depth analytical content match the document's framing, whereas Candidates B and C are based in Harbin and Chengdu respectively, making a Beijing property search less relevant to their current living situations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29467,
+    "latency_sec": 2.25,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7043,
+    "output_tokens": 167,
+    "total_tokens": 7210,
+    "api_response_id": "bd69e0b3-7be8-4720-8a0a-e9c90b97e548",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed, budget-constrained second-hand property guide for Beijing targeting a family with a 6-year-old child and a large dog (Alaskan Malamute), emphasizing school districts, park access for dog walking, and practical financial planning. Candidate A matches this precisely: he is a 35-40-year-old male with a 6-year-old daughter, owns a three-year-old Alaskan Malamute named Dundan, and is described as pragmatic and rational with a focus on practical, high-value decisions. The document's structured, data-driven approach (price ranges, transit, school mapping, park amenities) aligns with A's analytical, efficiency-oriented decision-making style. Candidates B and C differ in key details: B has a middle-school son and a golden retriever, while C has an 8-year-old daughter and a 5-year-old son with a Labrador, and neither matches the specific child age or dog breed central to the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31469,
+    "latency_sec": 2.09,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6711,
+    "output_tokens": 216,
+    "total_tokens": 6927,
+    "api_response_id": "68d3ad7b-e583-46d7-91b8-fc4cdd66c730",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

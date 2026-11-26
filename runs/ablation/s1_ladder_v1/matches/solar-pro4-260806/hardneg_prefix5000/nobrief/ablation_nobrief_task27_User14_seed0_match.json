@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task27_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for an independent musician with an illustration background, emphasizing a cross-media promotion strategy that combines music with visual art (e.g., album covers, illustration booklets, Spotify Canvas). Candidate A (Lin Nan) is a freelance illustrator with a strong artistic background, active in art markets and social media, and shows interest in music (Coldplay), making him the ideal audience for this 'illustration + music' integrated plan. Candidates B and C lack the specific illustration expertise and the music production focus that are central to the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26849,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7502,
+    "output_tokens": 124,
+    "total_tokens": 7626,
+    "api_response_id": "f706f376-6399-404e-a6b9-4e018c40d9db",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

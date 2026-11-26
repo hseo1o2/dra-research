@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a highly pragmatic, data-driven insurance configuration guide focused on risk mitigation, budget allocation (¥3,000–¥5,000), and detailed product comparisons for a high-value household in a coastal urban area. Candidate C (Liu Qiang) best matches this profile: he is a pragmatic, rational decision-maker with a family, high-value assets, and a focus on cost-effectiveness and quality of life. The document's emphasis on protecting a family's 30万元 property, comparing comprehensive coverage options, and balancing risk with budget aligns perfectly with a family-oriented manager who values thorough planning and practical protection for his household. Candidates A and B lack the family asset profile and the specific pragmatic insurance-planning orientation reflected in the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32200,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9904,
+    "output_tokens": 175,
+    "total_tokens": 10079,
+    "api_response_id": "6e2dabd0-7010-4a52-9e6a-20f53136dcf0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task33_User7_seed1",
+    "stage": "plan",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document explicitly names the pet as \"Xiaobai,\" a white Pomeranian, which directly matches Candidate A's profile (Xu Yang, who has a white Pomeranian named Xiaobai). Candidates B and C have different pets (an orange tabby cat and a stray cat respectively). Additionally, the document's emphasis on rational, data-driven market research, detailed multi-dimensional evaluation, and preference for official sources over third-party blogs aligns with Candidate A's profile as a graduate student in new media/public opinion research who values critical thinking, data analysis, and cost-effective, well-researched purchases.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23672,
+    "latency_sec": 2.17,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4617,
+    "output_tokens": 141,
+    "total_tokens": 4758,
+    "api_response_id": "a9dd2119-cea5-42dd-986c-6c1be3c43a3a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User7_seed1",
+    "stage": "search",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document focuses on pet care products (automatic feeders, water fountains, grooming vacuums) and breed-specific nutrition (Royal Canin for Pomeranians), which aligns with Candidate B's recent adoption of a cat and active sharing of pet care content. Candidate B's profile as a graduate student who is a rational consumer, values cost-effectiveness, and engages with practical lifestyle content on social platforms matches the review/comparison framing of the document. While Candidate A has a Pomeranian, the document's emphasis on cat fountains and grooming vacuums better fits Candidate B's cat ownership, and Candidate C's data analyst profile and product research style are less aligned with the consumer-review tone of these pet product comparisons.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25652,
+    "latency_sec": 2.49,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5308,
+    "output_tokens": 152,
+    "total_tokens": 5460,
+    "api_response_id": "8b1da1b3-4408-4347-a001-68ff9bd4483d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User7_seed1",
+    "stage": "compress",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User18",
+      "User7"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document focuses on smart pet hardware (feeders, water fountains, cameras) with detailed technical specifications, pricing, and comparative evaluations, reflecting a rational, research-driven consumer who values data and practical features. Candidate C is a graduate student in new media/public opinion research who owns a white Pomeranian (a small breed explicitly mentioned in the document's evaluation criteria), lives in Beijing, and exhibits a meticulous, independent decision-making style with a focus on cost-effectiveness and thorough research—aligning closely with the document's framing and priorities. Candidates A and B own cats and lack the small-dog-specific hardware focus and the same blend of technical comparison and rational consumer behavior evident in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28145,
+    "latency_sec": 9.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6741,
+    "output_tokens": 150,
+    "total_tokens": 6891,
+    "api_response_id": "d714bb3d-4c0f-4475-b143-358945b23b67",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User7_seed1",
+    "stage": "write",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User2",
+      "User7"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document is a detailed pet care product research report specifically for a white Pomeranian named \"Xiaobai,\" which directly matches Candidate C's family pet. The report's analytical framing—comparing products across six operational dimensions (Price & Cost-Effectiveness, Material Safety, Smart Features, etc.), using technical specifications (dB levels, material grades like SUS304, BPA-free), and providing structured comparative tables—aligns with Candidate C's background in research, data analysis (Python, Excel), and rational, evidence-based decision-making style. Candidate C's interest in eco-friendly/sustainable products also matches the document's emphasis on material safety and non-toxic components. Candidates A and B have cats, not Pomeranians, making them poor matches for this dog-specific content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30147,
+    "latency_sec": 10.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6020,
+    "output_tokens": 175,
+    "total_tokens": 6195,
+    "api_response_id": "cd71a10a-b8f0-4fcd-a458-a6281fdc99fc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

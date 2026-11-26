@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task12_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User14",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly targets a 'young professional in product operations with a background in advertising and psychology,' which directly matches Candidate A's occupation and educational background. The report's focus on emotional regulation, anxiety management, and structured self-improvement through morning routines aligns with Candidate A's low stress tolerance, preference for morning activities (7-9 AM), and interest in mental health content. Candidate B is a freelance illustrator and Candidate C is an algorithm engineer, neither of whom match the specified professional context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29837,
+    "latency_sec": 2.2,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6217,
+    "output_tokens": 110,
+    "total_tokens": 6327,
+    "api_response_id": "725b3f42-39ca-4467-9e13-1feb30066194",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

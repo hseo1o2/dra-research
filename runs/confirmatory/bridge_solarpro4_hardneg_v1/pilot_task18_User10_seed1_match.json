@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document's emphasis on a high-end chain hotel for business convenience, structured meeting blocks, golf facilities, and Jiangnan cuisine aligns closely with Candidate B's profile as a marketing manager who plays golf, prefers Jiangnan dishes, and values quality service. The detailed, self-planned itinerary style also matches B's preference for self-guided tours and thorough planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25053,
+    "latency_sec": 1.44,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4915,
+    "output_tokens": 84,
+    "total_tokens": 4999,
+    "api_response_id": "620e4687-edc5-4947-959f-9119d1e73c95",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on international flight schedules (Hainan Airlines, Lufthansa), Berlin public transport fares (BVG, FEX), and a high-end private members' club restaurant (China Club Berlin). This combination of international travel logistics, detailed fare comparisons, and upscale dining venues aligns with Candidate A's profile as a marketing manager in a foreign enterprise who travels internationally for business, values quality and cost-effectiveness, and has the financial means and interest in premium experiences. Candidates B and C are more domestically focused with different travel patterns and priorities that don't match this international/Berlin-specific content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26683,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5466,
+    "output_tokens": 130,
+    "total_tokens": 5596,
+    "api_response_id": "0bda6aa1-5c1c-490b-98cc-fdf204e5fb57",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven flight itinerary comparison for a Shanghai-to-Berlin trip, emphasizing schedules, airlines, and practical logistics. Candidate C (Liu Qiang) is a marketing manager in a foreign enterprise based in Shanghai, with a family that includes children and a preference for self-guided, well-planned family vacations. His profile aligns with the document's focus on international travel planning, rational comparison of options, and the use of structured, analytical information—traits consistent with a professional who values efficiency, research, and family-oriented trip organization. Candidates A and B, while also detail-oriented, are more domestically focused, less likely to plan a Berlin trip, and their content preferences lean toward local activities, gardening, or traditional hobbies rather than international flight logistics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6728,
+    "output_tokens": 167,
+    "total_tokens": 6895,
+    "api_response_id": "edfe7d8e-0e9b-4057-b2d1-ed130d5da450",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, budget-conscious business travel plan from Shanghai to Berlin, emphasizing premium flights, central high-end hotels, and upscale dining within a strict ¥30,000 RMB cap. Candidate A (Liu Qiang) is a marketing manager at a foreign enterprise based in Shanghai, who travels for business, values efficiency and quality, prefers high-end chain hotels, and has a pragmatic, data-driven decision-making style that aligns with the report's structured financial allocation and logistics focus. His Jiangnan background also connects to the mention of Chinese/Jiangnan dining options, and his profile reflects the professional, detail-oriented framing of the itinerary.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7143,
+    "output_tokens": 143,
+    "total_tokens": 7286,
+    "api_response_id": "e5c4439f-429e-41fd-bc4d-16b57fd46d80",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

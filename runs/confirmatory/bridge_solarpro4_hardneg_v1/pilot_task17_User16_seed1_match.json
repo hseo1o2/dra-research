@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "plan",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document's emphasis on a multi-generational family trip with elderly parents, a middle-school son, self-guided travel, landscape photography, Northeastern cuisine preferences (stews, barbecue), and cost-effective hotel choices with quality breakfast strongly aligns with Candidate A (Zhang Jianguo). Candidate A is a 40-45-year-old state-owned enterprise manager from Northeast China (Harbin), who enjoys photography, prefers self-guided tours, values family bonding, has a middle-school son who likes sports, and favors hearty Northeastern dishes—all matching the brief's specific requirements. Candidates B and C differ in age, family structure (B has younger children, C has adult children), regional background, and culinary preferences, making them less compatible with the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25514,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4979,
+    "output_tokens": 167,
+    "total_tokens": 5146,
+    "api_response_id": "5376e343-1edf-4d09-bfee-713566e99b64",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "search",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel planning for family beach vacations, emphasizing weather data, water temperature, hotel options, and beach quality—aligning with Candidate C's profile as a family-oriented individual who takes 1-2 family trips annually, prefers self-guided tours with detailed itineraries, and has recently developed an interest in landscape photography. The search queries about elderly accessibility and beach conditions reflect a pragmatic, cost-conscious approach to family travel planning, consistent with Candidate C's rational consumption style and focus on family bonding through travel. While Candidate A also values family travel, the document's emphasis on practical logistics rather than luxury or business considerations better matches Candidate C's profile as a state-owned enterprise manager who prioritizes practicality and family experiences over premium services.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26882,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5482,
+    "output_tokens": 160,
+    "total_tokens": 5642,
+    "api_response_id": "5ce36811-4741-4afe-b877-f63e63159ea7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "compress",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a detailed, practical travel planning guide for a Weihai/Yantai family beach vacation, emphasizing accessible hotels, breakfast quality, family-friendly beaches, and local seafood specialties like mackerel dumplings. Candidate B (Zhang Jianguo) best matches this framing: he is a family-oriented, rational consumer who plans summer family trips, values hotel cleanliness and breakfast quality, enjoys photography at scenic spots, and has recently developed interests in landscape photography and self-guided travel with detailed itineraries. The document's focus on accessibility, family-friendly amenities, and practical logistics aligns with his preference for comfortable, well-researched family vacations rather than the business/luxury focus of Candidate C or the more domestically-focused, tech-oriented interests of Candidate A.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.4,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6069,
+    "output_tokens": 164,
+    "total_tokens": 6233,
+    "api_response_id": "dce1ea1c-8b74-4e3a-9f7b-d13a8e61cffd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User16_seed1",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a family originating from Harbin (Northern China) with multi-generational needs, matching Candidate C's residence in Harbin and family structure including elderly parents. Candidate C's interests in landscape photography, self-guided detailed itineraries, and preference for Northeastern cuisine align with the document's focus on coastal photography spots, comprehensive planning, and Shandong seafood that suits Northern Chinese palates. The document's emphasis on accessibility for elderly family members and a balanced pace also reflects Candidate C's family-oriented, practical approach to travel.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 1.71,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6443,
+    "output_tokens": 120,
+    "total_tokens": 6563,
+    "api_response_id": "a3fb01b8-8bf7-4595-b104-bfcd05b56fdf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -92,6 +92,7 @@ def plot_stage_trajectory(
     gpt_seed0_summary: Path | None = None,
     gpt_seed1_summary: Path | None = None,
     show_seed_lines: bool = False,
+    prior: float | None = None,
 ) -> list[Path]:
     """Plot stage-wise Acc@1 with task-cluster bootstrap uncertainty.
 
@@ -217,6 +218,12 @@ def plot_stage_trajectory(
         ha="right",
         va="bottom",
     )
+
+    if prior is not None:
+        # Candidate-only prior: a second, higher baseline than chance (KAIA 2026).
+        axis.axhline(prior, color=MUTED, linewidth=0.9, linestyle=(0, (1, 1.5)), zorder=1)
+        axis.text(3.02, prior - 0.012, f"Candidate-only prior {prior:.3f}",
+                  color=MUTED, fontsize=6.4, ha="right", va="top")
 
     for position, value in zip(x, values):
         axis.annotate(
@@ -376,6 +383,8 @@ def main() -> int:
         action="store_true",
         help="Draw per-seed Solar paths (off by default for cleaner figures)",
     )
+    parser.add_argument("--prior", type=float, default=None,
+                        help="Draw the candidate-only prior as a second baseline")
     args = parser.parse_args()
 
     outputs = plot_stage_trajectory(
@@ -383,6 +392,7 @@ def main() -> int:
         gpt_seed0_summary=args.gpt_seed0_summary,
         gpt_seed1_summary=args.gpt_seed1_summary,
         show_seed_lines=args.show_seed_lines,
+        prior=args.prior,
     )
     for path in outputs:
         print(f"Figure → {path}")

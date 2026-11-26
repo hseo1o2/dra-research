@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task48_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document's request for a structured, 6-month home art education plan with detailed schedules, material lists, and evaluation frameworks reflects a pragmatic, detail-oriented, and planning-focused mindset. Candidate A (Liu Qiang) is a marketing manager with an MBA, skilled at combining Eastern and Western thinking, and explicitly values his children's education with generous spending on learning resources. His family profile matches exactly: an 8-year-old daughter who enjoys painting and dancing, a 5-year-old son interested in building toys and basketball, a wife who is a primary school teacher, and a Jiangnan cultural background that aligns with the request to incorporate traditional Chinese cultural elements. His preference for in-depth analysis, case studies, and structured planning further supports this match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23195,
+    "latency_sec": 2.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4553,
+    "output_tokens": 163,
+    "total_tokens": 4716,
+    "api_response_id": "6246f835-893b-4ddb-9263-9b01e2da7069",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on children's art education, specifically covering topics like Jiangnan-Western art fusion, blue calico resist printing, Huishan clay figurines, and Lowenfeld developmental stages for ages 5-8. Candidate C (Liu Qiang) is the best match because he has two young children (ages 8 and 5) who are directly in the target age range for these art education topics, his wife is a primary school teacher focused on children's education, he grew up in Jiangnan (Suzhou) giving him cultural familiarity with the regional crafts mentioned, and he works in marketing in Shanghai where he would value multidisciplinary, process-oriented educational approaches like Reggio Emilia for his children's development.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25462,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5163,
+    "output_tokens": 163,
+    "total_tokens": 5326,
+    "api_response_id": "093f7a4d-b549-4951-a9c3-beaa4472b772",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a research report on integrating Jiangnan traditional culture with Western art for children's art education, featuring detailed pedagogical frameworks and cross-cultural synthesis. Candidate B (Liu Qiang) is the best match: he grew up in Suzhou with deep familiarity with Jiangnan culture, has children aged 8 and 5 with artistic interests (painting, dancing), works in marketing with an MBA background suggesting analytical and structured thinking suited to educational research, and values combining Eastern and Western perspectives. His profile aligns with the document's focus on children's education, cultural integration, and the specific Jiangnan elements referenced.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28006,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5912,
+    "output_tokens": 133,
+    "total_tokens": 6045,
+    "api_response_id": "e3c29528-199f-4a34-a4ff-3b226aecbe3f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed home art education plan for an 8-year-old girl (painting/dance) and a 5-year-old boy (building toys/basketball), which exactly matches Candidate C's children. Candidate C is from Suzhou (Jiangnan), explaining the document's deep integration of Jiangnan regional culture (Suzhou gardens, water towns, ink wash). As a marketing manager with an MBA who values combining Eastern and Western thinking, he would appreciate the synthesis of Western art movements with traditional Chinese aesthetics. His profile shows he invests generously in children's education and extracurricular activities, aligning with the comprehensive curriculum approach. Candidates A and B have children of different ages and no matching interest patterns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5918,
+    "output_tokens": 159,
+    "total_tokens": 6077,
+    "api_response_id": "cdd39918-d48e-4997-964a-ebe1010ea095",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

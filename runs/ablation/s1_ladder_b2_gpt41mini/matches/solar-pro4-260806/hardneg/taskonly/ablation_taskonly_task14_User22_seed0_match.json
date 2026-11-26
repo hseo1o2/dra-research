@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a detailed, evidence-based marathon training plan specifically tailored for a beginner runner aged 50–55, emphasizing injury prevention, physiological considerations for masters runners, and a structured 5-day weekly schedule. Candidate C (Ma Jianping) is the only profile matching the 50–55 age range and has exercise habits that include running three times a week with goals of improving physical strength, endurance, and stress relief—aligning closely with the document's focus on safe progression, recovery, and sustainable training. The document's pragmatic, technical framing (biomechanics, core stability, footwear guidelines, periodization) also resonates with Candidate C's engineering background, rational decision-making style, and preference for practical, high-quality equipment and detailed planning. Candidates A and B are younger (30–35 and 40–45) and their exercise profiles (golf, yoga, casual jogging, hiking) do not match the specific marathon-focused, masters-runner context of the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.48,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6395,
+    "output_tokens": 219,
+    "total_tokens": 6614,
+    "api_response_id": "c3df3cc6-b07d-4c21-85ea-e7afd82b3ebb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

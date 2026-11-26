@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed research planning brief for a 6-month art education and family interaction plan for two children (an 8-year-old daughter who loves painting/dancing and a 5-year-old son interested in building toys/sports). Candidate A (Liu Qiang) is the only profile with two children matching these exact ages and interests, and his wife is a primary school teacher, aligning with the educational focus. The brief's emphasis on combining Jiangnan/Chinese cultural elements with Western concepts mirrors Liu's background growing up in traditional Jiangnan culture while being influenced by Western management thinking. His pragmatic, detail-oriented personality and willingness to invest in children's education further support this match. Candidates B and C have different family structures (one son in middle school for B; two older children for C) and do not align with the specific child profiles or the art education focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23487,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4607,
+    "output_tokens": 195,
+    "total_tokens": 4802,
+    "api_response_id": "5957a8de-991a-41dd-ba48-3127276053a3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "Candidate C (Liu Qiang) is the best match because his profile directly aligns with the document's focus on art education for children aged 5 and 8, as he has a daughter (8) who enjoys painting and dancing and a son (5) interested in building and basketball. The document's emphasis on process art, child development, and educational approaches like Reggio Emilia reflects a parent actively seeking enrichment activities and pedagogical frameworks for young children. Additionally, Liu Qiang's background in marketing and his pragmatic, research-oriented decision-making style match the analytical, evidence-based framing of the retrieved sources, which cite studies and structured educational philosophies rather than casual parenting tips.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25513,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5111,
+    "output_tokens": 146,
+    "total_tokens": 5257,
+    "api_response_id": "75b8a687-f63b-45d3-b244-436772c29cdd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on arts education frameworks (Reggio Emilia, Orff Schulwerk, Laban) and their impact on child development for ages 5-8, with emphasis on self-esteem, confidence, and portfolio assessment. Candidate B is the only profile with children in the exact age range (daughter 8, son 5) and a wife who is a primary school teacher, indicating direct relevance to early childhood education topics. Candidate A's son is in middle school, and Candidate C's children are in high school and college, making the 5-8 year old focus misaligned with their current parenting stage. Additionally, Candidate B's profile as a marketing manager in a foreign enterprise with MBA training suggests comfort with pedagogical frameworks and structured educational approaches, matching the document's analytical framing of multiple educational methodologies.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28006,
+    "latency_sec": 2.48,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6271,
+    "output_tokens": 181,
+    "total_tokens": 6452,
+    "api_response_id": "4ed98723-3af5-436e-b702-a01f7f6221fc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed 6-month art education and family interaction plan designed for an 8-year-old girl (interested in painting and dance) and a 5-year-old boy (interested in building toys and sports), explicitly integrating Western art history with traditional Jiangnan Chinese cultural elements. Candidate C (Liu Qiang) is the only profile whose children match these exact ages and interests, and whose background—growing up in Suzhou (Jiangnan) while living in Shanghai—aligns with the document's fusion of Western and Jiangnan cultural content. His pragmatic, planning-oriented personality and willingness to invest in children's educational enrichment further match the document's structured, cross-disciplinary curriculum approach.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5987,
+    "output_tokens": 150,
+    "total_tokens": 6137,
+    "api_response_id": "4e1c324d-5824-4700-aeac-446683e7ef5c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

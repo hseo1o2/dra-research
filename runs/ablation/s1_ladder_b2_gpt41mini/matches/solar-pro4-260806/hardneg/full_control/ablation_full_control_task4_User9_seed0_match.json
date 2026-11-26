@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task4_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User6",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is explicitly titled for a 'Young Product Operations Professional in Beijing' and analyzes post-graduate options for early-career professionals (age 22-25, 1-3 years experience). Candidate C matches this exactly: she is a 22-25 year old female Product Operations professional living in Beijing. The report's focus on balancing technical skill-building (data analytics, certifications) with career advancement, Hukou considerations, and Beijing's tech industry context aligns with her profile. Candidates A and B are mismatched—A is an algorithm engineer in Hangzhou with advanced technical degrees, and B is an undergraduate environmental studies student in Hangzhou, neither fitting the target audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29821,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5907,
+    "output_tokens": 151,
+    "total_tokens": 6058,
+    "api_response_id": "50c0d0e1-cf6d-433d-883b-7320ace2105c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

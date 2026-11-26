@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a freelance writer in Beijing, addressing irregular royalty/project income, Beijing-specific social insurance policies, and lifestyle details like cat care and writing-related expenses. Candidate C matches this exactly: a 26-30 year old freelance writer living in Beijing's Chaoyang District, who owns a cat, writes at night, and has an income pattern of book royalties and project fees. The report's focus on personal pension accounts, commercial health insurance, and CCRC communities aligns with C's age, occupation, and long-term planning needs, while candidates A and B are employed professionals in Shanghai with different risk profiles and policy contexts.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28852,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9086,
+    "output_tokens": 143,
+    "total_tokens": 9229,
+    "api_response_id": "3b6189f1-a57f-4fdf-8930-be0c9cfea4e4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

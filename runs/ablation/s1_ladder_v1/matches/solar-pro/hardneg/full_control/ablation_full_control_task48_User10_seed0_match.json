@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User16",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on an integrated art education plan tailored for an 8-year-old girl (interested in painting/dancing) and a 5-year-old boy (interested in building/kinetic play). Candidate C explicitly mentions having an 8-year-old daughter (who enjoys painting/dancing) and a 5-year-old son (interested in building toys), directly aligning with the document's target audience. Additionally, Candidate C's role as a marketing manager in a foreign enterprise and his emphasis on quality education (e.g., enrolling children in extracurricular classes) reflect the document's structured, evidence-based approach. The other candidates (A and B) lack specific references to children matching the age/gender/interests described in the document.",
+    "model": "solar-pro",
+    "prompt_chars": 30008,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6254,
+    "output_tokens": 172,
+    "total_tokens": 6426,
+    "api_response_id": "11b7c02c-6567-4a69-a7b5-7f7c2c4041d7",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

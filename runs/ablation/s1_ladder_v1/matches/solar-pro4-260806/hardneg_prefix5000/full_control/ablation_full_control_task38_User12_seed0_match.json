@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The report targets a Beijing-based family of five (couple, 5-year-old daughter, retired parents) with a 600万 budget seeking school-district housing near subway lines in Haidian or Chaoyang—exactly matching Candidate A's family structure, daughter's age, Beijing residence, and home-buying context. The document's data-driven, comparative analysis style and focus on practical trade-offs (school quality vs. price, layout efficiency for multi-generational living) align with Candidate A's rational, analytical decision-making approach and financial sophistication, while Candidates B and C are based in Shanghai/Suzhou with different family compositions and no indication of Beijing school-district housing needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29329,
+    "latency_sec": 2.02,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7577,
+    "output_tokens": 151,
+    "total_tokens": 7728,
+    "api_response_id": "d84a3691-0d30-43c1-81b2-94f57d724930",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a specialized legal guide focused on non-compete restrictions specifically for algorithm engineers and technical personnel, covering topics like \"core commercial secrets,\" \"model parameters,\" and open-source frameworks (PyTorch, TensorFlow). Candidate C is an algorithm engineer with a background in AI and recommendation systems, making them the direct target audience for this content. The document's emphasis on technical role distinctions (core R&D vs. routine engineering), legal risks around compensation and breach, and practical pathways for rights protection aligns closely with the professional concerns and career context of an algorithm engineer like Li Zhuo. Candidates A and B have unrelated occupations (marketing manager and data analyst) and would not be the primary audience for this highly technical and role-specific legal analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27104,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7196,
+    "output_tokens": 166,
+    "total_tokens": 7362,
+    "api_response_id": "ceab422b-3348-4982-aee2-10092dd5f01b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

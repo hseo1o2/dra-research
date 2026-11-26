@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing second-hand housing guide focused on a 550-600万 budget, 80-100㎡ area, and heavily emphasizes school district policies (海淀 vs 朝阳) for families with young children (幼升小). Candidate C (Liu Qiang) is a 30-35 year old marketing manager in a foreign enterprise, living in Shanghai's Pudong with a wife who is a primary school teacher and two children aged 8 and 5, with a 5-year-old son approaching kindergarten-to-primary transition. His profile matches the document's target audience: a pragmatic, rational decision-maker with high education, family-oriented, focused on children's education quality, and capable of affording Beijing's housing market. The document's emphasis on education policy analysis, budget planning, and area comparisons aligns with Candidate C's decision-making style (data-driven, independent yet family-consultative) and priorities (quality education, cost-effectiveness, family welfare). Candidates A and B are based in Chengdu and Harbin respectively, making Beijing housing less immediately relevant, and their family situations (A's daughter is 6 but in Chengdu; B's son is in middle school) don't match the urgent 幼升小 focus of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28469,
+    "latency_sec": 3.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8376,
+    "output_tokens": 276,
+    "total_tokens": 8652,
+    "api_response_id": "ed30a488-7778-4e6b-aa33-cf62e755dea1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

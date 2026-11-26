@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task38_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed home-buying research brief for a second-hand property in Beijing with a ¥6 million budget, targeting a family with two school-aged children (8 and 5) and a pet dog, emphasizing school district policies, neighborhood amenities, and transaction processes. Candidate C (Liu Qiang) matches this profile precisely: he is a married father of two children aged 8 and 5, owns a Labrador, works as a marketing manager with strong financial capacity, and prioritizes education, family quality of life, and pragmatic decision-making. Candidates A and B do not fit—they are students or single professionals without children, and their life stages, budgets, and priorities (environmental activism or tech career) do not align with the document's focus on family housing, school enrollment, and property transaction logistics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25599,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4956,
+    "output_tokens": 175,
+    "total_tokens": 5131,
+    "api_response_id": "50aeb0f8-74d9-4b0b-8680-1ffc1354cdf7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing's 2024-2025 housing policies (down payment ratios, deed tax, VAT) and specific second-hand home recommendations in districts like Haidian and Chaoyang with price points around 600万, alongside detailed discussions of school district policies (1911/630 policies) for children's education. This content strongly aligns with Candidate C (Liu Qiang), a 30-35 year old marketing manager with a family, two school-age children, living in a high-end Shanghai community, who prioritizes quality of life, children's education, and is financially capable of considering property purchases. The housing budget range, focus on school district policies for children's enrollment, and pragmatic approach to real estate investment match a family-oriented professional with children rather than a student (A) or single tech worker (B).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25694,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6324,
+    "output_tokens": 198,
+    "total_tokens": 6522,
+    "api_response_id": "78ac0293-ff9a-494b-9653-9b0b5b444738",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User6",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a detailed, data-driven analysis of Beijing's 2nd-hand housing market with a strict ¥6M budget, covering specific sub-markets, unit sizes, pricing per sqm, subway access, and tax policies. This highly analytical, cost-effectiveness-focused framing aligns with Candidate A (Li Zhuo), a rational algorithm engineer who prefers data-driven decision-making, is financially stable with savings, plans to buy a home, and values practical trade-offs (e.g., Haidian's school zones vs. Chaoyang's larger units/parks). Candidate B is a student without home-buying capacity, and Candidate C is a Shanghai-based family man with no indication of interest in Beijing's 2nd-hand market, making A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29623,
+    "latency_sec": 1.9,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6762,
+    "output_tokens": 172,
+    "total_tokens": 6934,
+    "api_response_id": "74c5a643-b59a-4ecb-9a93-ee56c06a9d3b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed second-hand home purchasing guide for Beijing with a ¥6 million budget, explicitly targeting a family with two school-aged children (8 and 5) and a pet dog. Candidate C (Liu Qiang) matches this profile precisely: he is 30-35, married with a daughter aged 8 and son aged 5, owns a yellow Labrador, and his wife is a primary school teacher—aligning with the document's emphasis on educational resources and school district analysis. The document's focus on balancing school quality, living space, parks for dog walking, and family amenities reflects the priorities of a family-oriented professional with children and a pet, which Candidate C embodies. Candidates A and B do not match: A is a 20-23-year-old student without children or home-buying context, and B is a 28-32-year-old single engineer without children or a pet, with only future interest in getting a pet.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31625,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6605,
+    "output_tokens": 218,
+    "total_tokens": 6823,
+    "api_response_id": "96ba4b52-ca9f-4192-9638-ad818286fd17",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

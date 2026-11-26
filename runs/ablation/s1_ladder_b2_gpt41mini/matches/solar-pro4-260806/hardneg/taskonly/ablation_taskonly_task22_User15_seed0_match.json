@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is a detailed retirement security plan focused on Beijing-specific social insurance schemes, local medical products like Puhui Jiankangbao, and long-term care pilots in Shijingshan District, indicating it was produced for a Beijing-based reader. Candidate C is a freelance writer living in Chaoyang District, Beijing, whose profile aligns with the document's emphasis on cultural enrichment, intellectual exchange, and long-term planning. The document's comprehensive, structured approach to financial and health security over a 30-year horizon suits a thoughtful, detail-oriented individual like Qiu Wen who values stability and future preparation, unlike the younger, more transient profiles of Candidates A and B who are not yet focused on retirement planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30176,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5974,
+    "output_tokens": 155,
+    "total_tokens": 6129,
+    "api_response_id": "e9d50de9-6933-498d-a98c-3730f2beefcc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

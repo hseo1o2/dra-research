@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task12_User2_seed0",
+    "stage": "plan",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User9",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly framed for a 22-25 year-old master's student in Clinical Psychology seeking evidence-based self-improvement resources (CBT, DBT, ACT, MBSR). Candidate A matches this identity exactly—she is a Clinical Psychology graduate student in Beijing who actively uses Coursera and psychology forums, prioritizes academic rigor, and engages with psychology content daily. Her behavioral profile (time management tools, journaling habits, preference for structured learning, and interest in emotional communication) aligns with the request for structured courses, daily routines, and self-reflection exercises. Candidates B and C have different occupations (Product Operations and Environmental Studies undergraduate) and different primary interests, making them poor matches for this specialized clinical psychology self-improvement research brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 21775,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4275,
+    "output_tokens": 160,
+    "total_tokens": 4435,
+    "api_response_id": "85fa9bcf-4cac-43fa-bff0-e7556cb9db35",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User2_seed0",
+    "stage": "search",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User2",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on clinical psychotherapy modalities (CBT, DBT, ACT) with specific references to foundational texts by Judith Beck, Marsha Linehan, and Leslie Greenberg, and includes technical queries about therapeutic protocols like the 7-column thought record and Choice Point model. This content framing aligns directly with Candidate B, a graduate student in Clinical Psychology who actively studies psychology, saves psychology research materials, and engages with academic psychology content. Candidates A and C have only minor or tangential psychology interests (A has a minor in Psychology and saves mental health articles; C focuses on environmental studies), making B the clear match for this clinically-oriented, academically-grounded therapeutic content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24104,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4845,
+    "output_tokens": 144,
+    "total_tokens": 4989,
+    "api_response_id": "db4409f2-1af3-47cd-a859-af4d6b39ac92",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User2_seed0",
+    "stage": "compress",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User6",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a comprehensive research compilation focused on evidence-based psychotherapy modalities (CBT, DBT, ACT, MBSR, EFT), including specific textbooks, authors, publishers, and online training platforms. This content directly aligns with Candidate C, a graduate student in Clinical Psychology, whose profile explicitly mentions using psychology learning apps (Coursera, Zhihu), participating in psychology forums, and saving psychology research materials. The document's academic framing, emphasis on clinical training resources, and detailed bibliographic information match the needs of a psychology graduate student engaged in professional study and clinical skill development. Candidates A and B lack the clinical psychology background and professional interest in psychotherapy modalities that would motivate this type of research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26672,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5446,
+    "output_tokens": 156,
+    "total_tokens": 5602,
+    "api_response_id": "a4fdb2d7-b9d7-483a-8e3b-c0279554181e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User9"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User2",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly titled for \"Clinical Psychology Trainees\" and provides a detailed, evidence-based self-improvement framework integrating CBT, DBT, ACT, MBSR, and EFT with specific therapeutic literature. Candidate B is a graduate student in Clinical Psychology at a prestigious Beijing university, making her the direct target audience for this specialized training-oriented content. The document's emphasis on applying therapeutic modalities to personal emotional regulation and clinical efficacy aligns with B's academic focus, her habit of saving psychology-related articles, and her use of psychology learning apps. Candidates A and C lack the clinical psychology training background and would not be the intended audience for this level of specialized therapeutic framework.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28674,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5518,
+    "output_tokens": 151,
+    "total_tokens": 5669,
+    "api_response_id": "a46fcf1c-a91a-422a-976a-d262a89283f6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

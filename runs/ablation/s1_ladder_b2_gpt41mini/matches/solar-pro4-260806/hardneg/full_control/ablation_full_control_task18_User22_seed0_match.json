@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is explicitly addressed to \"Mr. Ma Jianping, a Technical Director in Manufacturing based in Suzhou, China,\" which directly matches Candidate A's identity attributes (name, occupation, location). The itinerary's focus on smart energy, manufacturing technology, automotive engineering (BMW, Volkswagen DRIVE), and technical site visits aligns with Candidate A's background in mechanical engineering and interest in cutting-edge manufacturing technologies. The inclusion of a meeting with \"son's university research group\" corresponds to Candidate A's profile where the eldest son is engaged in automotive engineering research in Germany. The document's emphasis on practical business hotels with gyms, cost-effectiveness within a 30,000 RMB budget, and the balance of business with cultural/leisure activities (technology museums, automotive exhibitions) reflects Candidate A's pragmatic, detail-oriented personality and preferences for comfortable business accommodations with fitness facilities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6766,
+    "output_tokens": 195,
+    "total_tokens": 6961,
+    "api_response_id": "b468aee1-674d-4ee9-80d5-87c69f5d9ca9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

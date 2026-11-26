@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing housing guide focused on Haidian and Chaoyang districts, with heavy emphasis on school district policies (1911/630 policies), subway access, and pet-friendly parks—all of which align with Candidate B's profile: an AI entrepreneur living in Haidian, Beijing, with a 5-year-old daughter (facing preschool enrollment decisions), a pet cat, and a rational, data-driven decision-making style. Candidates A and C are based in Shanghai and Chengdu respectively, with no Beijing housing context, making B the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32421,
+    "latency_sec": 2.13,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10096,
+    "output_tokens": 128,
+    "total_tokens": 10224,
+    "api_response_id": "b7fc9e70-b8cb-42c9-8549-621fe6a183bb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

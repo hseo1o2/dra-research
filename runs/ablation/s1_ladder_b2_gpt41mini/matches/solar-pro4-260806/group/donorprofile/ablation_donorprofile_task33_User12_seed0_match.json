@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task33_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User7",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User12",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": false,
+    "reasoning": "The report explicitly names Xu Yang as the target user persona and tailors recommendations for a British Shorthair cat, matching Candidate A's identity. However, there is a discrepancy: Candidate A owns a white Pomeranian named Xiaobai, while the report references a British Shorthair cat also named Xiaobai. Despite this inconsistency, Candidate A is the only profile that directly matches the named persona in the document, and the report's emphasis on rational spending, quality, and efficiency aligns with Candidate A's consumption characteristics. Candidates B and C have different pet types, locations, and lifestyles that do not match the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31943,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6352,
+    "output_tokens": 140,
+    "total_tokens": 6492,
+    "api_response_id": "2abc5f1c-0a83-4928-8b8e-d4e9cc93d9df",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

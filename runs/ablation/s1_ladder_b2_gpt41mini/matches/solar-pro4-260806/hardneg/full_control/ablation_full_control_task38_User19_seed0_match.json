@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed, pragmatic research report on purchasing a second-hand home in Beijing with a strict 600万 budget, prioritizing specific criteria: 80-100㎡ near subway, quality primary school districts, convenience, and suitability for raising a large dog. Candidate A (Zhou Jun) matches this profile most closely: he is a pragmatic, rational decision-maker (Supply Chain Manager) with a 6-year-old daughter (aligning with the primary school focus), owns a large dog (Alaskan Malamute, matching the 'large dog' requirement), and exhibits a data-driven, thorough approach to planning (e.g., detailed budget breakdowns, risk assessment, and specific community analysis). The report's emphasis on efficiency, cost-effectiveness, and comprehensive due diligence (e.g., verifying property rights, school policies like '1911/630', and financial planning) reflects Zhou's professional background and personal priorities. While Candidate C also has a child and a dog, his profile (MBA, foreign enterprise marketing manager, Shanghai-based, golf/yoga lifestyle) suggests a more cosmopolitan, less detail-oriented approach to housing, and the document's hyper-local Beijing focus and budget constraints align better with Zhou's practical, family-centric needs. Candidate B's profile (state-owned enterprise, Harbin-based, middle-school son, different dog breed) is less aligned with the primary school emphasis and Beijing-specific context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29157,
+    "latency_sec": 3.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8622,
+    "output_tokens": 302,
+    "total_tokens": 8924,
+    "api_response_id": "aa8eb777-89a1-407e-9f6c-d45fbcec8e07",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "plan",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User25",
+      "User22",
+      "User17"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "Candidate C (Chen Fang) is the best match because she is a Beijing-based head nurse with high school and college-aged children, directly aligning with the document's family composition and departure city. Her profile emphasizes health-conscious, low-oil, low-salt dietary preferences and a strong focus on comfort, cleanliness, and service quality in accommodations, which mirrors the brief's specific requests for senior-friendly dining and high-quality lodging. Additionally, her preference for self-guided, well-planned trips that balance cultural/nature experiences with comfort reflects the document's balanced itinerary approach for multi-generational needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23277,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4603,
+    "output_tokens": 129,
+    "total_tokens": 4732,
+    "api_response_id": "5abe4714-51ae-4015-8c67-f3e66d3b0f26",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "search",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document focuses on practical flight booking details (direct flight times, airlines, distances) and luxury hotel information (Ritz-Carlton Sanya), reflecting a user who values comfort, quality, and advance planning. Candidate A (Chen Fang) is a head nurse in Beijing who travels 1-2 times a year domestically, prefers self-guided trips with emphasis on comfort and cultural experiences, and is a rational consumer who researches thoroughly before booking. Her profile aligns with the document's focus on efficient travel logistics and upscale accommodation, while Candidates B and C have different travel patterns or priorities that don't match as closely.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25628,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5341,
+    "output_tokens": 136,
+    "total_tokens": 5477,
+    "api_response_id": "1751fcca-765c-4b48-a6ac-87ae59463b52",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "compress",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document focuses on flight logistics and resort research for a potential family vacation, with detailed attention to hotel amenities and travel planning. Candidate A (Chen Fang) is a head nurse in Beijing with two children, who travels 1-2 times yearly, prefers self-guided trips emphasizing comfort and cultural experiences, and values researching accommodations thoroughly. The document's practical, detail-oriented approach to comparing destinations and hotels aligns with her rational, research-driven decision-making style and family-oriented travel preferences. Candidates B and C are less likely matches: B is retired and travels more frequently with different priorities, while C is a male technical director in Suzhou whose travel patterns and interests don't align as closely with the document's focus on family vacation planning from Beijing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28121,
+    "latency_sec": 2.37,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6420,
+    "output_tokens": 159,
+    "total_tokens": 6579,
+    "api_response_id": "e23e579a-fdeb-49a9-af23-2cfbc081123d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task17_User17_seed1",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User25",
+      "User22",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User25",
+    "correct": false,
+    "reasoning": "The document is a multi-generational beach vacation plan departing from Beijing in July, explicitly balancing the needs of elderly family members (tranquil, accessible, low-sodium/low-oil dining) with active youth. Candidate A (Li Xiuying, 65-70, retired, lives in Beijing, travels 2-3 times yearly, values health-conscious and frugal family travel, recently interested in hot springs/eco-tourism, and focuses on light/low-salt meals) aligns most closely with the elderly traveler perspective and Beijing departure context. Candidate B is a 50-55-year-old male technical director in Suzhou focused on manufacturing/Industry 4.0 content, and Candidate C is a 45-50-year-old head nurse in Beijing with a pet cat and different content priorities; neither matches the document's multi-generational, elderly-accessibility, Beijing-departure framing as well as Candidate A.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30123,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6040,
+    "output_tokens": 202,
+    "total_tokens": 6242,
+    "api_response_id": "446901c9-bfa3-41c4-9067-ecabfd4e59b1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

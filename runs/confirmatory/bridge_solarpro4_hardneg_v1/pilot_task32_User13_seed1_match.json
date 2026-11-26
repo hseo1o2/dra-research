@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task32_User13_seed1",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "Candidate C (Guo Yuan) is the best match because the document explicitly requires accommodating a 5-year-old child and three pets (two cats and a corgi), which directly mirrors her family status as a single mother with a 5-year-old and owner of an orange tabby, a ragdoll, and a corgi. Her profile as a café owner with a design background and preference for high-quality local/independent designer brands, eco-friendly/sustainable materials, and artistic aesthetics aligns perfectly with the document's emphasis on modern minimalist yet warm/artistic design, local independent brands, and sustainable materials. Additionally, her practical yet design-conscious consumption style and focus on balancing functionality with aesthetics match the comprehensive, detail-oriented soft furnishing planning approach requested.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24611,
+    "latency_sec": 2.34,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4821,
+    "output_tokens": 170,
+    "total_tokens": 4991,
+    "api_response_id": "19835c57-45e0-4b3f-9158-7558fb1c055d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User13_seed1",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The search queries focus on home furnishing products (sofas, curtains, refrigerators, washing machines) with emphasis on dimensions, prices, and specific materials like \"cat scratch fabric\" (猫抓布). Candidate A (Guo Yuan) is a café owner with pets including cats, who values design aesthetics, practicality, and sustainability in her consumption. Her profile aligns well with researching home furnishing items that would suit a space with pets (cat scratch fabric for sofas/curtains), and her interest in design and supporting local/niche brands matches the query focus on brands like 源氏木语 and 造作. Candidates B and C are less likely matches as B is a freelance illustrator focused on art supplies rather than home furnishings, and C is a data analyst with more utilitarian consumption patterns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24117,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5998,
+    "output_tokens": 181,
+    "total_tokens": 6179,
+    "api_response_id": "45b49e09-0ea4-4eb9-867e-f1ae2552120a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User13_seed1",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a highly structured, data-driven furniture research report focused on specific brands, dimensions, and prices, with extensive search queries and systematic categorization across rooms. This reflects a rational, detail-oriented consumer who conducts thorough research before purchasing—aligning closely with Candidate A (Liu Lu), a data analyst who values efficiency, cost-effectiveness, and evidence-based decision-making. The pet-friendly furniture focus (cat-claw fabric sofas) also matches her recent adoption of a cat. Candidate B (illustrator) would likely prioritize aesthetics and creative inspiration over systematic price/size comparisons, while Candidate C (café owner) would focus more on design aesthetics and sustainability for business purposes rather than personal apartment furnishing research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28122,
+    "latency_sec": 2.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7188,
+    "output_tokens": 154,
+    "total_tokens": 7342,
+    "api_response_id": "6283acbd-e6df-4f8d-aa84-7992a22e235c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task32_User13_seed1",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document explicitly references a 5-year-old child (Xiaoyu) and three pets (two cats and a corgi), which directly matches Candidate B's profile as a single mother with a 5-year-old named Xiaoyu and pets including a corgi. The budget allocation strategy, emphasis on independent local designer brands (ziinlife, ZAOZUO, 源氏木语), eco-friendly materials, and smart home convenience align with Candidate B's preference for high-quality local designer products, sustainability, and supporting independent brands. The document's focus on creating a warm, artistic home while balancing functional safety for child and pets reflects Candidate B's artistic, meticulous personality and her role as both a café owner and mother managing a complex household.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30124,
+    "latency_sec": 4.45,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6129,
+    "output_tokens": 165,
+    "total_tokens": 6294,
+    "api_response_id": "8b3ec93a-5b8e-4f10-af2d-e431244a1cba",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

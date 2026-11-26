@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User13",
+      "User17",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User13",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed, analytical insurance report focused on high-value smart home assets, technical risk assessment (GIS models, resonance effects), and rational product comparison with specific coverage limits and claims rules. Candidate A (Zhang Yu) is an AI entrepreneur with a Tsinghua CS background, owns smart home devices and high-end electronics, lives in a coastal city (Beijing, though the report targets Xiamen), and exhibits a data-driven, analytical decision-making style that aligns with the report's technical depth and focus on protecting ~300,000 RMB in indoor tech assets. Candidates B and C lack the tech-asset focus, analytical framing, and high-value electronics emphasis that dominate the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28058,
+    "latency_sec": 1.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8610,
+    "output_tokens": 160,
+    "total_tokens": 8770,
+    "api_response_id": "59dcc679-33b9-4c08-bb88-711b19f37dfd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User6",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a specialized guide for Clinical Psychology graduate students planning overseas exchange programs, covering region-specific academic tracks, clinical regulatory restrictions, and funding options like CSC scholarships. Candidate B is explicitly a Clinical Psychology master's student in Beijing—the exact target audience—with matching academic focus, interest in psychology forums and research materials, and a rational, budget-conscious decision-making style aligned with the guide's financial and administrative detail. Candidates A (new media) and C (Environmental Studies undergraduate) have entirely different academic backgrounds and priorities that do not align with the document's clinical psychology framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30246,
+    "latency_sec": 1.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6032,
+    "output_tokens": 126,
+    "total_tokens": 6158,
+    "api_response_id": "55125d7b-d8a8-4bc0-b348-f468ab1f45c3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

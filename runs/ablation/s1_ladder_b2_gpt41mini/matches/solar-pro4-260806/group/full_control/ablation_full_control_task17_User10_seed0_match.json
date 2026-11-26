@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed multi-generational family beach vacation plan departing from Shanghai, featuring a couple in their 30s with an 8-year-old daughter who loves painting and a 5-year-old son interested in building toys—this family composition and children's interests match Candidate C (Liu Qiang) exactly. The report's emphasis on high-end resort accommodations with kids' clubs, barrier-free access for elderly members, and Jiangnan/Hainan cuisine aligns with Candidate C's profile as a Shanghai-based marketing manager who values quality, detailed planning, and family-oriented travel. Candidates A and B have different family structures (single child, different ages), different home cities (Harbin, Beijing), and different priorities that don't match the document's specific framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6116,
+    "output_tokens": 165,
+    "total_tokens": 6281,
+    "api_response_id": "21f3af43-c82f-450b-a6f9-fcfee63fc590",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

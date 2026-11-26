@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task24_User12_seed1",
+    "stage": "plan",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User10",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document's focus on a seaside residence in Xiamen with a ¥300,000 property value, ¥3,000–5,000 premium budget, and detailed analysis of natural disaster coverage (earthquakes, floods, typhoons), smart home devices, and claims efficiency aligns with Candidate C's profile as a pragmatic, data-driven entrepreneur who owns property, values risk management, and has experience with smart home technology. Candidate C's background in AI, emphasis on cost-effectiveness, and interest in eco-friendly smart home devices match the document's technical, analytical framing and attention to modern household assets. Candidates A and B lack the property ownership context, coastal risk concerns, and the systematic, budget-conscious insurance evaluation approach reflected in the brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26191,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5144,
+    "output_tokens": 168,
+    "total_tokens": 5312,
+    "api_response_id": "ed3c3f17-3aca-4d7c-96f3-6591ecc4954f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task24_User12_seed1",
+    "stage": "search",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on household property insurance (家财险) with detailed attention to coverage for family residences, indoor property, children's needs, and practical compensation terms like depreciation and replacement value. Candidate C (Liu Qiang) is a married marketing manager with two children, living in a high-end Shanghai community, who prioritizes family protection, practical cost-effectiveness, and thorough product comparisons—all aligning with the document's framing of comprehensive family insurance coverage. Candidates A and B lack the family-oriented property insurance focus: A is single with no property ownership emphasis, while B's tech-entrepreneur profile would more likely focus on business insurance or investment products rather than detailed household property coverage terms.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26467,
+    "latency_sec": 1.54,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6234,
+    "output_tokens": 155,
+    "total_tokens": 6389,
+    "api_response_id": "53b81d1b-091a-4605-a2ac-be0b6728366d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task24_User12_seed1",
+    "stage": "compress",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User20",
+      "User12"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured comparison of home property insurance products (家财险) from major Chinese insurers, focusing on coverage scope, sum insured ranges, deductibles, and specific clauses like water pipe burst and third-party liability. This reflects a pragmatic, detail-oriented consumer who is systematically evaluating insurance options for family property protection. Candidate A (Liu Qiang) is a married manager with two children, living in a high-end Shanghai community, who values quality, cost-effectiveness, and thorough comparison when making family-related purchases. His profile aligns with the document's focus on practical insurance planning for a family household. Candidates B and C are less likely: B is a single creative professional with no family property insurance needs, and C is a tech entrepreneur whose interests center on AI and startups rather than detailed insurance product comparison.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30615,
+    "latency_sec": 2.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7876,
+    "output_tokens": 175,
+    "total_tokens": 8051,
+    "api_response_id": "01ade827-95ef-46e0-ac45-435d41a71799",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task24_User12_seed1",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User10",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a highly technical, data-driven insurance comparison report focused on a specific coastal property risk profile (Xiamen, typhoon/flood exposure, 300k RMB indoor assets, 3k-5k RMB budget). Candidate C (Zhang Yu) best matches this perspective: he is a rational, data-oriented decision-maker (AI entrepreneur, Tsinghua CS background, values cost-effectiveness and risk control), owns high-value smart home/electronic equipment, lives in a major coastal-adjacent metropolitan area (Beijing, though the report targets Xiamen, the analytical framing suits a tech-savvy, detail-focused urban professional), and his financial profile (mortgage, property ownership, moderate risk appetite, focus on asset protection) aligns with the report's emphasis on sub-limits, valuation principles, and customized high-end coverage. Candidates A and B are less aligned: A is a creative copywriter in Shanghai with no indication of high-value property/electronics or coastal risk concerns, and B, while pragmatic and family-oriented, lacks the technical depth and smart-home/electronics focus that the report heavily emphasizes.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31663,
+    "latency_sec": 3.09,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10175,
+    "output_tokens": 235,
+    "total_tokens": 10410,
+    "api_response_id": "9acb2e25-8126-4895-ab5e-319914d20313",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

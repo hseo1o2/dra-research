@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "plan",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User1",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a strategic compliance research brief for a 20-person team launching a global AI Agent, requiring detailed legal analysis (PIPL, GDPR, CCPA/CPRA), cross-border data transfer mechanisms, risk control frameworks, and cost-effective implementation plans within a RMB 1 million budget and 6-month timeframe. Candidate A (Liu Qiang) is a marketing manager in a foreign enterprise with an MBA, skilled at combining Eastern and Western thinking, pragmatic, detail-oriented, and experienced in managing teams and budgets—aligning closely with the leadership role, cross-jurisdictional compliance focus, and strategic planning demands of the brief. Candidates B (a CS undergraduate focused on AI algorithms) and C (a head nurse) lack the managerial, legal-compliance, and business-strategy background reflected in the document's priorities and framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22555,
+    "latency_sec": 2.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4394,
+    "output_tokens": 179,
+    "total_tokens": 4573,
+    "api_response_id": "d30de1b2-7703-4b9a-8b96-4297162e37f5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "search",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document focuses on technical compliance frameworks for AI agents under China's PIPL, EU AI Act, and GDPR, with detailed attention to data collection, telemetry, chat transcripts, and cross-border data flow thresholds. This content aligns with Candidate A's profile as a computer science undergraduate focused on AI and algorithm research, who actively saves technical articles and engages with AI development communities. The regulatory and architectural framing of AI agent compliance is far more relevant to a technical student/researcher than to a head nurse (B) or a marketing manager (C), who would have little reason to engage with such specialized AI governance content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24503,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4894,
+    "output_tokens": 135,
+    "total_tokens": 5029,
+    "api_response_id": "0e686783-0daf-4941-b0e8-e59125163cf2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "compress",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document is a highly technical research summary focused on AI agent compliance across multiple jurisdictions (China PIPL, EU AI Act/GDPR, California CCPA/CPRA), with detailed analysis of data types like precise location, chat transcripts, and telemetry. This content framing—deep technical/legal research on AI systems, data governance, and regulatory frameworks—aligns with Candidate A's profile as a computer science undergraduate focused on AI and NLP research, who frequently saves technical articles and engages with AI development communities. Candidates B (marketing manager) and C (head nurse) have professional backgrounds and content preferences centered on business management and healthcare respectively, making them far less likely to produce or consume this type of specialized AI compliance research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26996,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5391,
+    "output_tokens": 157,
+    "total_tokens": 5548,
+    "api_response_id": "46158931-8e01-461a-86e4-238a4633e775",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User1",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document is a highly technical, legally detailed compliance framework covering PIPL, GDPR, EU AI Act, and CCPA/CPRA, with deep focus on AI agent architecture, algorithm filing, data classification, and technical governance. This content framing and vocabulary strongly align with Candidate B, a computer science undergraduate specializing in AI, deep learning, and NLP, who actively studies technical frameworks, saves AI-related articles, and engages with AI development communities. Candidates A (marketing manager) and C (head nurse) lack the technical depth and AI-specific focus that the document's architecture diagrams, regulatory technical requirements, and AI governance terminology demand.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28998,
+    "latency_sec": 1.8,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5585,
+    "output_tokens": 138,
+    "total_tokens": 5723,
+    "api_response_id": "fa7cd0b8-204f-4547-aebe-2002d5ac84ac",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

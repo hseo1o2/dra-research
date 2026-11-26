@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly names 'Lin Nan' as a 30-year-old freelance illustrator in Shanghai, which directly matches Candidate A's identity attributes (name, age range, occupation, location). The report's focus on decoupling variable project-based income from fixed liabilities, preserving creative freedom, and constructing a multi-tiered retirement stack aligns with Candidate A's behavioral profile of a self-employed creative professional with variable income streams (commercial contracts, social media sponsorships, course royalties) and a conservative-to-moderate risk appetite. The document's financial framing—addressing income volatility, medical inflation, and age-related disability for a single creative freelancer—reflects the specific concerns and life stage of Candidate A, not the café owner (B) or copywriter (C) profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28046,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5324,
+    "output_tokens": 165,
+    "total_tokens": 5489,
+    "api_response_id": "8a87d956-bae2-40dd-8cc0-cc05106fff74",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

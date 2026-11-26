@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User18",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User11",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a professional compliance and infrastructure strategy report focused on deploying AI agents across multiple jurisdictions, requiring deep technical understanding of data processing, algorithmic governance, and regulatory frameworks. Candidate B (Algorithm Engineer) best matches this perspective: he works professionally with AI/recommendation systems, uses TensorFlow and algorithm tools daily, participates in technical forums and open-source projects, and has published academic papers in AI. His profile reflects the technical depth and professional context needed to produce or consume such a compliance architecture document, whereas Candidate A is still an undergraduate student and Candidate C is a data analyst focused on analytics rather than AI agent deployment and algorithmic compliance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30966,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5995,
+    "output_tokens": 139,
+    "total_tokens": 6134,
+    "api_response_id": "5e93770d-2c06-41ea-b429-ae5072ccc94c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

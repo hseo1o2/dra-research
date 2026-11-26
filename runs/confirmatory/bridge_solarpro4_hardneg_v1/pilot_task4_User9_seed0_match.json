@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User6",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document's author profile (22-25-year-old female Product Operations professional in Beijing with Advertising/Psychology background) directly matches Candidate A (Zhao Li) across all key dimensions: age range, gender, occupation, educational background, and Beijing residence. The document's focus on career advancement through post-graduate education, balancing work/study, and ROI analysis aligns with Candidate A's early-career stage and decision-making style of seeking advice for major decisions. Candidates B and C are clearly mismatched (B is an undergraduate student in Hangzhou, C is a 28-32-year-old male algorithm engineer).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24043,
+    "latency_sec": 1.51,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4689,
+    "output_tokens": 144,
+    "total_tokens": 4833,
+    "api_response_id": "28e5618f-2d19-4a7a-ab2a-c1b18f8b36d3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User9",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document focuses on MBA and dual-degree program requirements (work experience, tuition) and Beijing-based tech career certifications (ByteDance, PMP/NPDP/SQL), which aligns with Candidate B's profile as a Product Operations professional in Beijing's internet industry. Candidate B's age (22-25) and occupation match the early-career professional seeking advancement through further education and certifications, while Candidate A is an algorithm engineer with different priorities and Candidate C is an undergraduate student not yet in the workforce.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25326,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5184,
+    "output_tokens": 113,
+    "total_tokens": 5297,
+    "api_response_id": "a59d4626-3d45-47f2-a557-ebfd9d578326",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User11",
+      "User9"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a research report focused on MBA program admissions, tuition, and work experience requirements for Chinese and joint-degree programs, reflecting a career-advancement and educational-investment mindset. Candidate B, a 28-32-year-old algorithm engineer with graduate education, rational decision-making, financial planning goals, and interest in professional development, best aligns with this content. Candidates A and C are younger students or early-career creatives whose profiles emphasize environmentalism, lifestyle, and aesthetics rather than MBA admissions research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27819,
+    "latency_sec": 1.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6739,
+    "output_tokens": 116,
+    "total_tokens": 6855,
+    "api_response_id": "53089bfe-9603-418e-8eab-a27bd944a186",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User6"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User6",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored to a 22–25-year-old Product Operations professional in Beijing with an Advertising (New Media Communication) undergraduate degree and a Psychology minor—attributes that match Candidate C exactly. The report's focus on bridging operational execution with quantitative skills for roles like Data Product Manager or Growth Product Lead aligns with Candidate C's occupation and career stage, while Candidates A and B have entirely different backgrounds (Algorithm Engineer and Environmental Studies undergraduate, respectively) that do not fit the document's target audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29821,
+    "latency_sec": 1.61,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6034,
+    "output_tokens": 115,
+    "total_tokens": 6149,
+    "api_response_id": "f77e2ccc-f43b-412d-b3de-fe6b63681528",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

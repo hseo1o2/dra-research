@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User9",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly titled as a self-improvement and emotional regulation plan for clinical psychology graduate students, and it references clinical modalities (CBT, DBT, ACT, MBSR, EFT) with clinician-level depth. Candidate C is a graduate student in Clinical Psychology, making her the direct target audience. Her profile also aligns with the document's framing: she studies psychology extensively, uses online learning platforms, values emotional well-being and self-regulation, and has interests in psychology books and mental health content. Candidates A and B do not match the clinical psychology graduate student identity or the specialized therapeutic focus of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26414,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5220,
+    "output_tokens": 133,
+    "total_tokens": 5353,
+    "api_response_id": "f837b4f7-1237-4ea9-99f5-93b03ad70a97",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

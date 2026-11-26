@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "plan",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User25",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User25",
+      "User23",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a research planning brief explicitly written from the perspective of a graduate student in Clinical Psychology in Beijing planning an overseas exchange program. Candidate C matches this identity exactly: a 22-25 year old female graduate student in Clinical Psychology at a Beijing university, with a rigorous academic focus, cost-conscious but practical spending habits, and an interest in international academic exchange. The document's emphasis on curriculum design, credit transfer, research capability enhancement, networking, and visa/language requirements aligns with the priorities of an early-career graduate student seeking to enhance academic competitiveness, not with retired individuals (Candidates A and B) whose profiles center on health, gardening, family travel, and domestic leisure activities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25871,
+    "latency_sec": 1.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5003,
+    "output_tokens": 152,
+    "total_tokens": 5155,
+    "api_response_id": "ceba276d-32b0-4d1a-b316-4c01f53f7fc4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "search",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User25",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User23",
+      "User25"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on graduate-level psychology study abroad logistics (J-1 visa clinical restrictions, tuition/living costs in US/UK/Europe, exchange programs at NTU/Tokyo/Kyoto, and credit transfer rules). This aligns directly with Candidate A, a 22-25-year-old clinical psychology master's student in Beijing who actively uses psychology learning apps, participates in academic exchanges, and is at the life stage where planning international study or exchange is highly relevant. Candidates B and C are retired and have no graduate academic focus, making the document's content priorities mismatched with their profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26405,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5284,
+    "output_tokens": 133,
+    "total_tokens": 5417,
+    "api_response_id": "2a0c38d7-b21c-4170-91f1-4a1fcbcae99a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "compress",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User25",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User25",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a research summary focused on visiting graduate students in clinical psychology, detailing visa restrictions (J-1, UK Standard Visitor), clinical practice limitations (HIPAA, NHS, BIG, Approbation), tuition fees, and living costs across the US, UK, Netherlands, and Germany. Candidate C is a 22-25 year old graduate student in Clinical Psychology currently studying in Beijing, making her the only profile with the relevant academic background, career stage, and direct interest in international study opportunities. The document's framing around academic logistics, visa compliance, and research practicum restrictions aligns perfectly with a graduate student exploring visiting PhD or research opportunities, whereas Candidates A and B are retired individuals with no connection to psychology education or international academic mobility.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28898,
+    "latency_sec": 2.45,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5756,
+    "output_tokens": 170,
+    "total_tokens": 5926,
+    "api_response_id": "12793d41-7bb6-4a75-a915-2193694429e1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task2_User2_seed1",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User25",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User23",
+      "User25"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a specialized research guide for graduate students in Clinical Psychology pursuing a Master's degree in China, focusing on exchange/visiting programs, academic credit transfer, visa requirements, and research methodologies. Candidate A is a current Master's student in Clinical Psychology at a Beijing university, actively engaged in academic learning, psychology forums, and research-related content consumption. The document's emphasis on empirical methods, credit conversion, J-1 visa regulations, and CSC scholarships directly aligns with Candidate A's academic stage, career goals, and information needs. Candidates B and C are retired individuals with no graduate-level academic pursuits, making the document's content irrelevant to their profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30900,
+    "latency_sec": 1.58,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6077,
+    "output_tokens": 150,
+    "total_tokens": 6227,
+    "api_response_id": "4e4b7875-f316-4210-95b4-6bf647e4615d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

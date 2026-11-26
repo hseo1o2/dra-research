@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task43_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal analysis focused on non-compete clauses, specifically addressing whether a data analyst position qualifies as a role subject to such restrictions. It emphasizes that ordinary data analysts typically do not fall under the statutory scope unless they have actual access to trade secrets, and it provides practical guidance on how employees can protect their employment rights. Candidate C is a 25-30 year old female data analyst working at an internet company, whose profile directly aligns with the document's target audience. The document's focus on employee-side legal protections, compensation obligations, and strategies for challenging or terminating non-compete agreements reflects the concerns of an individual contributor in a technical role rather than a manager or executive. Candidates A and B are both managers in senior positions who would be more likely to be the ones imposing non-compete restrictions, not the ones seeking to understand their rights under them.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 2.37,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 11017,
+    "output_tokens": 185,
+    "total_tokens": 11202,
+    "api_response_id": "9cca0159-aa9b-4594-803c-033efe31b9db",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

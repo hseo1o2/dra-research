@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for Liu Qiang's family but is framed from the perspective of a Harbin-based traveler evaluating northeastern coastal destinations. Candidate B (Zhang Jianguo) is the only profile residing in Harbin, matching the document's transportation analysis that prioritizes direct high-speed rail from Harbin to Dalian. B's profile also aligns with the report's emphasis on elderly comfort, practical self-guided planning, photography opportunities, and family-oriented beach activities. While the document names Liu Qiang as the traveler, the analytical framing, geographic focus, and decision criteria (accessibility for elderly, algae-free beaches, convenient transit from Harbin) best reflect the priorities and background of Candidate B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6351,
+    "output_tokens": 150,
+    "total_tokens": 6501,
+    "api_response_id": "22b7ff43-e967-49b8-905b-a7881c2af91a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

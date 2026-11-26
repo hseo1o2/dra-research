@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document explicitly targets a \"28–32-year-old freelance illustrator based in Shanghai\" with evening creative work, yoga/Pilates practice, and a 9:00 AM–10:00 AM or 4:30 PM workout window. Candidate A is the only Shanghai-based profile with yoga as a regular exercise type, a flexible/freelance-leaning lifestyle, and evening-focused creative work patterns. The report's emphasis on low-friction scheduling, integrating existing yoga/Pilates, and avoiding early-morning runs aligns with Candidate A's pragmatic, detail-oriented, self-improvement-oriented profile, whereas Candidates B and C are based in Harbin and Suzhou respectively, have different exercise routines (walking/jogging, fishing, cycling), and lack the Shanghai illustrator context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 1.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5702,
+    "output_tokens": 181,
+    "total_tokens": 5883,
+    "api_response_id": "fa90ab6f-04f2-4281-b103-ac2e6e5c5796",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

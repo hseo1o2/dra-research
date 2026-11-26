@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task32_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document's detailed, data-driven budget allocation (¥100,000 RMB split into furniture, appliances, and decor with specific product specs and citations) aligns with Candidate A's pragmatic, rational decision-making style and preference for thorough research and cost-performance optimization. The focus on a three-bedroom, one-living-room layout with a master bedroom, secondary bedroom/parents room, and study/flex room matches A's family structure (married with two children and a Labrador), while the emphasis on smart home appliances, pet-friendly materials (cat-scratch fabric), and high-quality durable goods reflects A's household needs and consumption characteristics. Candidates B and C are single with smaller apartments and no children, making the multi-bedroom family-oriented plan and budget scale less relevant to their profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6503,
+    "output_tokens": 172,
+    "total_tokens": 6675,
+    "api_response_id": "01e69e10-6df0-4ab0-b4a6-26fb12c5d9fd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

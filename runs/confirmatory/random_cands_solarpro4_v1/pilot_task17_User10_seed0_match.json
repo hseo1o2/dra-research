@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User15",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document's emphasis on a multi-generational family vacation with specific age-appropriate activities for an 8-year-old daughter who loves painting and a 5-year-old son interested in building toys, combined with the preference for Jiangnan cuisine and departure from Shanghai, directly mirrors Candidate A's family composition, children's interests, hometown background, and dietary preferences. Candidate A's profile as a pragmatic, detail-oriented manager who values quality family time and plans trips during school holidays aligns perfectly with the structured, comprehensive research planning approach shown in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24026,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4689,
+    "output_tokens": 120,
+    "total_tokens": 4809,
+    "api_response_id": "f3c751c4-a026-4b4c-afe6-ebea63f0a6c0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User10",
+      "User2"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The search queries focus on practical intercity travel logistics (HSR routes, driving times, transfers) for destinations like Shanghai, Ningbo, and Sanya, with explicit concern for elderly companions and family-friendly resorts. Candidate B is a married Shanghai-based father of two who frequently travels with his family, visits elderly parents in Suzhou, and prioritizes practical, cost-effective trip planning for multi-generational or family vacations. The queries' emphasis on transit convenience, elderly travel considerations, and resort amenities aligns closely with B's family-oriented, pragmatic travel style, whereas Candidates A and C are single, child-free, and more focused on cultural, psychological, or solo short-trip experiences without the elderly-care or family-resort framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25588,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5197,
+    "output_tokens": 156,
+    "total_tokens": 5353,
+    "api_response_id": "2d28bfd5-2985-498b-87b6-a1dc97319c1a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User10",
+      "User15"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on multi-generational family travel logistics (elderly + young children), detailed resort amenities (kids clubs, LEGO play areas, accessibility for seniors), and practical travel planning (driving vs HSR, beach conditions for families). Candidate B (Liu Qiang) is a married father of two young children (ages 5 and 8) with elderly parents, living in Shanghai, who takes family vacations twice a year and values practical, family-oriented travel planning. This aligns perfectly with the document's emphasis on accessibility for elderly, kids' activities, and Shanghai-based travel logistics. Candidates A and C are single young professionals without children or elderly care responsibilities, making them unlikely audiences for this family-centric travel research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28102,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5744,
+    "output_tokens": 165,
+    "total_tokens": 5909,
+    "api_response_id": "d8f597a5-1408-41a3-bef3-34e0fd2777e1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User2",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User15",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, pragmatic travel blueprint for a multi-generational family beach vacation departing from Shanghai, with specific attention to transit logistics, accessibility for elderly grandparents, and tailored activities for an 8-year-old girl interested in painting and a 5-year-old boy interested in building toys. Candidate A (Liu Qiang) matches this precisely: he is a Shanghai-based father with a daughter (8, likes painting) and son (5, likes building toys), married to a teacher, and his profile emphasizes rational, detail-oriented planning, family trips during school holidays, high-end resort preferences, and a Jiangnan/Shanghai cultural context. The document's structured comparison matrix, focus on cost-effective quality, and emphasis on balancing multiple family needs align with Liu Qiang's pragmatic, data-driven decision-making style and family-oriented travel behavior. Candidates B and C are single, childless, and lack the multi-generational family vacation framing and specific child profile details present in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30104,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6152,
+    "output_tokens": 208,
+    "total_tokens": 6360,
+    "api_response_id": "0b9133a7-e2e9-498e-9330-90f91ffa0f97",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

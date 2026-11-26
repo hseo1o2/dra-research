@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a customized 6-month art education plan for a 5-year-old named Xiaoyu, explicitly designed for home execution within an urban café context. Candidate A (Guo Yuan) is a café owner in Shanghai with a 5-year-old child named Xiaoyu, whose profile emphasizes art, design, and a creative café environment adorned with local artworks. The report's focus on multi-sensory development, emotional regulation, and process-oriented art aligns with her artistic background and values. In contrast, Candidate B is an AI entrepreneur with a daughter (not named Xiaoyu) and a tech-focused profile, while Candidate C is a marketing manager with two children (ages 8 and 5) and a more pragmatic, business-oriented mindset. Only Candidate A's identity, child's name, occupation, and artistic sensibilities match the document's specific framing and context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32175,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6192,
+    "output_tokens": 189,
+    "total_tokens": 6381,
+    "api_response_id": "a78905ff-b07d-430a-a7ef-8c840dea4e13",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

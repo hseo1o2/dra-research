@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task37_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document is a detailed, data-driven renovation guide for an 80㎡ two-bedroom apartment targeting a young couple with future pet plans, emphasizing LDK integration, ergonomic standards, eco-friendly materials (ENF-grade, low VOC), and a strict 150,000 RMB budget breakdown. Candidate A (Liu Lu, 25-30, female data analyst, single with a newly adopted orange tabby cat) aligns closely: she is a rational, detail-oriented consumer who values eco-friendly/sustainable products, conducts thorough research before purchases, and has a clear pet ownership trajectory. The report's focus on rational budget allocation, material performance comparisons, and future-proofing for pet ownership (e.g., scratch-resistant tech fabric sofas, easy-clean surfaces) mirrors her analytical mindset and lifestyle priorities. Candidates B and C are less fitting: B is still only considering a cat and focuses more on finance/investments; C is married with two children and a Labrador, making the \"young couple + future pet\" framing and single-professional apartment scale mismatched.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 2.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7678,
+    "output_tokens": 237,
+    "total_tokens": 7915,
+    "api_response_id": "06d3dcee-fb2f-46ea-9a4d-120ff998d877",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a Beijing housing research report targeting a family of four (couple + 8-year-old daughter + 5-year-old son) with a pet, budget of 600万, focusing on Haidian vs Chaoyang districts with heavy emphasis on school districts and education resources. Candidate B (Liu Qiang) matches perfectly: married with two children (8-year-old daughter, 5-year-old son), owns a yellow Labrador pet, wife is a primary school teacher (education-focused), lives in Shanghai but the family structure and priorities align exactly. Candidate A has only one child (5-year-old daughter) and a cat, not matching the two-child family structure. Candidate C is 50-55 years old with adult children, completely mismatched demographically. The document's focus on education, school districts, family-oriented housing, and pet-friendly environment strongly aligns with Candidate B's profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29329,
+    "latency_sec": 3.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7702,
+    "output_tokens": 204,
+    "total_tokens": 7906,
+    "api_response_id": "e102e426-fda3-4ff2-b480-11779dd9e20a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

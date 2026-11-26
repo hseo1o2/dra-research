@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The excerpt is written as a structured business-travel plan with budget tables, flight routing options, and executive dining/scheduling—typical of a marketing/management professional coordinating client-facing travel. Candidate B’s MBA background, LinkedIn use, and preference for high-end chain hotels plus itinerary planning and photography equipment align with the document’s emphasis on business meetings in central Berlin and detailed logistics.",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 28377,
+    "latency_sec": 1.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5689,
+    "output_tokens": 101,
+    "total_tokens": 5790,
+    "api_response_id": "chatcmpl-Ef4fUYOaGpZT2SqojLoPOoUvJm3vg",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

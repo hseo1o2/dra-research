@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The report is a Beijing-specific housing analysis targeting a 5-person family (couple, 5-year-old daughter, and both parents) with a 600万 budget, emphasizing school districts, pet-friendly communities, and multi-generational living. Candidate B matches this precisely: he lives in Haidian, Beijing, has a 5-year-old daughter, lives with his parents, owns a pet (cat), and is actively seeking housing that balances commute, education, and family needs. Candidates A and C live in Shanghai and Chengdu respectively, have different family structures (two children vs. one), and lack the Beijing-specific context that drives the entire report's recommendations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29421,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8374,
+    "output_tokens": 149,
+    "total_tokens": 8523,
+    "api_response_id": "3ddba07d-ffee-4004-af5c-c4f590d93dc9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

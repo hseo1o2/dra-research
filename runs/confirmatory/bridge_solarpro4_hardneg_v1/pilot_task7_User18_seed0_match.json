@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task7_User18_seed0",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive, structured business planning brief that emphasizes market research design, business plan frameworks, monetization feasibility, and risk management—priorities that align closely with Candidate A's MBA background in marketing and business management, his role as a marketing department manager, and his preference for in-depth analysis, case studies, and systematic planning. Candidate A's pragmatic, data-informed decision-making style and experience organizing campus activities (relevant to the university student target market) further match the brief's focus on actionable strategy and cross-functional execution. In contrast, Candidate B's data analyst profile and Candidate C's investment manager profile would more likely prioritize technical implementation details or financial modeling, respectively, rather than the holistic go-to-market and business plan framing presented here.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24473,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4722,
+    "output_tokens": 161,
+    "total_tokens": 4883,
+    "api_response_id": "040364ba-433d-40da-9eb7-40095b612adf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task7_User18_seed0",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document focuses on market research methodologies, sampling strategies, and unit economics (LTV/CAC, churn) in higher education and EdTech—topics that align with an investment manager's analytical, data-driven evaluation of business models and market viability. Candidate A's finance background, rational decision-making style, and preference for financial analysis content make them the most likely audience for this kind of market/economic assessment, whereas Candidates B and C have more product/operations or marketing-management orientations that are less directly aligned with the document's investment-oriented framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25646,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5099,
+    "output_tokens": 121,
+    "total_tokens": 5220,
+    "api_response_id": "4da8a07b-6b9f-4c96-b9e8-19b91ec6aee2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task7_User18_seed0",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed research planning log focused on EdTech market research, student demand for AI skills, pricing methodologies (Van Westendorp), and business plan frameworks for higher education startups. This content directly aligns with Candidate A's profile as a Marketing Manager at a foreign enterprise with an MBA, who regularly consumes market analysis reports, business management content, and focuses on market trends and innovative models. The document's emphasis on market research methodologies, pricing strategies, and business frameworks reflects the professional interests and content consumption patterns of a marketing professional engaged in strategic planning, rather than an investment manager (B) or data analyst (C) whose primary focus would be on financial analysis or data processing respectively.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6572,
+    "output_tokens": 151,
+    "total_tokens": 6723,
+    "api_response_id": "a5a5fe7b-1bfb-4752-9e41-8af4ca82a006",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task7_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven market research and business plan framework for an AI education platform, emphasizing quantitative methodologies (Van Westendorp PSM, Conjoint Analysis), segmentation, and technical product features like AI coding sandboxes and prompt engineering courses. Candidate B (Liu Lu, Data Analyst) best matches this perspective: she has a statistics background, works with data analysis tools daily, values evidence-based decision-making, and is actively upskilling in data science and AI-related certifications. Her professional focus on analytical rigor, product/tech trends, and career-oriented learning aligns closely with the report's emphasis on measurable research design, domain-specific AI execution, and the industry skills gap that the platform aims to address.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5900,
+    "output_tokens": 155,
+    "total_tokens": 6055,
+    "api_response_id": "047cb0bd-6762-481a-9672-53877a55a78e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task47_User17_seed0",
+    "stage": "plan",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User1",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User17",
+      "User23"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document is a research planning brief requesting a scientific exercise and lifestyle plan for a child, emphasizing evidence-based recommendations from medical organizations (WHO, ACSM, pediatric associations). Candidate B (Chen Fang) is a head nurse with medical background, has two children (one in high school, one in college), and her profile shows strong interest in health, nutrition (low-oil, low-salt recipes), and family-oriented activities. Her medical professional background aligns with the request's emphasis on evidence-backed medical sources, and her parental status matches the child-focused exercise plan request. Candidates A (undergraduate student) and C (retired civil servant) do not have children or medical professional backgrounds that would motivate this specific type of child health planning request.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22688,
+    "latency_sec": 1.48,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4407,
+    "output_tokens": 170,
+    "total_tokens": 4577,
+    "api_response_id": "9a45bd20-93aa-463c-8884-1f5e020ff13b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User17_seed0",
+    "stage": "search",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User1",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User1",
+      "User23"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document focuses on evidence-based public health guidelines for children and adolescents' physical activity, sedentary behavior, and sports safety (overuse injuries, burnout). Candidate A (Chen Fang) is a head nurse with a medical background who is a mother of two school-aged children, actively engages with health/nursing content, and prioritizes her children's well-being and healthy development. This aligns directly with the document's focus on youth health guidelines, injury prevention, and evidence-based recommendations for parents and health professionals. Candidates B and C lack the relevant professional background and family context (school-aged children) that would make this document particularly relevant to their needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24329,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4855,
+    "output_tokens": 147,
+    "total_tokens": 5002,
+    "api_response_id": "c3be9cc3-2b3c-4dab-8f16-fe3936d466ba",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User17_seed0",
+    "stage": "compress",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User1",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User17",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document is a comprehensive, professionally structured research summary on youth physical activity guidelines, covering WHO, US HHS, ACSM, and AAP recommendations with detailed clinical parameters (sets, reps, frequency, injury prevention). Candidate B (Chen Fang, 45-50, Head Nurse) best matches this content framing: her nursing background, health-focused content collection habits (saving articles on health, nursing, family education), and professional interest in evidence-based guidelines align with the document's clinical detail and organizational structure. The document's focus on children/adolescents (ages 5-17) also connects to her family status (two children in high school and college) and her interest in family health education. Candidates A and C lack the professional health/medical context that would make this detailed guideline synthesis most relevant to their needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26822,
+    "latency_sec": 1.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5609,
+    "output_tokens": 186,
+    "total_tokens": 5795,
+    "api_response_id": "501b69c1-1eff-46c0-906b-b6c7d7b09598",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User1",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User1",
+      "User17"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document is a comprehensive, evidence-based guide on children's and adolescents' exercise and lifestyle planning, citing WHO, ACSM, AAP, and CDC guidelines. Candidate C (Chen Fang, 45-50, Head Nurse) best matches this content: her professional nursing background aligns with the clinical/health focus, she has school-age children (high school and college) who fall within the 5-17 age range covered, and her content preferences include saving health, family education, and psychology articles. Her exercise habits (square dancing, walking, light yoga) and interest in health preservation also resonate with the guide's emphasis on lifelong healthy habits. Candidates A (retired, no school-age children) and B (college student, no children) lack the parental/professional stake in children's health planning that the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28824,
+    "latency_sec": 2.23,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9515,
+    "output_tokens": 182,
+    "total_tokens": 9697,
+    "api_response_id": "0f5c120d-c433-4e26-87f0-d81bdef89692",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

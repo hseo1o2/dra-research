@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document explicitly names 'Mr. Ma Jianping, Technical Director in Manufacturing from Suzhou, China' and references his eldest son's automotive engineering research in Germany, which directly matches Candidate B's profile. The itinerary's emphasis on smart manufacturing, automated vehicle production, and technical heritage sites aligns with Candidate B's background in mechanical engineering and Industry 4.0 interests, as well as his preference for business hotels with gyms and self-guided travel planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28271,
+    "latency_sec": 1.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5924,
+    "output_tokens": 103,
+    "total_tokens": 6027,
+    "api_response_id": "5ce003f2-8f1b-4e7c-9abc-042b5b74bf24",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

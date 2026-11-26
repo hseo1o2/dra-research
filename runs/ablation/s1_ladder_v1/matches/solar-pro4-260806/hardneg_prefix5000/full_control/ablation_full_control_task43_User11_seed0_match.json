@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically focused on non-compete agreements for algorithm engineers under PRC law, with detailed references to Hangzhou, Zhejiang Province, and technical concepts like proprietary source code, AI frameworks, and trade secrets. Candidate C is an algorithm engineer living in Hangzhou with a background in AI and recommendation systems from Zhejiang University, making them the direct target audience. The document's substantive functional review of whether an engineer qualifies as 'senior technical personnel' directly addresses concerns relevant to someone in Candidate C's position, while Candidates A (marketing manager) and B (data analyst) have different occupational focuses that don't align with the document's technical-legal framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 1.9,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5478,
+    "output_tokens": 142,
+    "total_tokens": 5620,
+    "api_response_id": "19cab84c-fc6a-46b9-9fe0-3ea7dad4b535",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

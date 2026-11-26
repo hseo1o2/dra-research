@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a structured, evidence-based self-help plan for emotion regulation that heavily references clinical psychology frameworks (CBT, DBT, MBCT, Gross's process model) and recommends academic courses and therapeutic workbooks. Candidate B, a graduate student in Clinical Psychology, has the professional background to both understand and value this level of clinical detail, and her behavioral profile (3 hours daily on psychology learning apps like Coursera/Zhihu, active in psychology forums, collecting psychology articles) directly mirrors the document's content priorities. Candidate A is a law student with only a psychology minor and casual interest, while Candidate C is a mechanical engineering graduate student with no psychology focus—neither would be the primary intended audience for a clinically-oriented emotion regulation system of this depth.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31881,
+    "latency_sec": 2.38,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9205,
+    "output_tokens": 164,
+    "total_tokens": 9369,
+    "api_response_id": "ac68b051-4b1c-4fcf-9c4a-aede910f8dc2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task47_User12_seed0",
+    "stage": "plan",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User16",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User25",
+      "User16",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed, evidence-based exercise plan for a 5-year-old daughter, emphasizing scientific guidelines, structured scheduling, and family participation. Candidate C is a 30-35-year-old AI entrepreneur with a 5-year-old daughter, living in Beijing, and demonstrates a data-driven, research-oriented mindset (Master's from Tsinghua, reads papers, values scientific approaches). His profile aligns perfectly with the request's focus on child development science, nutritional support, and creating lifelong healthy habits for his daughter. Candidates A and B are grandparents or have older children, making them unlikely to be seeking a plan specifically for a 5-year-old daughter.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26754,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5230,
+    "output_tokens": 146,
+    "total_tokens": 5376,
+    "api_response_id": "131898b5-2749-43de-904c-ec5e07329221",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User12_seed0",
+    "stage": "search",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User16",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User25",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document focuses on evidence-based pediatric guidelines (WHO, AAP, SHAPE America) covering physical activity, screen time, sleep, and fundamental movement skills for children under 5, with attention to exercise physiology topics like growth plate safety and thermoregulation. Candidate A (Zhang Yu) is a 30-35-year-old AI entrepreneur with a 5-year-old daughter, a strong technical/analytical background, and active fitness habits (running, gym, rock climbing), making him the most likely reader to seek out and engage with this type of structured, research-grounded child health and development content. Candidates B and C are older and less likely to prioritize this specific evidence-based early childhood physical activity framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28345,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5696,
+    "output_tokens": 156,
+    "total_tokens": 5852,
+    "api_response_id": "a0f9dcc2-f236-4c2c-83f0-7189b70264d0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User12_seed0",
+    "stage": "compress",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User16",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User12",
+      "User25"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User25",
+    "correct": false,
+    "reasoning": "The document focuses on WHO, AAP, and Chinese national guidelines for physical activity, screen time, and sleep for children aged 3-6, with particular emphasis on Chinese guidelines (中国人群身体活动指南 2021, 中国居民膳食指南 2022). Candidate C (Li Xiuying, 65-70, retired, grandmother) is the best match because: (1) she has a grandson aged 8 and strong family values, making child health guidelines highly relevant to her role as a grandmother; (2) her content preferences explicitly include collecting health and wellness articles, dietary tips, and exercise guides; (3) she actively uses WeChat and Xiaohongshu for health advice and participates in online health discussion groups; (4) her frugal, practical consumption style aligns with seeking authoritative public health guidelines rather than premium/tech-focused content. Candidates A and B are less aligned—A's child is in middle school (not the 3-6 age range), and B's profile is oriented toward AI/tech entrepreneurship with a younger daughter, making the Chinese public health guideline framing less central to their interests.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30838,
+    "latency_sec": 4.17,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7313,
+    "output_tokens": 260,
+    "total_tokens": 7573,
+    "api_response_id": "deb22226-c77c-49dc-bcfb-5a77e8ecc59d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task47_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User16",
+      "User25"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User12",
+      "User25"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a highly technical, evidence-based guide on early childhood physical activity and athletic development for a 5-year-old, citing WHO, AAP, ACSM, and Chinese guidelines with detailed physiological and safety considerations. Candidate B is a 30-35-year-old AI entrepreneur with a 5-year-old daughter, a master's degree, and a data-driven, rational decision-making style who values high-quality products and family health—making him the most likely audience for such a scientifically rigorous, child-development-focused report. Candidates A and C have older children or are retired with different priorities, and neither matches the specific age-5 child focus or the technical depth of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32840,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6436,
+    "output_tokens": 150,
+    "total_tokens": 6586,
+    "api_response_id": "a86e80c3-3395-4084-a68b-914f7f159f2d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

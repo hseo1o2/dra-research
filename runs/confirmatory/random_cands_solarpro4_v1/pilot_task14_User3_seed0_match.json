@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "plan",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User15",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User3",
+      "User7"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document's user is an undergraduate student in Chengdu with a tight daytime academic/lab schedule, limited budget (basic running shoes, no expensive gear), and a pragmatic goal of finishing a marathon safely. Candidate B matches all these key attributes: he is a 17-20 year old undergraduate in Mechanical Engineering living in a Chengdu campus dormitory, comes from a frugal farming family, prioritizes cost-effectiveness, and has a tight daytime schedule with evenings for study. His exercise profile (occasional jogging, ping-pong, campus-based activities) and preference for self-guided, budget-conscious approaches align with the beginner marathon plan's framing. Candidates A and C are based in Beijing, are not undergraduate students in Chengdu, and have different lifestyle profiles that don't match the document's specific constraints.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22775,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4442,
+    "output_tokens": 180,
+    "total_tokens": 4622,
+    "api_response_id": "49d938c0-1472-451b-acd7-7042409cbafe",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "search",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User15",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User7",
+      "User3"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User7",
+    "correct": false,
+    "reasoning": "The document focuses on beginner marathon training using the Galloway run/walk method, dynamic warm-up routines, and budget-friendly DIY electrolyte drinks. Candidate B (Xu Yang) is the best match because he is an active runner (twice a week, 4km) who recently started yoga, has a rational/cost-effective consumption style that aligns with the DIY electrolyte and budget focus, and his graduate-level analytical background fits the methodical, data-informed framing of training plans and pace ratios. Candidate A's exercise profile (yoga, Pilates, occasional jogging) and introverted, culture-focused lifestyle don't align with marathon training priorities, while Candidate C's primary sport is ping-pong with only occasional jogging, making him a weaker fit for this running-centric content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23993,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4822,
+    "output_tokens": 175,
+    "total_tokens": 4997,
+    "api_response_id": "1e7471d4-3c64-4783-822e-9032582e198f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "compress",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User15",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User15",
+      "User3"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": false,
+    "reasoning": "The document's search queries explicitly include 'budget friendly running nutrition hydration college students marathon,' directly aligning with Candidate A's profile as a graduate student who tracks expenses, prioritizes cost-effective spending, and exercises regularly. The detailed, data-driven training plan with mileage tables and evidence-based injury prevention reflects A's analytical, research-oriented mindset and preference for structured, factual content. While Candidate B shares some interests, the college student budget focus and systematic training framework best match A's student status and methodical decision-making style.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27574,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5940,
+    "output_tokens": 114,
+    "total_tokens": 6054,
+    "api_response_id": "bd0f6f10-1d1b-4be5-9bc5-174e3710757d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User15",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User7",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document explicitly references an undergraduate schedule in Chengdu with campus living, lab commitments, and budget-conscious training using standard running shoes and free smartphone timers—details that align precisely with Candidate A's profile as a mechanical engineering undergraduate living in a Chengdu dormitory, prioritizing cost-effectiveness, and exercising near campus facilities like the botanical garden. The injury-prevention framing, conservative progression, and emphasis on safe completion over performance also match Candidate A's pragmatic, diligent personality and stress-relief exercise goals, whereas Candidates B and C are Beijing-based graduate students or freelance writers with different lifestyles, exercise routines, and priorities that don't align with the document's specific contextual anchors.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29576,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6488,
+    "output_tokens": 143,
+    "total_tokens": 6631,
+    "api_response_id": "e39f8e2f-005e-469e-b672-f76a5db95d36",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

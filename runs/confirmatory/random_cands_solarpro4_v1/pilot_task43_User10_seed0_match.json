@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal research brief written from the first-person perspective of a former Marketing Manager at a foreign enterprise in Shanghai facing a non-compete restriction. Candidate B (Liu Qiang) directly matches this identity: he is a 30-35 year old male Marketing Department Manager in a foreign enterprise, based in Shanghai's Pudong New Area, with an MBA background. The document's focus on PRC Labor Contract Law, non-compete enforceability, compensation obligations, and actionable defense strategies reflects a professional concerned with employment rights and legal risk mitigation—consistent with a mid-career marketing manager navigating post-employment restrictions. Candidates A (Technical Director in manufacturing, Suzhou-based) and C (undergraduate environmental studies student in Hangzhou) do not match the professional context, location, or legal concern framing of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24402,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4696,
+    "output_tokens": 183,
+    "total_tokens": 4879,
+    "api_response_id": "27cafbce-016e-4f01-ba45-101f8f4fee10",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User22",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on PRC Labor Contract Law non-compete provisions (Articles 23-24), Shanghai court practices, and trade secret protection for Marketing Managers and senior executives. Candidate A is a Marketing Department Manager in a foreign enterprise based in Shanghai, making him the most directly relevant audience. His professional role, location, and MBA background align with the legal compliance and competitive risk concerns addressed in the document. Candidates B (manufacturing technical director) and C (environmental studies student) have no professional connection to marketing non-compete issues or Shanghai employment law.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25471,
+    "latency_sec": 3.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5637,
+    "output_tokens": 130,
+    "total_tokens": 5767,
+    "api_response_id": "ad0514c1-687a-441f-8672-524ba495aff9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on PRC non-compete law, specifically addressing whether Marketing Manager/Director roles qualify for post-termination restrictions based on trade secret access and business scope overlap. This legal analysis directly serves a marketing department manager in a foreign enterprise who needs to understand enforceability of non-compete clauses for their position. Candidate B (Liu Qiang) matches this profile perfectly: he is a Marketing Department Manager in a foreign enterprise, based in Shanghai (where the document's court analysis is centered), and his content preferences include business management articles and market analysis reports. The document's practical, compliance-oriented framing aligns with his pragmatic, detail-oriented decision-making style and his need for industry-specific legal guidance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28642,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6044,
+    "output_tokens": 148,
+    "total_tokens": 6192,
+    "api_response_id": "e0b98b3c-4108-44f4-ab44-cf6de5764fec",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User6",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis focused on non-compete agreements for foreign enterprise marketing personnel in Shanghai, directly matching Candidate C's profile as a Marketing Department Manager in a foreign enterprise based in Shanghai's Pudong New Area. The document's emphasis on legal enforceability, compensation standards, and defense strategies for a Marketing Manager facing non-compete restrictions aligns with Candidate C's professional context and MBA background in marketing and business management. The Shanghai-specific judicial practice focus also corresponds to Candidate C's residence in Shanghai and Jiangnan cultural background.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30644,
+    "latency_sec": 1.56,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5923,
+    "output_tokens": 122,
+    "total_tokens": 6045,
+    "api_response_id": "041d95ee-f33b-4e4b-a303-d447b863838c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

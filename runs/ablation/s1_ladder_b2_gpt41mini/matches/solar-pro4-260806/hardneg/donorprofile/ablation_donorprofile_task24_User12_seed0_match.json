@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a structured, pragmatic insurance advisory report focused on risk assessment, product comparison, budget control, and rational decision-making for a family property purchase. Candidate C (Liu Qiang) is a marketing manager in a foreign enterprise with an MBA, a family with two children, and a pragmatic, detail-oriented, data-driven decision-making style that values cost-effectiveness and comprehensive coverage—aligning closely with the report's analytical framing and family-oriented insurance needs. Candidates A and B have profiles (creative copywriter; AI entrepreneur focused on tech) that are less aligned with the practical, family-risk-management perspective of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27934,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7190,
+    "output_tokens": 137,
+    "total_tokens": 7327,
+    "api_response_id": "aa05d91f-6487-40b6-a677-cb83c71a95f9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

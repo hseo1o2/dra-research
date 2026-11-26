@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task37_User20_seed0",
+    "stage": "write",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User20",
+    "correct": true,
+    "reasoning": "The document emphasizes a **Warm Japandi/Modern Natural** aesthetic, **pet-friendly design** (cat-centric features), **eco-friendly materials**, and **space optimization** for a young urban couple in Shanghai. Candidate A (Xu Ke) aligns most closely: he is a 24–28-year-old copywriter in Shanghai with a cat, values **literature/art**, and prioritizes **creative inspiration** in his living environment. The document’s focus on **low-VOC materials** and **pet-integrated design** matches his **eco-consciousness** (implied by his artistic sensibilities) and **cat ownership**. While Candidate C (freelance illustrator) shares artistic traits, the document’s **practical budgeting** (150,000 RMB) and **open-plan social hub** better suit Candidate A’s **copywriting career** (requiring collaborative spaces) than Candidate C’s solitary creative workflow. Candidate B (café owner) is less relevant due to her **multi-pet household** and **industrial-style preferences**, which diverge from the document’s **minimalist, natural aesthetic**.",
+    "model": "solar-pro",
+    "prompt_chars": 31046,
+    "latency_sec": 2.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6630,
+    "output_tokens": 264,
+    "total_tokens": 6894,
+    "api_response_id": "e7e3eefe-06e9-45e4-904f-8adfb81d77aa",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "plan",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User3",
+      "User23"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document is a research planning brief written from the perspective of a 40-45-year-old entrepreneur based in Shanghai with a Bachelor's in Economics from Zhejiang University and an MBA from Fudan University, seeking to enhance strategic leadership and technical capabilities through executive education. Candidate A (Huang Zhi) matches these attributes exactly: same age range, occupation as an entrepreneur, identical educational background (Zhejiang University Economics + Fudan MBA), and based in Shanghai. The document's focus on executive MBA programs, data analytics, business transformation, ROI analysis, and balancing work/life commitments aligns with Candidate A's pragmatic, business-oriented decision-making style and his need for advanced professional development. Candidates B (17-20-year-old undergraduate student) and C (60-65-year-old retired civil servant) do not match the professional context, age, or educational/occupational profile described in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24672,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4783,
+    "output_tokens": 203,
+    "total_tokens": 4986,
+    "api_response_id": "686927a0-58c8-4c97-91e0-e8cdee23bf17",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "search",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User21",
+      "User23"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document focuses on high-end executive MBA programs (CEIBS Global EMBA, Tsinghua-INSEAD EMBA, INSEAD GEMBA, Wharton EMBA, Stanford LEAD) with detailed information on tuition fees, rankings, admission requirements, and curriculum. This content is clearly targeted at mid-to-senior career professionals considering executive education for career advancement. Candidate B (Huang Zhi, 40-45, entrepreneur with an MBA from Fudan) is the only profile that matches this demographic—he has the professional background, age, and business-oriented content preferences (collecting articles on business trends, corporate management, leadership) that align with someone researching executive MBA programs. Candidates A (17-20 undergraduate) and C (60-65 retired civil servant) are mismatched in life stage, career context, and content interests.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25740,
+    "latency_sec": 2.11,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5186,
+    "output_tokens": 186,
+    "total_tokens": 5372,
+    "api_response_id": "2302c8d2-24c6-462c-a24c-11415290a456",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "compress",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User3",
+      "User21"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document focuses on high-level executive MBA programs (CEIBS Global EMBA, Tsinghua-INSEAD TIEMBA) with detailed tuition, ranking, and admissions information, reflecting a professional audience evaluating advanced business education. Candidate C is a 40-45 year old entrepreneur with an MBA from Fudan University, making them the most likely reader interested in executive education options, career advancement, and program comparisons. Candidates A (retired civil servant) and B (undergraduate student) have no relevant background or interest in executive MBA programs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28314,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7040,
+    "output_tokens": 127,
+    "total_tokens": 7167,
+    "api_response_id": "bf20901d-e572-4c5f-be4f-7c53b743da5e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User21",
+      "User23"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document is a strategic analysis of executive education programs tailored for an established Shanghai entrepreneur aged 40-45 with a Zhejiang University economics degree and Fudan MBA—attributes that exactly match Candidate B. The report's focus on advanced technical competence, elite capital networks, and cross-border strategic vision aligns with Candidate B's entrepreneurial profile, business acumen, and international travel patterns, while Candidates A and C represent entirely different life stages and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30316,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5973,
+    "output_tokens": 102,
+    "total_tokens": 6075,
+    "api_response_id": "2dc867fe-d823-44e6-a9ea-940e21d391c8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

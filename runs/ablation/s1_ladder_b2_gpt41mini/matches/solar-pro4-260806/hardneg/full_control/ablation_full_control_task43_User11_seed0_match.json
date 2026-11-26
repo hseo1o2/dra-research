@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal analysis focused specifically on algorithm engineers' non-compete obligations under Chinese labor law, covering technical role classification, compensation rights, and case precedents. Candidate C is an algorithm engineer with a computer science/AI background, making this document directly relevant to their professional concerns. The report's emphasis on technical position classification, core algorithm access, and practical legal guidance aligns with the career-focused, technically-oriented profile of an algorithm engineer. Candidates A (marketing manager) and B (data analyst) have different professional contexts that would not make this specialized legal analysis as directly applicable to their primary concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26855,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6845,
+    "output_tokens": 132,
+    "total_tokens": 6977,
+    "api_response_id": "4345c9e7-c972-4e83-afff-c61bf14dfe27",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

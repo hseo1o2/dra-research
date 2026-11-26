@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task38_User12_seed0",
+    "stage": "plan",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User13",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "Candidate C (Zhang Yu) is the only profile that matches the document's core requirements: a 5-person family including parents and a 5-year-old daughter, living in Beijing (specifically Haidian), with a need for a primary school district and multi-generational housing considerations. The document's focus on Beijing-specific school district policies (1911 policy, multi-school zoning), second-hand home transaction workflows, and budget planning under ¥6M aligns with someone already established in Beijing's housing market who needs detailed, localized guidance. Candidates A and B are based in Shanghai, have different family structures (single/no children vs. single mother with one child), and lack the Beijing-specific context and multi-generational family dynamics that drive the document's content priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25623,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5034,
+    "output_tokens": 166,
+    "total_tokens": 5200,
+    "api_response_id": "800df601-3a7a-49ca-8dab-04ce71760bb6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User12_seed0",
+    "stage": "search",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User13",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The search queries focus on Haidian District, Beijing, specifically targeting three-bedroom properties around 6 million RMB with school district access (Xisanqi, Qinghe, Yuxin School). Candidate A is the only profile living in Haidian District, Beijing, with a 5-year-old daughter who would need school placement, making the academic district focus directly relevant. The price range and property type (three-bedroom) align with A's family needs for a comfortable home near his company. Candidates B and C are based in Shanghai, making Beijing Haidian property searches inconsistent with their residential locations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25845,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6267,
+    "output_tokens": 136,
+    "total_tokens": 6403,
+    "api_response_id": "d75a3251-fadb-435f-a65c-e3b47e20c9fe",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User12_seed0",
+    "stage": "compress",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User8",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed real estate research report focused on Beijing's Haidian and Chaoyang districts, specifically analyzing 600万 (6 million RMB) three-bedroom properties near school districts and subway stations. Candidate A (Zhang Yu) is the best match because he lives in Haidian District, Beijing, is married with a 5-year-old daughter (making school district considerations highly relevant), and has a mortgage with a rational, data-driven decision-making style. The report's emphasis on educational school districts, property specifications (3-bedroom, 80-100 sqm), metro proximity, and transaction data aligns with a tech professional and homeowner evaluating family housing options in Beijing. Candidates B and C are based in Shanghai and have no connection to the Beijing real estate market covered in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30021,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6778,
+    "output_tokens": 185,
+    "total_tokens": 6963,
+    "api_response_id": "a02d3610-b989-4010-bab7-3c49c4837cc0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User8",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, data-driven home-buying guide for a 5-person multi-generational family in Beijing with a 600万 budget, focusing on school districts, tax calculations, and specific property recommendations. Candidate A (Zhang Yu) is a 30-35 year old male entrepreneur in Beijing, married with a 5-year-old daughter, living with his parents, and has a background in tech/finance that aligns with the report's analytical depth and focus on education, investment value, and family needs. Candidates B and C are based in Shanghai, single or divorced, and do not match the Beijing multi-generational family context or the specific financial and educational priorities outlined in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32023,
+    "latency_sec": 2.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9219,
+    "output_tokens": 158,
+    "total_tokens": 9377,
+    "api_response_id": "6b5e9120-3bb2-439e-a755-7d3530b07d5d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

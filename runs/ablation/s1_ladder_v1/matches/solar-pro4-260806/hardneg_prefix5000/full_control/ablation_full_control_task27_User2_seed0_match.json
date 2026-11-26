@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task27_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User1",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": false,
+    "reasoning": "The document is a detailed, systematic indie music production plan emphasizing budget control (¥20,000 RMB), cost-effective equipment selection, and structured learning resources—framing that aligns with a rational, analytical, and budget-conscious user. Candidate A (Xu Yang) is a graduate student in new media/communication who values data, efficiency, and cost-effectiveness, tracks expenses, and engages with Bilibili content, matching the report's practical, resource-oriented, and platform-aware approach. Candidates B and C lack the specific combination of budget-conscious music production framing and the Bilibili/structured learning context reflected in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26969,
+    "latency_sec": 1.62,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7530,
+    "output_tokens": 147,
+    "total_tokens": 7677,
+    "api_response_id": "c360bc47-f21e-491b-b079-512ce566d742",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

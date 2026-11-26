@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a structured business-leisure trip plan from Shanghai to Berlin with a strict ¥30,000 budget, emphasizing high-end chain hotels in central Berlin, business meeting venues, co-working spaces, and a detailed day-by-day itinerary with cost breakdown. This framing aligns closely with Candidate A (Liu Qiang), a marketing manager at a foreign enterprise who travels for business twice a year, values cost-effectiveness and quality, prefers high-end chain hotels for business trips, and is detail-oriented and pragmatic in planning. The document's focus on balancing business meetings with leisure, professional workspaces, and budget-conscious yet comfortable travel matches Liu Qiang's profile as an efficient, planning-oriented business traveler who combines Eastern and Western thinking. Candidates B and C have different priorities—B is a café owner focused on design, coffee culture, and boutique accommodations, while C is a frugal investment manager who prefers mid-to-high-end hotels with gyms and focuses on financial investments rather than business meeting logistics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24705,
+    "latency_sec": 2.44,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4846,
+    "output_tokens": 213,
+    "total_tokens": 5059,
+    "api_response_id": "6d9d3960-f625-4a63-9d7d-1ae952c366bc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel logistics (flight prices, airport transfers, hotel closures, museum and Reichstag opening hours) with a planning-oriented, detail-oriented framing. Candidate A is a pragmatic, detail-oriented marketing manager who plans family trips twice a year, values cost-effectiveness and quality, and researches destinations thoroughly—matching the document's emphasis on schedules, prices, and operational status. Candidates B and C have different priorities (B focuses on finance/investments and frugal domestic travel; C is an artistic café owner focused on coffee culture and boutique experiences), making A the best match for this travel-planning content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26109,
+    "latency_sec": 2.44,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5342,
+    "output_tokens": 135,
+    "total_tokens": 5477,
+    "api_response_id": "caf6126f-db5e-47c4-aac6-a44de6d4fe70",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User10",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document is a detailed, budget-conscious travel planning summary for a Shanghai-based traveler (PVG departure) planning a 7-night Berlin trip, with emphasis on flight options, ground transportation, and cost breakdowns. Candidate A (Guo Yuan) is a Shanghai-based café owner who travels 3-4 times a year, prefers independent travel with in-depth experiences, values boutique/design-focused accommodation, and is detail-oriented and budget-aware—aligning well with the document's framing of comparing airlines, transit passes, and total cost estimates. Candidates B and C are more business/family-oriented or finance-focused, with travel patterns and priorities that don't match the document's leisure/independent-travel planning style as closely.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28619,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6451,
+    "output_tokens": 156,
+    "total_tokens": 6607,
+    "api_response_id": "5bca2e11-6ed2-4378-999a-7011161e3306",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User10",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a structured business-leisure travel plan emphasizing flight routings, high-end chain hotels with executive lounges and meeting facilities, and professional workspaces—priorities that align with Candidate B's profile as a marketing manager in a foreign enterprise who travels for business, values cost-effectiveness and service quality, and prefers high-end chain hotels. Candidate A (café owner) would focus more on coffee culture, boutique design, and leisure/art experiences rather than corporate meeting logistics, while Candidate C (investment manager) leans toward frugality, cost-effectiveness, and domestic travel, making the premium international business itinerary less characteristic of his preferences.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30621,
+    "latency_sec": 2.65,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6423,
+    "output_tokens": 143,
+    "total_tokens": 6566,
+    "api_response_id": "74ca2bdc-2d76-4af9-8cec-c8892e379cd5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

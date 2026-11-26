@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task27_User14_seed0",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is a research planning brief from a freelance illustrator planning to produce an independent music album, which directly matches Candidate A's identity as a freelance illustrator with creative pursuits. Candidate A's profile shows active engagement on Bilibili (uploading drawing process videos), Instagram, and Weibo—platforms explicitly mentioned in the document's promotional strategy. The document's emphasis on visual content integration using illustration background, budget-conscious but quality-focused equipment purchasing, and structured planning aligns with Candidate A's rational consumption style, artistic background, and preference for integrating multiple creative mediums. Candidate B is a writer (not illustrator) and Candidate C is a café owner, neither matching the core identity and creative context of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24271,
+    "latency_sec": 2.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4744,
+    "output_tokens": 154,
+    "total_tokens": 4898,
+    "api_response_id": "f3009261-ab4e-4266-a3af-daec315b2b7c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task27_User14_seed0",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": false,
+    "reasoning": "The document focuses on music distribution platforms (NetEase Cloud Music, Tencent Music), streaming services (Spotify), and audio equipment pricing—topics aligned with a freelance creative professional who researches tools and platforms for content creation. Candidate C (Qiu Wen, freelance writer) shares the most relevant profile: she is a creative freelancer who values research-driven, rational consumption, actively collects articles on culture and creative industries, and engages with content creation ecosystems. Her introverted, detail-oriented nature and habit of saving in-depth articles on cultural and social topics match the analytical, platform-policy-focused framing of the document. Candidates A and B are less aligned—A is an illustrator focused on visual art tools, and B is a café owner whose interests center on coffee culture and physical business operations rather than music distribution and streaming platform mechanics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24675,
+    "latency_sec": 11.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5396,
+    "output_tokens": 184,
+    "total_tokens": 5580,
+    "api_response_id": "ee0bf515-be31-4b0a-bda3-75321cdb8d1f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task27_User14_seed0",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User15",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document's focus on detailed audio equipment research (microphones, interfaces, MIDI keyboards) and Bilibili tutorial searches aligns with Candidate C's profile as a freelance illustrator who actively uses Bilibili for creative content, invests in quality tools and equipment, and engages with artistic communities. The technical, gear-oriented research approach matches an artist seeking to upgrade their creative toolkit, whereas Candidates A and B have different primary interests (coffee business and writing, respectively) that don't align with this audio equipment research focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27847,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7289,
+    "output_tokens": 116,
+    "total_tokens": 7405,
+    "api_response_id": "28b35695-4cc4-4df8-bfd8-f5289fcc4bb6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task27_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User13",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User15",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly addresses an 'established illustrator' with 'visual storytelling skills' and frames the album project as a way to combine cohesive artwork with music, which directly matches Candidate A's identity as a freelance illustrator. The budget framing (¥20,000 RMB), equipment sourcing via JD.com/Tmall, and Bilibili learning resources align with Candidate A's Chinese urban context, online shopping habits, and existing Bilibili presence. Candidate B is a writer with different content priorities, and Candidate C is a café owner whose profile doesn't match the illustrator-centric framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29849,
+    "latency_sec": 3.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6412,
+    "output_tokens": 129,
+    "total_tokens": 6541,
+    "api_response_id": "f33f551f-09f3-45a8-8f99-87dd382c7cff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

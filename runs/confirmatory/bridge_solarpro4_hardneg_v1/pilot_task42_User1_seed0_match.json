@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "plan",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured research planning brief focused on legal compliance (PIPL, GDPR, CCPA/CPRA) for an AI Agent application, with emphasis on cross-border data transfers, risk control, and budget-conscious implementation. Candidate A (Tang Jing) is an undergraduate law student in Beijing with strong legal training, interest in both Chinese and Western legal systems, experience in debate and mock court, and a detail-oriented, research-driven decision-making style. Her profile aligns closely with the document's legal framing, regulatory focus, structured compliance roadmap, and emphasis on cost-effective, actionable guidance. Candidates B and C are technology/engineering-focused profiles with no legal compliance background, making them poor matches for a document centered on privacy law analysis and regulatory compliance strategy.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24704,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4776,
+    "output_tokens": 165,
+    "total_tokens": 4941,
+    "api_response_id": "c88f8fb5-079c-432e-8d33-7759c4e2562c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "search",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User22",
+      "User4"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document focuses on regulatory compliance frameworks (PIPL, EU AI Act, GDPR, CAC cross-border data flow provisions) with detailed attention to legal thresholds, notification timelines, and jurisdictional requirements. This content framing aligns with Candidate C, a law student whose profile emphasizes legal research, case analysis, and interest in regulatory frameworks and judicial reforms. Candidates A and B are technical/engineering-focused profiles whose content preferences center on AI algorithms, manufacturing technology, and practical engineering applications rather than legal compliance analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26652,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5276,
+    "output_tokens": 111,
+    "total_tokens": 5387,
+    "api_response_id": "3923052f-9dad-466b-8014-f02d746c3bf4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "compress",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document is a highly technical research summary focused on AI agent compliance across multiple jurisdictions (China PIPL, EU AI Act/GDPR, California CCPA/CPRA), covering data types like precise location, chat transcripts, and telemetry. Candidate A (Li Chen) is a computer science undergraduate specializing in AI, deep learning, and NLP, with behavioral patterns showing heavy use of programming tools, technical blogs, GitHub, and a strong interest in AI technology and practical application cases. This technical background and AI-focused interests align directly with the document's subject matter and depth. Candidate B is a law student whose profile emphasizes legal study and case analysis but lacks the technical AI/engineering context that frames the document's approach to compliance architecture. Candidate C is a manufacturing technical director whose interests center on mechanical engineering, Industry 4.0, and smart manufacturing rather than AI agent data compliance. Therefore, Candidate A best matches the document's technical perspective and content priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29145,
+    "latency_sec": 2.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5773,
+    "output_tokens": 210,
+    "total_tokens": 5983,
+    "api_response_id": "82591d90-cb07-499f-b99b-d47dadc36ed4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a legal compliance report focused on multi-jurisdictional data protection and AI governance frameworks (PIPL, GDPR, CCPA/CPRA), using precise legal citations, statutory article references, and regulatory terminology. Candidate A is an undergraduate law student with a strong legal background, active engagement in legal forums and case discussions, and a documented interest in in-depth legal and political analyses—making this regulatory compliance content directly aligned with her academic focus and information preferences. Candidates B and C are technology/engineering professionals whose content preferences center on technical implementation, programming, and manufacturing, which would not be the primary audience for a legally framed compliance document of this nature.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31147,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5967,
+    "output_tokens": 145,
+    "total_tokens": 6112,
+    "api_response_id": "a8c94e86-1596-4640-aaf2-59fa5770df66",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

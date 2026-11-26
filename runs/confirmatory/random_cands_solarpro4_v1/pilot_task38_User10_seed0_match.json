@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User11",
+      "User6"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, structured research planning brief for purchasing a second-hand home in Beijing with a ¥6M budget, explicitly mentioning a family of four (wife is a primary school teacher, 8-year-old daughter, 5-year-old son) plus a dog, with priorities on education, subway access, and parks in Chaoyang/Haidian districts. Candidate A (Liu Qiang) matches this exactly: married with two children of the same ages, wife is a primary school teacher, has a Labrador, focuses on education quality and family logistics, and exhibits a pragmatic, detail-oriented decision-making style suited to a comprehensive transaction and policy analysis report. Candidates B and C do not match the family structure, children's ages, spouse's profession, or the specific home-buying context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26606,
+    "latency_sec": 1.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5241,
+    "output_tokens": 180,
+    "total_tokens": 5421,
+    "api_response_id": "71f28d6d-78c3-4333-8c61-dc492d347249",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing's Haidian and Chaoyang districts, specifically analyzing second-hand housing prices (600-700万 range, 80-100平), school district policies (1911/630 policies, six-year academic seat rules), and neighborhood comparisons. This content strongly aligns with Candidate B (Liu Qiang), a 30-35 year old married father with two school-age children (8 and 5 years old), living in a major city, who would be actively researching educational housing options and school enrollment policies. Candidate A is a student in Hangzhou with no relevance to Beijing property markets, and Candidate C is a single tech worker renting in Hangzhou who has no immediate need for school district housing or family-oriented property research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25755,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6398,
+    "output_tokens": 180,
+    "total_tokens": 6578,
+    "api_response_id": "6df3c202-ce1a-4837-9f7f-d954e70967b6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed Beijing second-hand housing market analysis focused on a ¥6M budget for 80-100 sqm units, with emphasis on family-oriented factors like layout efficiency (得房率), building age, subway access, parks for dog walking, and commercial facilities. Candidate B (Liu Qiang) is a 30-35 year old married father with two children and a Labrador, living in a high-end Shanghai community, who values quality of life, pragmatic cost-effectiveness, and family-friendly amenities—all aligning with the document's focus on practical housing metrics, pet-friendly environments, and family needs. Candidates A (student) and C (single renter) lack the financial capacity and family-oriented priorities reflected in this detailed home-buying research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29623,
+    "latency_sec": 2.13,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6993,
+    "output_tokens": 169,
+    "total_tokens": 7162,
+    "api_response_id": "a7a0a86c-990e-45dc-bf3f-1387fa04f0d2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User6",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User10",
+      "User6"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The report is explicitly tailored to a four-person family (couple, 8-year-old daughter, 5-year-old son) with a Labrador, a wife who is a primary school teacher, and a 600万购房预算—details that precisely match Candidate B's profile (Liu Qiang, married with two children of those exact ages, wife is a primary school teacher, owns a yellow Labrador). The document's deep focus on school district policies (海淀1911/朝阳630), mid-tier school placement risks, and family-oriented trade-offs between education, parks, and commute aligns with a parent making a real home purchase decision, not a single tech worker (A) or a student (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31625,
+    "latency_sec": 2.2,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10375,
+    "output_tokens": 165,
+    "total_tokens": 10540,
+    "api_response_id": "14819a32-9ad2-4308-ae53-0ee008969a34",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

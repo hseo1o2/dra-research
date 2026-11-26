@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The report is explicitly tailored for a 25-30-year-old female data analyst in Shanghai with a statistics background and conservative risk appetite, which directly matches Candidate C's profile (Liu Lu: 25-30, female, data analyst, statistics major, Shanghai-based). The document's focus on Individual Pension Account contributions, guaranteed annuity products, and long-term care planning aligns with Candidate C's rational, detail-oriented decision-making style and emphasis on long-term value. Candidates A and B differ in gender, age range, occupation, and risk profile, making them less consistent with the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6050,
+    "output_tokens": 136,
+    "total_tokens": 6186,
+    "api_response_id": "d3600970-d875-4126-be4a-f7155515ea74",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

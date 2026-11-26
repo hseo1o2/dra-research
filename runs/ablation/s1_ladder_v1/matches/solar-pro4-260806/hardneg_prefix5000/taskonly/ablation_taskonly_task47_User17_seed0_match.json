@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task47_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive, evidence-based guide on children's and adolescents' sports planning, emphasizing scientific standards (WHO, ACSM, AAP), age-specific development (5-12 vs 13-17), and detailed weekly schedules. Candidate B (Liu Qiang) is the best match because he is a father of two young children (8 and 5 years old) in the exact age range covered, has a wife who is a primary school teacher (aligning with educational focus), and demonstrates a pragmatic, planning-oriented decision-making style consistent with the structured weekly plan tables. His interest in children's extracurricular activities and family-oriented travel also aligns with the document's emphasis on family interaction and diverse sports experiences. Candidates A and C have children who are older (middle school/high school/college), making the 5-17 age focus less immediately relevant to their current parenting needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7330,
+    "output_tokens": 200,
+    "total_tokens": 7530,
+    "api_response_id": "e499e665-4fb8-4213-b4d4-49a9956971bc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

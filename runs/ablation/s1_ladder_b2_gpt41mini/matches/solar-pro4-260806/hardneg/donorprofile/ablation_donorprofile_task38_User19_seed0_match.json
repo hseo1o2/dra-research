@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a detailed Beijing housing purchase report focused on a 550-600万 budget, 80-100㎡ second-hand homes in Chaoyang/Haidian, with heavy emphasis on school district policies (1911/630), subway access, and pet-friendly facilities. Candidate A (Zhou Jun) matches this profile most closely: he is married with a 6-year-old daughter (aligning with the primary school enrollment focus), owns a large dog (Alaskan Malamute, matching the \"pet-friendly facilities\" mention), and is pragmatic/rational with a supply chain background that suits the analytical, data-driven framing of the report. Candidate B's son is in middle school (less relevant to the primary school focus), and Candidate C has two children including an 8-year-old, but the document's specific combination of dog-friendly amenities, single-child primary enrollment timing, and the detailed budget/area parameters best fits Candidate A's family situation and decision-making style.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29184,
+    "latency_sec": 2.02,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8304,
+    "output_tokens": 226,
+    "total_tokens": 8530,
+    "api_response_id": "d27a106f-c8bc-4710-8384-e8552bf000e5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

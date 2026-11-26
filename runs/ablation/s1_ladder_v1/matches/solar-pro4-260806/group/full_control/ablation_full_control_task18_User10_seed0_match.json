@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a business-leisure travel plan for a Marketing Executive with a ¥30,000 RMB budget, emphasizing premium flights, central Berlin hotels with executive lounges, and a structured 3-day business meeting framework. Candidate B (Liu Qiang) is a Marketing Department Manager in a foreign enterprise with an MBA, based in Shanghai, who values high-end chain hotels, cost-effective yet quality-focused travel, and balances business with cultural exploration—aligning closely with the document's audience, tone, and priorities. Candidates A and C are in manufacturing/technical and supply chain roles respectively, with different travel patterns and content preferences that do not match the marketing-executive framing and business-leisure balance of the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31271,
+    "latency_sec": 1.95,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6498,
+    "output_tokens": 159,
+    "total_tokens": 6657,
+    "api_response_id": "e8d1835d-3fc3-4d24-91fb-e66c8a8a38c4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

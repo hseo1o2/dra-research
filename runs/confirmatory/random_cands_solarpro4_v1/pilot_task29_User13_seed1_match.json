@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task29_User13_seed1",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User16",
+      "User12"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "Candidate C (Zhang Yu) is the best match because he is an entrepreneur with a technical background, aligning with the business planning and financial analysis focus of the document. His profile includes fitness habits (gym, running), a low-sugar diet, and residence in a Tier-1 city (Beijing), mirroring the target audience (fitness enthusiasts, white-collar workers) and location (Tier-1 CBD) specified in the brief. Additionally, his interest in eco-friendly products and high efficiency suits the operational requirements for healthy fast food, sustainable packaging, and a tight 6-month launch timeline.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26241,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5127,
+    "output_tokens": 134,
+    "total_tokens": 5261,
+    "api_response_id": "a3ba0b8a-4548-45b3-96ca-48e630f1d5ff",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task29_User13_seed1",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User16",
+      "User12"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on the Chinese light meal (轻食) market, including detailed analysis of market size, brand competition (Wagas, 沙野轻食, etc.), store costs, and entrepreneurial considerations in Shanghai CBD. Candidate A (Guo Yuan) is a café owner in Shanghai with strong interests in healthy eating, café operations, and entrepreneurship-related content. Her profile aligns with the document's focus on light meal market trends, store investment costs, and brand competition in Shanghai. Candidate B is a state-owned enterprise manager in Harbin with no connection to the light meal industry or Shanghai market. Candidate C is an AI entrepreneur in Beijing whose interests center on technology and AI, not the food/light meal sector. The document's emphasis on market data, brand analysis, and entrepreneurial cost considerations best matches Candidate A's background as a café owner interested in healthy food trends and business operations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26582,
+    "latency_sec": 2.45,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6403,
+    "output_tokens": 190,
+    "total_tokens": 6593,
+    "api_response_id": "1f842c04-0749-4358-b779-fb397083c8b4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task29_User13_seed1",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User13",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed competitive analysis of the light meal market in Shanghai's CBD, focusing on pricing tiers, brand positioning, and consumer demographics (white-collar workers, ¥40-60 price point). Candidate B (Guo Yuan) is a café owner based in Shanghai who actively studies market trends, consumer behavior, and business models. Her profile aligns with the document's focus on operational details (store formats, ARPU, menu composition, competitive positioning) and her interest in healthy eating trends, entrepreneurship management, and market research. The document's practical, data-driven approach to understanding a specific urban market segment matches her business-oriented perspective as a café operator looking to understand competitive landscapes and consumer preferences.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30623,
+    "latency_sec": 1.97,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6606,
+    "output_tokens": 154,
+    "total_tokens": 6760,
+    "api_response_id": "602832e6-cf3b-4981-b114-3eb237d73c17",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task29_User13_seed1",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User12",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User12",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a business plan and market research report targeting Tier-1 CBD urban professionals, with detailed financial modeling, competitive analysis, and operational metrics. Candidate B (AI entrepreneur in Beijing) best matches this perspective: he is a rational, data-driven decision-maker with startup/entrepreneurial experience, high-frequency food delivery usage, fitness/health-conscious lifestyle, and interest in business/tech content. The report's focus on ARPU, break-even analysis, market sizing, and CBD office-worker targeting aligns with an entrepreneur evaluating a venture opportunity, not a family-oriented SOE manager (A) or a café owner focused on aesthetics and coffee culture (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32625,
+    "latency_sec": 3.11,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6852,
+    "output_tokens": 145,
+    "total_tokens": 6997,
+    "api_response_id": "a64844b7-c4c6-492f-9172-9b6c6666bdf9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

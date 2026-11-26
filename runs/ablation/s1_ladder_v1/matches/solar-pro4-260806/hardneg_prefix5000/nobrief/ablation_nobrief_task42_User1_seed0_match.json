@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a detailed legal and regulatory compliance analysis focused on data protection laws (PIPL, GDPR, CCPA) and AI governance, which aligns directly with Candidate A's background as a law student with a strong interest in legal systems, judicial reforms, and regulatory frameworks. Candidate A's profile shows a focus on legal research, case analysis, and understanding of Chinese and Western legal systems, matching the document's emphasis on statutory interpretation, compliance requirements, and cross-border data transfer regulations. Candidates B and C are technology/engineering-focused profiles whose interests center on AI algorithms, manufacturing, and technical implementation rather than the legal compliance and regulatory analysis that dominates this document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28147,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5429,
+    "output_tokens": 145,
+    "total_tokens": 5574,
+    "api_response_id": "dc41fb68-8a02-4b37-bd97-9cd48bdc5483",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

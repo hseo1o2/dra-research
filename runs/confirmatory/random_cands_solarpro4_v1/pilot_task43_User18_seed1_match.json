@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User3",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User3",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal research brief written from the perspective of a data analyst who recently resigned from an internet company in Shanghai and needs analysis of non-compete clauses under Chinese Labor Contract Law. Candidate C (Liu Lu) matches this exactly: she is a 25-30 year old female data analyst working at a well-known internet company in Shanghai, with a Statistics background from Shanghai University of Finance and Economics. Her profile aligns with the document's focus on protecting employment rights, legal analysis needs, and Shanghai-based professional context. Candidates A and B have no relevant occupational or situational match to the document's subject matter.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23592,
+    "latency_sec": 1.71,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4610,
+    "output_tokens": 144,
+    "total_tokens": 4754,
+    "api_response_id": "e2e4b137-68bc-4294-a858-9ae158c51580",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User3",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User3",
+      "User23"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document focuses on non-compete clauses under China's Labor Contract Law, SPC judicial interpretations, and Shanghai court rulings on trade secrets and compensation—topics directly relevant to a data analyst working at an internet company in Shanghai who needs to understand employment contract protections. Candidate A's profile as a Shanghai-based data analyst at a well-known internet company, actively pursuing career advancement and certifications, aligns with the professional legal concerns raised in the search queries. The technical and legal specificity of the sources matches A's detail-oriented, research-driven decision-making style and her focus on understanding workplace rights and regulations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24533,
+    "latency_sec": 1.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5241,
+    "output_tokens": 128,
+    "total_tokens": 5369,
+    "api_response_id": "9dc7b526-d205-497a-a891-e72c97419bb5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User3",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User18",
+      "User23"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": false,
+    "reasoning": "The document excerpt is empty (topic_001 contains no content), so attribution must rely on the candidate profiles themselves. Candidate A (Zhou Kai, 17-20, Mechanical Engineering undergraduate) is the most distinctive profile with clear technical/engineering focus, specific app usage patterns (Bilibili for science videos, Zhihu for study materials), and detailed behavioral characteristics that would be most relevant for research profiling. His combination of rural background, technical interests, and student lifestyle provides the richest set of identifiable markers compared to the more generic professional profiles of B and C.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 21922,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4311,
+    "output_tokens": 129,
+    "total_tokens": 4440,
+    "api_response_id": "2bee9de9-f2db-4d8d-81bf-85702adba1bd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task43_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User3",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User18",
+      "User23"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal analysis of non-compete agreements specifically for data analysts in Shanghai's tech sector, covering PRC Labor Contract Law, compensation standards, and termination procedures. Candidate B is a 25-30 year old female data analyst working at a well-known internet company in Shanghai, making her the direct target audience for this practical legal guidance. The document's focus on enforceability criteria, compensation obligations, and legal strategies to terminate restrictions aligns with a professional data analyst's need to understand their rights and obligations when considering resignation. Candidates A (undergraduate student) and C (retired civil servant) have no relevant professional context for this specialized employment law content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29909,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5878,
+    "output_tokens": 147,
+    "total_tokens": 6025,
+    "api_response_id": "c561b8b5-8eae-435e-b45f-7b28658bd4c4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

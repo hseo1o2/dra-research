@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on international academic exchanges, visa regulations, clinical psychology limitations, and research opportunities in countries like the US, UK, Germany, Japan, and Singapore. Candidate B is a graduate student in Clinical Psychology with a strong interest in psychology-related learning, academic exchanges, and research. The document's emphasis on clinical psychology restrictions, research attachments, and academic visa processes aligns directly with Candidate B's background and goals. Candidates A (new media research) and C (computer science) lack the domain-specific focus on psychology and clinical research that defines the document's content priorities and framing.",
+    "model": "solar-pro",
+    "prompt_chars": 29135,
+    "latency_sec": 2.3,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9682,
+    "output_tokens": 138,
+    "total_tokens": 9820,
+    "api_response_id": "0df0226f-36e0-42fb-b0c0-cabd52bcf3dc",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

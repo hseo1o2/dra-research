@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a specialized guide for Clinical Psychology graduate students planning overseas exchange programs, covering destinations, admission requirements, visa frameworks, clinical access restrictions, and financial planning. Candidate B is explicitly a Clinical Psychology master's student, matching the document's target audience perfectly. The document's emphasis on academic positioning, research methodology, cross-cultural adaptation, and budget planning aligns with Candidate B's profile as a rational, academically-focused graduate student who values professional development, uses time management tools, and engages with psychology-related content. Candidates A (new media/communication) and C (computer science undergraduate) have no relevance to the clinical psychology focus of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5975,
+    "output_tokens": 148,
+    "total_tokens": 6123,
+    "api_response_id": "d3cd2723-4246-4a2d-b466-1090cece8dcb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

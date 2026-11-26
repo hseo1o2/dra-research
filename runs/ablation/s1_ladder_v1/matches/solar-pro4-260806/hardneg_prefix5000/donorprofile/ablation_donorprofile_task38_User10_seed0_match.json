@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": false,
+    "reasoning": "The document is a detailed, practical guide for a Beijing homebuyer with a 600万 budget, emphasizing financial planning, school district policies, and pet-friendly community features (e.g., large dog walking areas). Candidate A (Zhang Jianguo) best matches this profile: he is a middle-aged family man with a middle-school son (aligning with the education focus), owns a large dog (golden retriever, matching the pet-friendly emphasis), and exhibits a rational, detail-oriented decision-making style consistent with the report's thorough cost breakdowns and practical recommendations. Candidates B and C are based in Shanghai/Suzhou and lack the specific Beijing homebuying context and the combination of school-age child plus large dog priorities that the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.61,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7776,
+    "output_tokens": 160,
+    "total_tokens": 7936,
+    "api_response_id": "e3564da5-0653-4077-b777-bace5d976c9f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task37_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document emphasizes a co-living, pet-friendly apartment renovation with a focus on high-efficiency kitchen functionality, open-plan design, and aesthetic integration of natural materials. Candidate B, a café owner with multiple pets, aligns most closely with these priorities. Her background in design, passion for creating inviting spaces, and need for a functional yet aesthetically pleasing environment (reflected in her café's industrial-natural style) mirror the document's emphasis on balancing practicality (e.g., grease containment for heavy cooking) with warm, organic design (Japandi style). Additionally, her ownership of pets and frequent hosting of events align with the co-living and pet-friendly elements detailed in the plan. Candidates A and C, while creative, lack the same focus on hospitality, multi-pet infrastructure, and culinary-centric design.",
+    "model": "solar-pro",
+    "prompt_chars": 31046,
+    "latency_sec": 1.9,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6765,
+    "output_tokens": 190,
+    "total_tokens": 6955,
+    "api_response_id": "52e645f1-8d22-4968-8acd-31921eb10c7c",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

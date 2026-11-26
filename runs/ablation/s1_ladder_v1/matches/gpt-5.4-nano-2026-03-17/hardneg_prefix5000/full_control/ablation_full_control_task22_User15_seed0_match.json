@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "文档以“北京自由职业撰稿人”为核心受众，并强调版税/项目收入波动、长期医疗与失能护理衔接、以及对个人养老金（第三支柱）税惠与ESG基金的偏好，且使用较为细致的生活化与规划化表达。候选C为“北京自由职业写作者”，与收入来源与地域高度匹配；同时其对环保/可持续内容的兴趣也更贴合文档中ESG与Y类基金的框架。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 27176,
+    "latency_sec": 1.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7329,
+    "output_tokens": 139,
+    "total_tokens": 7468,
+    "api_response_id": "chatcmpl-Ef4emQjXPjtY4pCit6qcYmREfFJwH",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

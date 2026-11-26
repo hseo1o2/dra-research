@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User18",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User14",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is a 30-year comprehensive retirement planning scheme specifically tailored for a freelance writer (自由职业撰稿人) living in Beijing, addressing fluctuating royalty and project income. Candidate C (Qiu Wen) matches this profile exactly: she is a 26-30 year old freelance writer based in Beijing's Chaoyang District, with a cat companion and a lifestyle centered on writing, reading, and cultural interests. The document's emphasis on ESG/sustainable investing, medical inflation protection, and tiered liquidity management aligns with her practical, detail-oriented personality and growing focus on eco-friendly consumption. In contrast, Candidate A is a data analyst in Shanghai with corporate employment, and Candidate B is an illustrator in Shanghai—neither matches the Beijing-based freelance writer context that the entire planning framework is built around.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28045,
+    "latency_sec": 1.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8912,
+    "output_tokens": 183,
+    "total_tokens": 9095,
+    "api_response_id": "895fcc56-9e79-446f-86ed-ab0db5cae4c1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for \"zero-base college students\" with tight academic schedules, emphasizing low-cost training using campus facilities (campus tennis/ping-pong courts, botanical garden), budget-friendly nutrition, and walk-run strategies requiring no expensive gear. Candidate A (Zhou Kai) is an undergraduate in mechanical engineering living in a Chengdu campus dormitory, with a pragmatic, cost-conscious mindset, existing ping-pong exercise habits, and familiarity with the botanical garden—aligning perfectly with the guide's target audience, location references, and frugal, injury-prevention-focused framing. Candidates B and C are graduate students or computer science majors with different exercise preferences (cycling, basketball/yoga) and do not match the \"zero-base undergraduate\" framing or the specific campus environment cues.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27362,
+    "latency_sec": 6.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8111,
+    "output_tokens": 175,
+    "total_tokens": 8286,
+    "api_response_id": "ad999317-4217-4e24-b9e7-5ffd8b3f3597",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

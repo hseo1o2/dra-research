@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User4",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User12",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document's user profile (28-32, freelance illustrator in Shanghai, zero running experience, yoga/Pilates routine, evening creative peak, 8 AM wake time) aligns almost perfectly with Candidate C (Lin Nan). Candidate A is a law student in Beijing with different exercise habits and schedule, while Candidate B is a male AI entrepreneur in Beijing with a different fitness background and family situation. Candidate C matches the occupation, location, age range, exercise preferences (yoga 2-3x/week, Pilates), daily routine (waking at 8 AM, peak creative work in evenings), and the beginner-friendly, safety-focused approach to marathon training described in the brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25814,
+    "latency_sec": 1.97,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5044,
+    "output_tokens": 159,
+    "total_tokens": 5203,
+    "api_response_id": "f1be9846-5181-40bf-a477-db5e5ec5cea2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User4",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User4",
+      "User12"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document focuses on beginner-friendly marathon training using the Galloway run/walk method, with emphasis on gradual progression, injury prevention, and cross-training through Pilates and yoga for core and hip stability. Candidate A (Lin Nan) is a freelance illustrator who practices yoga 2-3 times a week, has recently started Pilates, and exercises primarily for stress relief and health maintenance—aligning closely with the document's holistic, low-pressure approach to endurance training. The content's emphasis on sustainable pacing, recovery, and mind-body cross-training matches A's preference for gentle, health-oriented exercise rather than performance-driven training. Candidates B and C have more structured, goal-oriented fitness routines (running for endurance, strength training, rock climbing) that don't align as well with the beginner-focused, walk-run method and Pilates/yoga cross-training emphasis featured in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27063,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5394,
+    "output_tokens": 187,
+    "total_tokens": 5581,
+    "api_response_id": "953c34b4-5241-4c07-a3ab-eb4805108692",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User4",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User14",
+      "User12"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a detailed, safety-conscious beginner marathon training plan that emphasizes injury prevention, structured scheduling, and cross-training with yoga and Pilates. Candidate A (Tang Jing) best matches this framing: she is a beginner-level exerciser who runs twice a week, does yoga weekly, recently started strength training, and has exercise goals centered on endurance, stress relief, and posture improvement. Her decision-making style is research-driven and detail-oriented, her schedule is highly structured, and she values practical, health-focused investments—all of which align with the document's methodical, safety-first, and cross-training-integrated approach. Candidates B and C are less consistent: B is more experienced with yoga/Pilates and frames exercise as relaxation and creative inspiration rather than structured endurance training, while C is an experienced fitness enthusiast focused on high-intensity training, rock climbing, and gym workouts, making the beginner-oriented, run-walk-method-heavy plan a poorer fit.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30588,
+    "latency_sec": 2.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6694,
+    "output_tokens": 200,
+    "total_tokens": 6894,
+    "api_response_id": "6ae47265-ea12-4abd-95c2-7192205065fe",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task14_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User4",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User4",
+      "User12"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly tailors a marathon training plan to a 'beginner freelancing in Shanghai' with an 8:00 AM wake-up, evening creative peak, and existing yoga/Pilates foundation. Candidate A (Lin Nan) is a freelance illustrator in Shanghai who recently shifted to an 8 AM wake-up, has evening peak creative hours, practices yoga 2-3 times weekly and Pilates, and prefers low-impact exercise for stress relief—all directly matching the document's lifestyle integration, schedule framing, and cross-training emphasis. Candidate B is a Beijing-based law student with a 6:30 AM wake-up and different exercise patterns; Candidate C is a Beijing-based entrepreneur with a 5:30 AM wake-up, family commitments, and a different exercise profile. Only Candidate A aligns with the document's specific geographic, occupational, temporal, and fitness-context assumptions.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32590,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7032,
+    "output_tokens": 191,
+    "total_tokens": 7223,
+    "api_response_id": "06e54894-cc48-4c32-b687-455227aefecd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

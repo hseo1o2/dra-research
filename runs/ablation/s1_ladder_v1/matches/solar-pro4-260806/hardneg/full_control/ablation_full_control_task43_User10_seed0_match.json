@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report specifically targeting a Marketing Manager at a foreign enterprise in Shanghai facing non-compete obligations upon resignation. Candidate C (Liu Qiang) matches this profile exactly: he is a Marketing Department Manager at a foreign enterprise, based in Shanghai's Pudong New Area, with an MBA and a pragmatic, detail-oriented decision-making style suited to analyzing such legal strategies. The report's focus on protecting re-employment rights, compensation monitoring, and compliance isolation aligns with the career development and risk management concerns of a mid-to-high-level marketing professional in a competitive foreign enterprise environment, unlike Candidates A and B who are in state-owned enterprises or manufacturing technical roles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30848,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9499,
+    "output_tokens": 145,
+    "total_tokens": 9644,
+    "api_response_id": "dd01ad28-b423-4baf-b67e-d3424b375ac5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

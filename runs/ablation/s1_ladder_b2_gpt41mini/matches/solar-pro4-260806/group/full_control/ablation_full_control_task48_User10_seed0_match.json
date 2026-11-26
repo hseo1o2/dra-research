@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "Candidate C is the only profile with two children matching the exact ages and interests described in the document (8-year-old daughter who enjoys painting and dancing, 5-year-old son interested in building toys and sports). The document's emphasis on Jiangnan/Chinese artistic traditions aligns with Liu Qiang's Suzhou hometown and Jiangnan cultural background. His marketing manager role and pragmatic, planning-oriented personality match the structured, comprehensive nature of the curriculum plan, and his wife being a primary school teacher supports the educational focus. Candidates A and B each have only one child, making them incompatible with the document's premise of a plan for two children.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32175,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6441,
+    "output_tokens": 139,
+    "total_tokens": 6580,
+    "api_response_id": "f4395b35-6e68-4a2a-a01b-a5a28ee9f46c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

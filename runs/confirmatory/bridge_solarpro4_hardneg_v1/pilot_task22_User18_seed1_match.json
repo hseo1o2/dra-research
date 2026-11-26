@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document's author profile (25-30-year-old female data analyst in Shanghai with a statistics background) directly matches Candidate B (Liu Lu), who is a 25-30-year-old female data analyst in Shanghai with a statistics degree from Shanghai University of Finance and Economics. The document's conservative risk profile, focus on retirement security planning, and emphasis on data-driven decision-making align with Candidate B's personality traits of being independent, logically meticulous, and valuing data and factual evidence. The other candidates differ significantly in gender, age, occupation, and financial priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24343,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4727,
+    "output_tokens": 129,
+    "total_tokens": 4856,
+    "api_response_id": "c93da6a5-1920-40bb-88d1-c1e6097ac3f1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document focuses on China's personal pension policy, fixed-rate caps (2.5%), commercial annuity products (增额终身寿险), and IRR benchmarks—topics that align with an investment professional's analytical and data-driven approach to retirement planning. Candidate A, as an Investment Manager at a securities firm with strong finance training, regular use of financial apps, and a habit of saving market analysis screenshots, would be the most likely audience for this policy-and-rate-focused content. Candidates B and C have less direct relevance: B is a data analyst focused on tech/business analysis rather than pension product mechanics, and C is a marketing manager whose content preferences center on management case studies rather than insurance pricing and pension policy details.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24365,
+    "latency_sec": 1.9,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5628,
+    "output_tokens": 157,
+    "total_tokens": 5785,
+    "api_response_id": "c9709272-2c31-42e2-9d17-049c7527f454",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document explicitly tailors its analysis to a 'conservative 25–30-year-old female data analyst' and focuses on Shanghai-specific insurance products (沪惠保, Shanghai long-term care insurance), personal pension tax incentives, and commercial annuity comparisons—topics directly relevant to a single, early-career professional in Shanghai. Candidate C matches this demographic exactly (female, 25–30, data analyst at an internet company, living in Shanghai, single, rational and detail-oriented), and her content preferences for in-depth research, financial planning, and data-driven decision-making align with the document's structured, analytical framing. Candidates A and B differ in gender, age, occupation, and life stage, making them less consistent with the document's targeted perspective.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5967,
+    "output_tokens": 167,
+    "total_tokens": 6134,
+    "api_response_id": "cec3a1a1-12ca-4063-bcb6-9d1355428319",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document explicitly targets a 25–30-year-old female data analyst in Shanghai with a statistics background, conservative risk appetite, and a debt-free profile with paid-off assets—attributes that align precisely with Candidate B (Liu Lu). The report's focus on occupational health concerns like lumbar and cervical strain, the use of data-driven and detail-oriented framing, and the emphasis on long-term financial planning and personal growth all mirror Candidate B's profile as an independent, analytical, and health-conscious professional.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6176,
+    "output_tokens": 113,
+    "total_tokens": 6289,
+    "api_response_id": "c2a568dd-cc0b-4ccb-9931-576248784aa4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

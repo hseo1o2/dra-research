@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User21",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document is a comprehensive guide focused on Executive MBAs (EMBA), dual-degree programs, and senior executive education, with detailed profiles of programs like CEIBS GEMBA and Tsinghua-INSEAD TIEMBA that target professionals with 8-15+ years of experience and C-suite preparation goals. Candidate B (Huang Zhi, 40-45, entrepreneur with an MBA from Fudan) best matches this perspective: his age and career stage align with the EMBA target demographic, his content preferences include business management, leadership, and corporate strategy articles, and his decision-making style emphasizes data and market analysis consistent with the report's analytical framing. Candidates A (26-30, investment manager) and C (30-35, marketing manager) fall into younger career stages better suited for Full-Time or Part-Time MBAs, not the senior executive programs that dominate the document's focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30548,
+    "latency_sec": 2.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6200,
+    "output_tokens": 208,
+    "total_tokens": 6408,
+    "api_response_id": "a31d56f4-1f63-4c6e-9cae-9024b58a481d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

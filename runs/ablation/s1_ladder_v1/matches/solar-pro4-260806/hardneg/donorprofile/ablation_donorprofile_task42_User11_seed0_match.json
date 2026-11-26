@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a technical compliance and architecture report for launching an AI Agent, requiring deep understanding of AI governance frameworks (CAC GAI Measures, TC260-0003, EU AI Act, ADMT), data privacy regulations, and system architecture design. Candidate B, an Algorithm Engineer with a graduate degree in AI and Recommendation Systems, published academic papers, and daily use of TensorFlow/PyCharm, has the technical expertise and professional focus that aligns with producing or consuming such a document. The report's emphasis on model safety standards, fine-tuning datasets, algorithmic profiling, and technical architecture matches an AI engineer's domain knowledge and priorities, whereas Candidates A (Data Analyst) and C (Marketing Manager) lack the specific AI engineering background central to this content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6162,
+    "output_tokens": 167,
+    "total_tokens": 6329,
+    "api_response_id": "259f8762-8896-48da-b7da-a5b7c70c259e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

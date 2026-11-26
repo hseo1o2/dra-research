@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User21",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document explicitly targets a Shanghai-based entrepreneur aged 40–45 with a Bachelor's in Economics from Zhejiang University and an MBA from Fudan University—attributes that match Candidate B exactly. The report's focus on high-altitude executive decision-making, global cross-border expansion, and AI/digital transformation aligns with Candidate B's profile as an established entrepreneur with strong business acumen, international travel patterns, and interest in emerging technologies. The financial scale of the programs discussed (RMB 848,000+ tuition) and the emphasis on executive networking also fit Candidate B's high-end consumption patterns and seniority level, whereas Candidates A and C are younger professionals at earlier career stages with different educational backgrounds and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27548,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5432,
+    "output_tokens": 157,
+    "total_tokens": 5589,
+    "api_response_id": "665b324b-8481-4129-98b5-689be8502e26",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

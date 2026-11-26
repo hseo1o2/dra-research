@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task33_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User13",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed multi-pet care ecosystem guide that specifically addresses managing a household with a Ragdoll cat, an Orange Tabby cat, and a Pembroke Welsh Corgi—exactly matching Candidate B's pet profile (Doudou the orange tabby, Beibei the Ragdoll, and Coco the Corgi). The report's framing emphasizes practical multi-pet household challenges (dog-proofing, coprophagia prevention, breed-specific grooming and dietary needs), which aligns with Candidate B's real-world experience running a café where these pets are present and serve as customer attractions. The content's focus on product comparison across price, safety, smart features, convenience, maintenance costs, and multi-pet suitability reflects a practical, research-driven consumer who values both functionality and sustainability—consistent with Candidate B's consumption characteristics of favoring high-quality, eco-friendly products and supporting independent brands. While Candidate A is also analytical and detail-oriented, she only has one cat (orange tabby), making the multi-pet ecosystem focus less relevant to her. Candidate C has only one cat and is more intuition-driven in decision-making, which doesn't align as well with the systematic benchmarking approach of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27124,
+    "latency_sec": 3.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5495,
+    "output_tokens": 255,
+    "total_tokens": 5750,
+    "api_response_id": "9e15695e-23bf-4716-bc69-38349e29568d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

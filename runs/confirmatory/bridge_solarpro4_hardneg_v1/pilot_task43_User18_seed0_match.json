@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task43_User18_seed0",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal research brief requesting analysis of a non-compete clause under PRC Labor Contract Law, specifically from the perspective of a Data Analyst who recently resigned from an internet company in Shanghai. Candidate C matches this identity exactly: she is a 25-30 year old female Data Analyst working at a well-known internet company in Shanghai. The document's focus on legal enforceability, compensation obligations, and case law reflects the concerns of someone directly facing this employment law issue. Candidates A and B have completely different occupations (Marketing Manager and SOE Manager) and backgrounds that don't align with the specific legal scenario described.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25300,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4899,
+    "output_tokens": 137,
+    "total_tokens": 5036,
+    "api_response_id": "244d12a6-a4fc-4837-8a24-f5e2180a5918",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User18_seed0",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document focuses on legal disputes involving data analysts and non-compete agreements, specifically the case of Wang, a data analyst at Wind (万得) who was sued for 2 million yuan after moving to Bilibili. Candidate B is a data analyst working at an internet company, making her the most directly relevant audience. The content's emphasis on whether non-compete clauses apply to ordinary technical staff, the requirement of \"substantial contact\" with trade secrets, and the risk of high compensation claims aligns with the professional concerns of a data analyst navigating career mobility. Candidates A and C are managers in different industries (marketing and state-owned enterprise) whose profiles do not match the specific occupational and legal context of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24706,
+    "latency_sec": 1.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5868,
+    "output_tokens": 161,
+    "total_tokens": 6029,
+    "api_response_id": "090a492c-6581-4cf8-9cfe-cafd4e49fd00",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User18_seed0",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a detailed legal research summary focused on non-compete clauses for data analysts under PRC law, including specific judicial criteria, compensation obligations, and Shanghai court precedents. Candidate C is a 25-30 year old female data analyst working at an internet company in Shanghai, who actively engages with professional content on LinkedIn and Zhihu, takes screenshots of data analysis materials for work reference, and demonstrates a detail-oriented, research-driven approach to her career. The document's technical legal framing, focus on data analyst-specific employment issues, and Shanghai jurisdictional context align closely with Candidate C's professional identity, information consumption patterns, and career development concerns. Candidates A and B are managers in different industries (marketing and state-owned enterprise) with no direct connection to data analysis work or the specific legal issues examined in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28741,
+    "latency_sec": 2.25,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6076,
+    "output_tokens": 175,
+    "total_tokens": 6251,
+    "api_response_id": "7ce80611-e88e-4275-a7d4-5283ba13b0bc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task43_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically addressing non-compete restrictions for a Data Analyst in Shanghai, making Candidate C (a 25-30 year old female Data Analyst working at a Shanghai internet company) the most directly relevant audience. The content's focus on statutory thresholds, trade secret exposure, and compensation remedies aligns with the career concerns and legal awareness of a young professional navigating employment restrictions, while Candidate A (SOE manager) and Candidate B (marketing manager) have occupational profiles that don't match the document's specific subject matter.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 1.65,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6175,
+    "output_tokens": 119,
+    "total_tokens": 6294,
+    "api_response_id": "04ad2eab-2eb3-40d4-93a6-f32ec071658a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

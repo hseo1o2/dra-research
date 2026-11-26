@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a detailed Beijing Haidian/Chaoyang second-hand housing guide focused on a 550-600万 budget, 80-100㎡ units, and heavily emphasizes school district policies (1911 vs 630), subway access, and pet-friendly green spaces. Candidate B is the only profile living in Haidian District, Beijing, with a 5-year-old daughter (matching the '幼升小' focus), a pet (British Shorthair), and a tech/entrepreneur background that aligns with the data-driven, policy-analytical framing. Candidates A and C live in Shanghai and Chengdu respectively, making the Beijing-specific housing and school district analysis irrelevant to their current residence and needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29421,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8566,
+    "output_tokens": 166,
+    "total_tokens": 8732,
+    "api_response_id": "b0d1a79b-0604-49f2-9283-b7814ae832b9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

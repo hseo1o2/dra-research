@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a structured, evidence-based mental health intervention plan explicitly tailored to a graduate student experiencing academic stress and emotional dysregulation, with detailed recommendations across CBT, DBT, EFT, ACT, and MBSR. Candidate B (Wang Xue) is a Clinical Psychology graduate student whose profile aligns closely with this framing: she studies psychology, uses platforms like Coursera and Zhihu for psychology learning, saves psychology-related articles, and has an empathetic, reflective disposition suited to self-awareness and emotion-regulation work. The report's clinical vocabulary, therapeutic models, and self-help resource curation match a psychology-literate audience rather than a new-media researcher (A) or a computer science undergraduate (C), who would be less likely to be the intended recipient of such a specialized, therapy-focused self-improvement plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27744,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7448,
+    "output_tokens": 170,
+    "total_tokens": 7618,
+    "api_response_id": "a62fcb99-1e4c-4d1d-aeda-ba6b2390994a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is a 30-year retirement planning guide specifically designed for self-employed individuals and flexible workers, featuring Beijing-specific social security details and a focus on long-term financial security. Candidate C (Qiu Wen) is a freelance writer living in Beijing's Chaoyang District, which directly aligns with the target audience and geographic context. Her profile as a freelancer with variable income, her interest in long-term planning and cultural/sustainable content, and her Beijing-based lifestyle make her the best match for this document's perspective and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27176,
+    "latency_sec": 1.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7324,
+    "output_tokens": 119,
+    "total_tokens": 7443,
+    "api_response_id": "02be5a82-92e7-4cdf-b177-f254026be964",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

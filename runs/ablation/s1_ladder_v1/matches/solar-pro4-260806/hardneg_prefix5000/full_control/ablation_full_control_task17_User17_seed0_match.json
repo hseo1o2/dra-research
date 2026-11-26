@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User25",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, customized travel plan for a multi-generational family departing from Beijing, with strong emphasis on accessibility (wheelchair-friendly routes, barrier-free hotels), health-conscious dining (low-oil, low-salt, easy-to-digest seafood), and balancing elderly rest with youth activities. Candidate A (Chen Fang) is a 45-50-year-old head nurse in Beijing with a nursing/medical background, who values health, rational consumption, family harmony, and has experience caring for both children and elderly relatives. Her professional expertise in health and nursing aligns with the document's detailed attention to elderly-friendly pacing, dietary restrictions, and hygiene standards. The document's Beijing departure point, focus on practical health considerations, and emphasis on quality service match her profile as a family planner who researches thoroughly and prioritizes well-being. Candidates B and C are less fitting: B is a retiree who would more likely be the traveler rather than the planner, and C is based in Suzhou with a technical/engineering focus that doesn't align with the health-and-family-care framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27123,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8590,
+    "output_tokens": 235,
+    "total_tokens": 8825,
+    "api_response_id": "16777559-f266-41ab-b527-cdca92a05e7e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

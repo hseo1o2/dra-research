@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The report explicitly targets a four-person family with an 8-year-old daughter and a 5-year-old son, a pet Labrador, and a ¥6.0M budget for second-hand housing in Beijing—details that align precisely with Candidate B (Liu Qiang), who is a married father of two children of those exact ages, owns a yellow Labrador, and is a pragmatic, data-driven decision-maker. The report's structured, analytical framing with price ranges, layout efficiency metrics, and trade-off analysis matches Candidate B's preference for in-depth analysis, cost-effectiveness, and rational evaluation. Candidate A has a 5-year-old daughter but no son and owns a cat, not a Labrador; Candidate C lives in Chengdu with a 6-year-old daughter and an Alaskan Malamute, making both a poor fit for a Beijing-focused report targeting a specific family composition.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29421,
+    "latency_sec": 3.13,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6320,
+    "output_tokens": 188,
+    "total_tokens": 6508,
+    "api_response_id": "75c5389c-4917-436d-a974-f9e7050b9a3b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

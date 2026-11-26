@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a research planning brief focused on global AI Agent compliance (GDPR, CCPA/CPRA, PIPL), cross-border data transfers, and risk management, targeting a Beijing-based company with a 20-person team and a RMB 1 million budget. Candidate A (Liu Qiang) is a marketing manager in a foreign enterprise with an MBA, skilled at combining Eastern and Western thinking, and has a pragmatic, detail-oriented, decision-making style suited for strategic compliance planning. His profile reflects familiarity with international business contexts, regulatory frameworks, and structured analysis—aligning with the document's emphasis on multi-jurisdictional legal requirements, implementation plans, and risk control. Candidates B and C lack the managerial, cross-border business, and compliance-oriented perspective evident in the brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23907,
+    "latency_sec": 1.8,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4679,
+    "output_tokens": 178,
+    "total_tokens": 4857,
+    "api_response_id": "d32e0e1b-d0e7-4cfd-b937-976f4052c7d2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on regulatory compliance for AI and data privacy (PIPL, EU AI Act, CCPA, EDPB), which aligns with Candidate B's role as a marketing manager in a foreign enterprise who needs to navigate cross-border data and AI regulations. Candidate B's professional interests in industry trends, case studies, and compliance-related content, along with their use of LinkedIn and Zhihu for business learning, make them the most likely audience for this type of regulatory analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26248,
+    "latency_sec": 1.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5199,
+    "output_tokens": 108,
+    "total_tokens": 5307,
+    "api_response_id": "23cb7f70-37de-4406-b03f-a08c772f6c2c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a highly technical, regulation-focused research summary on China's AI and data compliance landscape (PIPL, CAC, TC260, cross-border data thresholds), reflecting a user who values precise legal thresholds, structured analysis, and professional compliance knowledge. Candidate B (a data analyst in an internet company who actively collects technology, business analysis, and regulatory content, uses data tools daily, and prefers detailed, evidence-based research) aligns closely with this framing. Candidates A and C are more oriented toward family life, practical consumer decisions, and general management/marketing content, making them less likely to produce or consume this level of specialized regulatory research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28741,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5737,
+    "output_tokens": 143,
+    "total_tokens": 5880,
+    "api_response_id": "50180eea-6dd1-4938-8af4-a82fde0ac2db",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User18_seed1",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a compliance strategy report for a Beijing-headquartered AI company operating across China, EU, and U.S., requiring knowledge of multi-jurisdictional regulations, cross-border data governance, and business operations. Candidate B (Liu Qiang), a marketing manager in a foreign enterprise with an MBA, Western management exposure, and experience navigating international business contexts, best matches this professional framing. His profile reflects the cross-cultural business awareness, regulatory sensitivity, and strategic planning mindset needed to produce or consume such a compliance document, whereas Candidate A is a domestic SOE manager focused on traditional engineering and Candidate C is a data analyst whose interests center on personal productivity and data tools rather than corporate compliance governance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6095,
+    "output_tokens": 152,
+    "total_tokens": 6247,
+    "api_response_id": "0e5fd2a3-72d5-46ea-aae1-9390a3ba5975",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

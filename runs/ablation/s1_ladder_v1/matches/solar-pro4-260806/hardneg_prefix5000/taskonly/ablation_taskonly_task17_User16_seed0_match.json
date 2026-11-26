@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, data-driven comparison of East Asian coastal destinations for a multi-generational family beach vacation, emphasizing climate comfort, water quality, accessibility for elderly family members, and activities for children and teens. Candidate A (Liu Qiang) best matches this framing: he is a 30-35-year-old marketing manager with an MBA, married with two young children (8 and 5), and his parents still live in his hometown, making multi-generational travel a realistic need. His profile shows a pragmatic, detail-oriented decision-making style, a preference for self-guided tours with carefully planned itineraries, and a focus on quality and cost-effectiveness—all reflected in the report's structured comparison table and practical evaluation criteria. Candidates B and C are older (40-45 and 50-55), have teenage or adult children, and lack the specific multi-generational family dynamic (young children plus elderly parents) that the document explicitly addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6117,
+    "output_tokens": 208,
+    "total_tokens": 6325,
+    "api_response_id": "68c1cc7e-40aa-4332-ad58-2c9dff233c98",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

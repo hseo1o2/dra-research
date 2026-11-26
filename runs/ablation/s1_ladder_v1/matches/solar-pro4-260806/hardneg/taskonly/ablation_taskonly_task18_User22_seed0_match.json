@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task18_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a detailed business travel plan for a senior technical executive from the Yangtze River Delta (Suzhou/Shanghai) visiting Berlin for manufacturing-related meetings (BMW, Volkswagen, EUREF-Campus). Candidate A (Ma Jianping) is a Technical Director in Manufacturing based in Suzhou, with a background in mechanical engineering and automation, and his interests include Industry 4.0, smart manufacturing, and technical site visits—all directly reflected in the itinerary's focus on industrial automation, precision assembly, and green tech. His travel preferences (self-guided planning, business hotels with gyms, interest in modern urban technology centers) and demographic details (Suzhou residence, age 50-55, technical executive role) align closely with the document's framing, budget, and content priorities. Candidates B and C have different professional backgrounds (marketing manager, SOE manager), different home cities (Shanghai, Harbin), and less emphasis on the technical/industrial focus that dominates the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6549,
+    "output_tokens": 210,
+    "total_tokens": 6759,
+    "api_response_id": "acf3394c-a33b-4ac1-a1ea-424eec7f4344",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

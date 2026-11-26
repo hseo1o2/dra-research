@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a compliance and risk management report for a Beijing-based AI startup launching globally, requiring expertise in cross-border data regulations (PIPL, GDPR, CCPA) and strategic planning. Candidate A, as a Marketing Manager in a Foreign Enterprise with an MBA and experience combining Eastern and Western management approaches, best matches the perspective needed to navigate international compliance frameworks and coordinate multi-market launches. The report's focus on regulatory requirements across China, EU, and US markets, along with infrastructure planning for global deployment, aligns with A's professional background in managing cross-cultural business operations and strategic decision-making. Candidates B (state-owned enterprise manager) and C (data analyst) have less relevant expertise for the compliance, legal, and strategic planning focus of this document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6236,
+    "output_tokens": 163,
+    "total_tokens": 6399,
+    "api_response_id": "4a232b9c-fedb-419c-99b9-a211d2dee29d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

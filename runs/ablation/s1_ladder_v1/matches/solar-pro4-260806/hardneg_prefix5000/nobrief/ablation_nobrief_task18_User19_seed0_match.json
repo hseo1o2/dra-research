@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task18_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a business travel plan for a supply chain manager departing from Chengdu, with strong emphasis on sustainability (eco-friendly hotels, zero-waste dining, carbon footprint reduction) and detailed logistics planning. Candidate C is a supply chain manager based in Chengdu who values efficiency, eco-friendly consumption, and self-planned itineraries, making him the best match. The document's focus on supply chain meetings, Chengdu departure, sustainability priorities, and budget-conscious yet quality-oriented planning all align closely with Candidate C's profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28469,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5939,
+    "output_tokens": 114,
+    "total_tokens": 6053,
+    "api_response_id": "6d6b2f90-98b2-4097-bfba-7b0e1597f305",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

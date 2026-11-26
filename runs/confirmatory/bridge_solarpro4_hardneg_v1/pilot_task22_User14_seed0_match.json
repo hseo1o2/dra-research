@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "plan",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User14",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as 'Lin Nan, a 28-32-year-old freelance illustrator residing in Shanghai,' which directly matches Candidate B's identity attributes (name, age range, occupation, location). The research brief's focus on variable project-based income, balancing fixed premium commitments with fluctuating monthly income, and tailoring retirement security to a creative professional's profile aligns with Candidate B's behavioral characteristics as a freelancer with irregular income cycles. Candidate A is a copywriter with predictable monthly spending, and Candidate C is a café owner and single mother, neither of which matches the document's stated user profile or the specific freelance financial planning needs addressed.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24606,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4751,
+    "output_tokens": 144,
+    "total_tokens": 4895,
+    "api_response_id": "f3387333-2573-4892-9d6d-dae771faff5f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "search",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": false,
+    "reasoning": "The document focuses on Shanghai social insurance for flexible employment, including contribution bases, rates, and eligibility for non-local residents—topics directly relevant to a self-employed café owner like Guo Yuan (Candidate A). Her profile aligns with the practical, detail-oriented framing of the content, and her Shanghai-based, non-traditional employment status makes these administrative and financial details highly pertinent to her daily life and business planning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25622,
+    "latency_sec": 1.46,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5805,
+    "output_tokens": 92,
+    "total_tokens": 5897,
+    "api_response_id": "f374880b-bc80-4294-852b-a237c69d1237",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "compress",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document focuses on Shanghai flexible employment social security, pension, and medical insurance details—topics highly relevant to a freelance illustrator (Candidate A) who lacks employer-sponsored benefits. The practical, self-directed research framing aligns with A's rational consumption style and need to navigate benefits independently as a freelancer in Shanghai, whereas Candidates B and C have more stable employment or business contexts that would make this specific flexible employment insurance guidance less central to their priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29044,
+    "latency_sec": 1.64,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6447,
+    "output_tokens": 101,
+    "total_tokens": 6548,
+    "api_response_id": "8faa9f6a-d7d3-4ff0-8f54-143f9a234343",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for 'Lin Nan,' a 28-32-year-old freelance illustrator in Shanghai with fluctuating project-based income and a moderately conservative risk profile. Candidate A matches this identity exactly, including the occupation, age range, location, and the need for liquidity-flexible, long-term retirement and health planning suited to a freelancer. The report's focus on Shanghai-specific social insurance for flexible workers, personal pension tax incentives, and commercial insurance/CCRC arrangements aligns with the financial and lifestyle priorities of a creative freelancer like Lin Nan, rather than a café owner (B) or a copywriter (C).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8821,
+    "output_tokens": 140,
+    "total_tokens": 8961,
+    "api_response_id": "1ff9741b-1abf-4f8c-8fc4-fc260e0218f0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

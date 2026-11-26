@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The excerpt is a highly technical, implementation-focused compliance roadmap for an AI agent, emphasizing architecture, data types, and cross-border privacy/AI governance—language and structure that align with a computer science student interested in AI/NLP and practical engineering details. Candidate B’s profile matches this technical orientation and preference for detailed technical specifics and application cases, unlike Candidate A’s law-student framing or Candidate C’s manufacturing/industry focus.",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 28147,
+    "latency_sec": 1.38,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5241,
+    "output_tokens": 109,
+    "total_tokens": 5350,
+    "api_response_id": "chatcmpl-Ef4esVqNPuft1gTr8bHRBpGMkd78W",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

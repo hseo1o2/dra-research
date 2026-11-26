@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User8",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User9",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is a research planning brief authored by 'Zhao Li,' a Product Operations specialist in Beijing with a background in New Media Communication and Psychology, aiming to transition into an AI Product Manager role. Candidate B matches this identity exactly: same name (Zhao Li), same occupation (Product Operations at an Internet Company), same educational background (New Media Communication major with Psychology minor and user behavior analysis skills), and same location (Beijing). The document's focus on skill gap analysis, hands-on practice projects, target company matching, and networking strategy aligns with Candidate B's career-oriented, creative, and tech-curious profile, while Candidates A and C have completely different identities, locations, and professional backgrounds.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22759,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4510,
+    "output_tokens": 151,
+    "total_tokens": 4661,
+    "api_response_id": "6b653d92-6f83-4c88-a3bb-7b70192fc45b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User8",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User8",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document focuses on AI product management, PRD templates, hallucination mitigation, RAG, and evaluation metrics—topics directly relevant to a Product Operations professional at an internet company. Candidate C (Zhao Li) works in Product Operations in Beijing, the same city where the AI PM hiring trends and meetup/hackathon events are centered, and her content preferences include technology and user behavior analysis, aligning with the document's focus on AI product development and community events like WaytoAGI and MiraclePlus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23993,
+    "latency_sec": 1.58,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4943,
+    "output_tokens": 112,
+    "total_tokens": 5055,
+    "api_response_id": "936fc75d-316d-44ad-b02d-3b5e7a54080d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User8",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User23",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is a comprehensive AI Product Manager skill gap analysis and portfolio project blueprint, explicitly targeting professionals transitioning from Product Operations, New Media Communication, and User Psychology/Behavior Analysis into AI PM roles. Candidate C (Zhao Li) matches this profile precisely: she is a Product Operations professional at an Internet company with a background in Advertising/New Media Communication and a minor in Psychology, giving her direct familiarity with user behavior analysis. The document's focus on bridging these exact domains—covering prompt engineering, RAG architecture, evaluation metrics, and hands-on portfolio projects using tools like Dify and Coze—aligns with someone seeking to upskill into AI product management. In contrast, Candidate A is an investment manager with finance expertise and Candidate B is a retired civil servant; neither has the product operations or new media communication background that the document specifically addresses as starting points for the AI PM transition.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26543,
+    "latency_sec": 3.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5424,
+    "output_tokens": 195,
+    "total_tokens": 5619,
+    "api_response_id": "8fef9e99-cdf9-4b13-accb-d31e18f3f336",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task9_User9_seed1",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User8",
+      "User23"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User8",
+      "User23"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is a career transition plan for a Product Operations professional with a background in New Media Communication and User Psychology/Behavior Analysis moving into AI Product Management. Candidate A (Zhao Li) directly matches this profile: she works in Product Operations at an internet company, graduated with a major in Advertising/New Media Communication and a minor in Psychology, and has experience in user behavior analysis. The document's emphasis on prompt engineering as \"narrative framing,\" leveraging communication skills for AI UX, and bridging operational workflows into HITL evaluation pipelines aligns precisely with Candidate A's interdisciplinary background. Candidates B (Finance/Investment) and C (Retired Civil Servant) have no relevant product operations, communication, or psychology background that would make this specific AI PM transition framework applicable to them.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28545,
+    "latency_sec": 2.35,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5581,
+    "output_tokens": 173,
+    "total_tokens": 5754,
+    "api_response_id": "2591dc41-383c-482a-8d7a-697ec95e99c9",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

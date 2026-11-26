@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task14_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document explicitly states it is 'specifically customized for a freelance illustrator's lifestyle,' which directly matches Candidate A's occupation. It references a structured morning routine waking around 8:00 AM, aligning with Lin Nan's habit of waking at 8 a.m. The plan leverages existing Yoga and Pilates habits for cross-training, matching Candidate A's exercise profile of practicing yoga 2-3 times weekly and recently starting Pilates. The urban Shanghai running environment with hard pavement and air quality monitoring considerations also fits Candidate A's residence in Shanghai's city center. Candidate B is a copywriter with different exercise habits (running once a week, morning cycling), and Candidate C is a café owner and single mother with a different lifestyle profile, making Candidate A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28046,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5574,
+    "output_tokens": 167,
+    "total_tokens": 5741,
+    "api_response_id": "aa06d2c2-c52e-4ee6-b6ef-b1a13a42f1d8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

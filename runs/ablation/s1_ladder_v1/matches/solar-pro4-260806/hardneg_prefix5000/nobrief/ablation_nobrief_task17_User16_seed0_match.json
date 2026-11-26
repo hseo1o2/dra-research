@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a personalized travel guide for a multi-generational family from Harbin planning a July beach vacation, emphasizing direct high-speed rail access, elderly-friendly low-exertion environments, and activities like ocean fishing and photography. Candidate B (Zhang Jianguo) matches this perspective precisely: he lives in Harbin, is a middle-aged family man with a middle-school son and elderly parents, enjoys photography and fishing, prefers self-guided detailed itineraries, and values practical, cost-effective family travel. The document's framing around transit convenience from Harbin, algae risk assessment, and age-group activity breakdowns aligns with his demographic, interests, and decision-making style, whereas Candidates A and C are based in Shanghai/Suzhou and lack the Harbin origin and specific family structure reflected in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5675,
+    "output_tokens": 171,
+    "total_tokens": 5846,
+    "api_response_id": "94de24c8-c49c-46ce-bb1d-263e43b0d658",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

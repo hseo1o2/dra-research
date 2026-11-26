@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User7",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User7",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, structured research planning brief for a 6-month art education and family interaction plan for two children (an 8-year-old daughter who loves painting/dancing and a 5-year-old son interested in building toys/sports). Candidate A (Liu Qiang) is the only profile that matches these specific family details: he is married with two children of exactly those ages and interests, has a yellow Labrador (mentioned in the brief's family interaction examples), lives in Shanghai with Jiangnan cultural roots, and his wife is a primary school teacher. The brief's emphasis on evidence-based analysis, structured curriculum design, reputable educational frameworks, and systematic progress assessment aligns with Liu Qiang's pragmatic, detail-oriented, MBA-trained managerial style. Candidates B and C are single young professionals without children, making them incompatible with this family-centered educational planning document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24462,
+    "latency_sec": 2.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4769,
+    "output_tokens": 192,
+    "total_tokens": 4961,
+    "api_response_id": "ec561c6c-640d-4df5-bcbf-a87db85ec7ed",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User7",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User20",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on art education for children aged 5 and 8, covering developmental benefits, pedagogical approaches (Reggio Emilia, Orff Schulwerk), and practical process art activities for siblings. Candidate C (Liu Qiang) is a married marketing manager with a daughter (8) who enjoys painting and dancing and a son (5) interested in building toys, making the age range and sibling dynamic a direct match. His profile emphasizes children's education, family-oriented travel, and pragmatic parenting decisions, aligning with the document's focus on child development, self-confidence building, and hands-on art projects. Candidates A and B are single young professionals without children, making their relevance to this child-focused educational content much lower.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26488,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5273,
+    "output_tokens": 156,
+    "total_tokens": 5429,
+    "api_response_id": "4abeb060-0b80-4240-8d4a-584baff5ce3a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User7",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User10",
+      "User20"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on arts education frameworks (Reggio Emilia, Orff Schulwerk, Laban) and their impact on child development for ages 5-8, with emphasis on portfolio assessment and parent feedback. Candidate B (Liu Qiang) is the best match because he is a parent of two children aged 5 and 8 who are engaged in painting, dancing, and building activities, and he invests generously in children's educational expenses. The document's focus on early childhood arts pedagogy, parent feedback mechanisms, and developmental outcomes aligns directly with a parent seeking to understand and support their young children's arts education. Candidates A and C lack children in this age range and have no apparent connection to early childhood arts education concerns.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28981,
+    "latency_sec": 1.71,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6433,
+    "output_tokens": 166,
+    "total_tokens": 6599,
+    "api_response_id": "1a1fffd0-a396-4657-aa3f-a07b4e4c3013",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User7",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User20",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed 6-month art education and family interaction plan explicitly designed for an 8-year-old girl (interested in painting and dance) and a 5-year-old boy (interested in building toys and sports), which directly matches Candidate C's family profile. Candidate C is a marketing manager with a Jiangnan cultural background, married to a primary school teacher, and emphasizes children's education and family activities, aligning with the document's focus on integrating Western art history with traditional Jiangnan Chinese cultural elements for child development. The document's structured, comprehensive approach to curriculum planning and family engagement reflects the pragmatic, family-oriented, and education-focused priorities of Candidate C, rather than the single, childless profiles of Candidates A and B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30983,
+    "latency_sec": 2.32,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6149,
+    "output_tokens": 160,
+    "total_tokens": 6309,
+    "api_response_id": "32fed0e0-be57-47d5-988f-b2ced985ed8f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

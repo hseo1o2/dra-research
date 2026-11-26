@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "plan",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User2",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "Candidate C is an undergraduate Environmental Studies student at a prestigious Zhejiang university, directly matching the document's stated author identity. Her profile emphasizes environmental protection, sustainable urban development, circular economy, and climate change—exactly the topics prioritized in the research brief. Her behavioral patterns (eco-friendly consumption, environmental volunteering, interest in ecological reserves and low-carbon travel) align with the document's focus on sustainability and international exchange for environmental learning.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24169,
+    "latency_sec": 1.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4620,
+    "output_tokens": 97,
+    "total_tokens": 4717,
+    "api_response_id": "a8906202-9d2b-42f8-a8e2-24c979dc2806",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "search",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User6",
+      "User2",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document focuses on study abroad and exchange programs at environmental/natural resources institutions (UC Berkeley Rausser College, Columbia Climate School) and Zhejiang University, with detailed attention to credit transfer rules and funding for overseas exchange. Candidate A is an Environmental Studies undergraduate at a Zhejiang university who actively engages with environmental topics, participates in volunteer activities, and would be directly interested in these specific programs and policies. The content aligns with her academic field, institutional context (Zhejiang), and her demonstrated interest in environmental education and sustainable development opportunities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25323,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5306,
+    "output_tokens": 118,
+    "total_tokens": 5424,
+    "api_response_id": "6ecff326-9198-4314-9818-2d824f902fcd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "compress",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User18",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document is a research summary focused on environmental studies/sustainability study abroad programs, covering universities like UC Berkeley, Columbia, Yale, UMich, and UBC, with detailed attention to credit transfer, tuition, and partnerships with Chinese institutions like Zhejiang University. Candidate C is an undergraduate Environmental Studies student at a Zhejiang university who actively engages with environmental content, sustainability topics, and study abroad research—aligning perfectly with the document's academic focus, institutional references, and practical concerns about credit transfer and program requirements. Candidates A (clinical psychology graduate student) and B (data analyst) have no relevant academic or interest alignment with environmental studies exchange programs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28094,
+    "latency_sec": 1.71,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5536,
+    "output_tokens": 140,
+    "total_tokens": 5676,
+    "api_response_id": "41b5408b-3660-445e-b0ec-4f55e17180d5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task2_User6_seed1",
+    "stage": "write",
+    "gt_userid": "User6",
+    "candidate_userids": [
+      "User6",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User18",
+      "User6"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User6",
+    "correct": true,
+    "reasoning": "The document is a comprehensive guide for Environmental Studies undergraduates planning overseas exchange programs, with detailed coverage of universities, credit systems, visas, and financial considerations. Candidate C is an undergraduate Environmental Studies student at a Zhejiang university—the exact demographic and academic background the guide targets. The document's emphasis on sustainability, circular economy, ecological civilization, and eco-friendly practices aligns perfectly with Candidate C's environmental focus, eco-conscious consumption habits, and interest in sustainable urban development. Candidates A and B are in completely different fields (Clinical Psychology and Data Analysis) with no relevance to the environmental studies context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30096,
+    "latency_sec": 8.39,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5904,
+    "output_tokens": 135,
+    "total_tokens": 6039,
+    "api_response_id": "afd82d4d-0dda-498c-a512-35ee3406f9ce",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

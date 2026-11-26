@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is a highly practical, cost-conscious beginner marathon training plan emphasizing injury prevention, simple equipment, and budget-friendly nutrition (e.g., homemade electrolyte drinks, cheap carb sources). Candidate A (Zhou Kai) best matches this framing: he comes from a modest farming family, values frugality and cost-effectiveness, has simple exercise habits (occasional jogging, ping-pong), and is a diligent, cautious decision-maker who would appreciate a structured, safe, and economical training guide. The document's focus on safety, gradual progression, and low-cost solutions aligns with A's pragmatic, budget-aware, and risk-averse profile, whereas B and C are more academically/technologically oriented and have more established or different exercise routines (cycling, basketball/yoga) that don't align as closely with the beginner, injury-prevention, and frugal-nutrition emphasis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27419,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7464,
+    "output_tokens": 187,
+    "total_tokens": 7651,
+    "api_response_id": "392918b5-9d4f-4cef-8aba-f4b32a5ab692",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

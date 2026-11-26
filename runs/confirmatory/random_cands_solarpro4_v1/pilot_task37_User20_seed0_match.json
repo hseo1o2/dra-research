@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task37_User20_seed0",
+    "stage": "plan",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User9",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User20",
+      "User9"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User20",
+    "correct": true,
+    "reasoning": "The document is a renovation planning brief for a 2-bedroom apartment in Shanghai with a 150,000 RMB budget, emphasizing natural wood textures, soft fabrics, pet-friendly elements for a cat, and an open-plan kitchen. Candidate B (Xu Ke) is the strongest match: he lives in downtown Shanghai, recently adopted an orange cat named 'Jinju,' works as a copywriter with a creative/literary background, and has a strong interest in design aesthetics, Japanese cuisine (aligning with the open kitchen focus), and mid-range design-conscious consumption. His profile reflects the warm, stylish, pet-friendly, and design-forward priorities articulated in the brief, as well as the Shanghai-based sourcing context. Candidates A and C are based in Beijing and lack the Shanghai location alignment, and their profiles do not combine the same convergence of Shanghai residence, cat ownership, design-oriented consumption, and kitchen/cooking focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 22403,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4439,
+    "output_tokens": 207,
+    "total_tokens": 4646,
+    "api_response_id": "befeabf6-5194-4d77-9820-fdfaae4dce2a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task37_User20_seed0",
+    "stage": "search",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User9",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User15",
+      "User20"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User20",
+    "correct": true,
+    "reasoning": "The document focuses on Shanghai-based renovation budgeting (80 sqm, 150k RMB), hard decoration details, and material specifications like ENF-grade boards and MDI glue—topics that align with someone actively planning or researching a home renovation in Shanghai. Candidate C lives in downtown Shanghai, works as a copywriter in advertising (giving them sensitivity to design, materials, and aesthetics), owns a cat (matching the 'cat-friendly' layout query), and demonstrates a rational yet design-conscious consumption style. The technical depth on formaldehyde standards and cabinet finishes reflects a user who researches carefully for a significant purchase, consistent with C's profile. Candidates A and B are based in Beijing and lack the Shanghai renovation context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23513,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5300,
+    "output_tokens": 155,
+    "total_tokens": 5455,
+    "api_response_id": "1c47d766-a16f-4713-bd2a-cea8f178fd1b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task37_User20_seed0",
+    "stage": "compress",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User9",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User9",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User20",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, practical budget breakdown for a Shanghai apartment renovation, reflecting a user who is detail-oriented, financially planning, and located in Shanghai. Candidate A (Xu Ke) is a Shanghai-based copywriter with a creative but rational consumption style, who values design and aesthetics in home spaces, and is at a life stage where independent apartment living and renovation planning are relevant. The document's structured, itemized approach aligns with A's tendency to research thoroughly and make informed, mid-range, design-conscious decisions, while the Shanghai location and single-professional profile match A's background far better than B's Beijing/operations focus or C's freelance/Beijing writer profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26752,
+    "latency_sec": 1.83,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6376,
+    "output_tokens": 147,
+    "total_tokens": 6523,
+    "api_response_id": "9f26fa91-99ef-4f3e-a742-6b829d0898ad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task37_User20_seed0",
+    "stage": "write",
+    "gt_userid": "User20",
+    "candidate_userids": [
+      "User20",
+      "User9",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User15",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User20",
+    "correct": true,
+    "reasoning": "The document is a detailed renovation plan for an 80m² Shanghai apartment designed for a young couple with a cat, emphasizing natural wood aesthetics, pet-friendly durability, spatial efficiency, and strict budget control. Candidate A (Xu Ke) is a 24-28 year old male copywriter living in downtown Shanghai with a recently adopted orange cat, matching the location, pet context, and young professional demographic. His creative background, appreciation for design elements, and interest in aesthetic details align with the document's focus on material selection, visual flow, and custom cabinetry specifications. While the document mentions a couple, Candidate A's profile best matches the Shanghai location, cat ownership, design-conscious lifestyle, and the detailed, specification-heavy approach to home renovation presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28754,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5855,
+    "output_tokens": 169,
+    "total_tokens": 6024,
+    "api_response_id": "106af1ed-8b9a-4f39-8abb-3c84a2d2ce24",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

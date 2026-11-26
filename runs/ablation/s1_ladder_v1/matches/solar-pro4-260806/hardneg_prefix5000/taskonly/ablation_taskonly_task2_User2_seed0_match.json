@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a comprehensive guide for graduate students planning short-term overseas exchange or visiting scholar programs, with detailed coverage of clinical psychology restrictions (HIPAA, HCPC, GZ-psycholoog), language requirements, visa types, and budget breakdowns across multiple countries. Candidate B is a graduate student in Clinical Psychology at a Beijing university, making her the most likely target audience. The document's emphasis on clinical practice boundaries, research attachment pathways, and funding sources (CSC, university grants) directly aligns with her academic field and potential interest in overseas clinical/research exchange opportunities. Candidates A (new media) and C (undergraduate CS) have no relevant connection to the clinical psychology focus and graduate-level exchange context of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26969,
+    "latency_sec": 2.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7462,
+    "output_tokens": 158,
+    "total_tokens": 7620,
+    "api_response_id": "1c663ce5-a9c3-49b8-9de5-e1085c217dcf",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

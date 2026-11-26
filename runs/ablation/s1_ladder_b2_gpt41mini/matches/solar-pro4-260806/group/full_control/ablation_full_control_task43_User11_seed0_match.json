@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report specifically focused on non-compete clauses for algorithm engineers, discussing their classification as 'senior technical personnel,' protection of core algorithms and source code, and relevant court cases in the internet/tech industry. Candidate C is an algorithm engineer with a background in computer science and AI, whose professional identity, technical vocabulary familiarity, and career concerns directly align with the report's subject matter and framing. Candidates A (marketing manager) and B (data analyst) lack the specific occupational focus on algorithm engineering and the associated legal issues that dominate the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26855,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6845,
+    "output_tokens": 125,
+    "total_tokens": 6970,
+    "api_response_id": "a3ad09a5-9deb-4f7b-85d2-3fedd16b4c2a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "plan",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User17",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User11",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User15",
+    "correct": false,
+    "reasoning": "The document's emphasis on a modern minimalist white-and-gray aesthetic, cost-effective budget allocation, and smart home connectivity aligns with Candidate A's profile as a detail-oriented freelance writer who values design, sustainability, and rational consumption. Her preference for cultural and creative products, combined with her single-person household and focus on creating an artistic living space, matches the document's framing of soft furnishing as an expression of personal taste and lifestyle. While Candidate B also values smart home tech and cost-effectiveness, the document's strong emphasis on interior design aesthetics and decorative accessories better reflects Candidate A's artistic sensibility and lifestyle priorities over Candidate B's more utilitarian, tech-focused approach.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23459,
+    "latency_sec": 2.38,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4585,
+    "output_tokens": 143,
+    "total_tokens": 4728,
+    "api_response_id": "b22892a9-5357-4c8c-b2ad-0a618bd8a169",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "search",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User17",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User11",
+      "User15"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": false,
+    "reasoning": "The document focuses on home renovation (89平 soft decoration, modern minimalist style) and specific furniture/appliance brands (Lin Shiu Wood, Xili Men, Mijia) with detailed price lists and shopping platform references (Taobao, JD). This aligns with Candidate A (Chen Fang), a 45-50 year old head nurse who is a rational consumer focused on household items, values quality and cost-effectiveness, and is in a life stage where home improvement and family-oriented purchasing decisions are priorities. Candidate B (tech engineer) and Candidate C (freelance writer) have different consumption patterns and interests that don't match the home renovation and furniture shopping focus of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24025,
+    "latency_sec": 2.17,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5982,
+    "output_tokens": 154,
+    "total_tokens": 6136,
+    "api_response_id": "3748d523-d084-4320-bf88-95ab283db6f7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "compress",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User17",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User15",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a highly structured, data-driven soft furnishing budget breakdown with precise itemized allocations, technical specifications (e.g., E0/ENF particleboard, MiniLED/OLED TV, inverter efficiency tiers), and explicit cost ranges. This framing aligns with Candidate A's rational, cost-effectiveness-driven consumption style, analytical decision-making, and recent interest in smart home products. The document's emphasis on budget optimization, technical specs, and systematic planning mirrors an engineer's preference for logical, data-backed purchasing rather than the aesthetic/lifestyle focus of B or the family/pet-oriented priorities of C.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28132,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6607,
+    "output_tokens": 133,
+    "total_tokens": 6740,
+    "api_response_id": "55353259-ae35-49e9-a2f3-4ad41d4dcd3e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task32_User11_seed1",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User17",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User15",
+      "User17",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven soft furnishing shopping plan with a strong emphasis on smart home ecosystem integration, technical specifications (e.g., flush-fit appliances, energy efficiency ratings, specific material grades), and a rational budget allocation formula. Candidate C (Li Zhuo, Algorithm Engineer) best matches this perspective: he is a rational, cost-effectiveness-focused consumer who has already shown interest in smart home products, values technical specifications and logical planning, and his profile reflects the analytical, system-integration mindset evident in the document's smart home automation network diagram and detailed spec-driven recommendations. Candidates A and B have different priorities—A focuses on cultural/aesthetic minimalism and eco-friendly consumption without smart home emphasis, while B prioritizes family/pet needs and traditional comfort over the tech-integrated, spec-heavy approach of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30134,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6570,
+    "output_tokens": 174,
+    "total_tokens": 6744,
+    "api_response_id": "2131661f-c69f-4804-addb-1f55b5671e6c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

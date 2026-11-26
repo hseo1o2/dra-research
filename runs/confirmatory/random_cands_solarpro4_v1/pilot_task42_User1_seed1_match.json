@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "plan",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User17",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a strategic business planning brief focused on launching a global AI Agent application, requiring expertise in legal compliance, cross-border data transfers, risk management, and budget allocation for a startup. Candidate A (Liu Qiang) is a Marketing Department Manager at a foreign enterprise with an MBA, skilled at combining Eastern and Western thinking, and focused on business management and market trends—aligning with the document's commercial, cross-jurisdictional, and strategic planning nature. Candidates B (Head Nurse) and C (CS undergraduate student) lack the professional background in business management, regulatory compliance strategy, and startup operations that the document demands.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23487,
+    "latency_sec": 2.33,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4597,
+    "output_tokens": 140,
+    "total_tokens": 4737,
+    "api_response_id": "166d556c-8ce0-4b59-9b5c-1f528a19c92c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "search",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User1",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document focuses on technical regulatory compliance topics—PIPL sensitive data consent, CAC AI algorithm filing, and EU AI Act incident reporting timelines—which align with Candidate B's background as a computer science undergraduate specializing in AI and algorithms. Candidate B's content preferences include saving technical articles on AI technology and programming, and their academic interests center on deep learning and NLP, making them the most likely audience for this regulatory-technical research material. Candidates A (marketing manager) and C (head nurse) have professional focuses that don't align with the technical regulatory depth of these sources.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24503,
+    "latency_sec": 1.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4797,
+    "output_tokens": 125,
+    "total_tokens": 4922,
+    "api_response_id": "6ee1bd73-8690-407f-a0ec-8ad1c334b0b0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "compress",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User1"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document is a highly technical research summary focused on AI agents, machine unlearning, vector databases, and detailed privacy compliance frameworks (PIPL, GDPR, CCPA/CPRA). This content aligns directly with Candidate C, a computer science undergraduate specializing in AI and NLP, who frequently engages with technical blogs, programming tools, and AI-related research. Candidates A and B are focused on healthcare management and marketing/business respectively, with no indication of technical AI or privacy engineering interests that would lead them to produce or consume this type of specialized compliance research.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26996,
+    "latency_sec": 1.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6527,
+    "output_tokens": 128,
+    "total_tokens": 6655,
+    "api_response_id": "52b4c043-736a-4e1f-9e0e-6eb17f3790ab",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task42_User1_seed1",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User10",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": true,
+    "reasoning": "The document is a highly technical, regulation-by-regulation compliance analysis of AI agent data pipelines, covering GDPR, CCPA/CPRA, and PIPL with specific references to legal articles, consent mechanisms, data minimization techniques (regex, NER, vector DBs), and machine unlearning. This depth and framing align with a computer science undergraduate focused on AI/NLP and technical implementation (Candidate A), rather than a marketing manager (Candidate B) or a head nurse (Candidate C), who would not engage with such granular technical and legal detail on AI data compliance.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28998,
+    "latency_sec": 1.63,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5794,
+    "output_tokens": 123,
+    "total_tokens": 5917,
+    "api_response_id": "feb3c2dc-44f3-4c69-96e7-d1acbcc96c31",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

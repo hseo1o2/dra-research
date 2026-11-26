@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task24_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User17",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User12",
+      "User13"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a detailed, analytical insurance evaluation report focused on a coastal property in Xiamen, with specific premium budgets (¥3,000-5,000), property valuations (¥300,000), and technical coverage analysis. Candidate B (Zhang Yu) best matches this perspective: he is a rational, data-driven decision-maker with financial knowledge, investment experience, and a focus on risk management. His profile includes property ownership, high-value assets, and a preference for thorough research before purchases. The report's structured, technical framing with policy clauses, exclusion tables, and insurer comparisons aligns with someone who approaches decisions analytically and values comprehensive risk assessment—traits characteristic of Candidate B's entrepreneurial, finance-literate profile. Candidates A and C have different priorities (healthcare/pet-focused and creative/café-focused respectively) that don't align with the property insurance analysis context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28058,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5547,
+    "output_tokens": 202,
+    "total_tokens": 5749,
+    "api_response_id": "8c91a9e2-3911-42a5-9198-d81b22a84a21",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task32_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, budget-conscious home furnishing and appliance procurement plan for an 89㎡ three-bedroom apartment, explicitly addressing pet-friendly materials (cat-scratch fabric), children's spaces, and a rational, data-driven allocation of a 100,000 RMB budget. Candidate A (Liu Qiang) is a married father of two with a Labrador, living in a high-end Shanghai community, who values quality, cost-effectiveness, and systematic planning for family life—aligning closely with the document's focus on durable furniture, appliance comparisons, pet considerations, and a structured budget breakdown. Candidates B and C are single, without children, and their profiles emphasize career, fitness, or investment interests rather than the family-oriented, multi-room furnishing project described in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 2.46,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8093,
+    "output_tokens": 172,
+    "total_tokens": 8265,
+    "api_response_id": "6434c7fd-bb9b-4460-b381-8a361bd1c258",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

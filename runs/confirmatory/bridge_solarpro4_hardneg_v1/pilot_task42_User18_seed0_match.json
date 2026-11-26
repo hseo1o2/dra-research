@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task42_User18_seed0",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a structured, business-oriented research planning brief focused on cross-border data compliance, risk management, and budget allocation for a global AI product launch. Candidate C (Liu Qiang) is a marketing department manager in a foreign enterprise with an MBA, strong business acumen, and experience balancing multiple priorities—aligning well with the document's professional framing, emphasis on regulatory frameworks, infrastructure planning, and pragmatic budget breakdown. In contrast, Candidate A is a state-owned enterprise manager with a mechanical engineering background and no apparent connection to data compliance or global tech product launches, while Candidate B is a data analyst focused on technical tools and personal productivity rather than strategic compliance planning for a multi-jurisdictional product rollout.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24470,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4779,
+    "output_tokens": 156,
+    "total_tokens": 4935,
+    "api_response_id": "899f727d-2d5e-4cff-a17e-5fcfec65bc51",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User18_seed0",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document focuses on China's PIPL, CAC regulations, and cross-border data transfer thresholds—highly technical legal and compliance content relevant to data professionals. Candidate C, a data analyst at an internet company who actively follows technology and business analysis content, is the most likely audience. Candidates A and B are SOE managers and marketing managers with no evident connection to data compliance work, making them far less likely to engage with this specialized regulatory material.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26248,
+    "latency_sec": 1.49,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5226,
+    "output_tokens": 108,
+    "total_tokens": 5334,
+    "api_response_id": "3f6b2e72-dfff-4a62-91b3-373d2ada10c0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User18_seed0",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a highly technical, jurisdiction-by-jurisdiction compliance analysis focused on data classification, consent mechanisms, and regulatory frameworks (PIPL, GDPR, CPRA, EU AI Act). This content framing—dense legal/technical detail, structured matrices, and explicit focus on data processing requirements—aligns most closely with Candidate A, a data analyst who works with data processing daily, values meticulous research, and operates in an internet company context where such compliance issues are directly relevant. Candidates B and C are more focused on general management, family life, and broader business/marketing topics rather than the granular data privacy and AI regulatory analysis presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28741,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5900,
+    "output_tokens": 144,
+    "total_tokens": 6044,
+    "api_response_id": "e0ce6dda-a485-4047-9676-5e6adc7fb97a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a strategic compliance report for a Beijing-based startup deploying AI agents across China, EU, and US, emphasizing capital efficiency, multi-region data architecture, and cross-jurisdictional regulatory frameworks. Candidate A (Liu Qiang) is a marketing manager in a foreign enterprise with an MBA, skilled at combining Eastern and Western thinking, and focused on market trends and innovative management models—aligning with the document's international regulatory scope, business strategy framing, and pragmatic, detail-oriented decision-making style. Candidates B and C lack the cross-border business context and strategic compliance focus evident in the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 2.14,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5988,
+    "output_tokens": 133,
+    "total_tokens": 6121,
+    "api_response_id": "14abdb8f-7c7c-4604-bbc8-ec63ad82c11e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

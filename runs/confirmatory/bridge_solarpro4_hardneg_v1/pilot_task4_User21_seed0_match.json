@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "plan",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User21",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document's author profile (40-45-year-old entrepreneur in Shanghai with a Zhejiang University Economics degree and Fudan MBA) directly matches Candidate A's basic attributes. The research brief's focus on executive education, strategic leadership, and ROI for entrepreneurs aligns with Candidate A's pragmatic, data-driven decision-making style and business-oriented content preferences. Candidate B is too young (26-30) and works as an investment manager, while Candidate C is a marketing manager aged 30-35, neither matching the entrepreneur profile or the seniority level implied by the executive education focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24904,
+    "latency_sec": 1.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4819,
+    "output_tokens": 132,
+    "total_tokens": 4951,
+    "api_response_id": "5ac109b3-c509-443a-bb58-2693e8e8b85e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "search",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User21",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document focuses on top-tier Executive MBA programs (CEIBS, Tsinghua-INSEAD, INSEAD, Wharton) with detailed attention to tuition, rankings, and curriculum—topics most relevant to senior executives or entrepreneurs considering advanced leadership education. Candidate B, as a 40-45-year-old entrepreneur with an MBA and strong business acumen, aligns with this executive-level perspective. The document's emphasis on global networks, prestige rankings, and part-time formats suits someone with established career status and resources, unlike the younger, more cost-conscious profiles of A or C.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25972,
+    "latency_sec": 2.17,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5222,
+    "output_tokens": 131,
+    "total_tokens": 5353,
+    "api_response_id": "87421bcb-d585-4831-bfab-db550cf1418d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "compress",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User21"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on EMBA program comparisons (CEIBS, Tsinghua-INSEAD, PKU Guanghua-Kellogg, Fudan-WashU) with detailed tuition, curriculum, and admissions data, reflecting a user actively researching executive education options. Candidate A (Liu Qiang), a marketing manager with an existing MBA background, uses LinkedIn and Zhihu/Dedao for career development, prefers in-depth business analysis, and has the financial capacity and professional motivation to pursue a part-time EMBA while balancing family responsibilities. Candidate B is a single investment manager focused on finance rather than executive education, and Candidate C is an established entrepreneur less likely to be comparing EMBA programs at this level of detail. The document's pragmatic, data-driven framing aligns best with Candidate A's profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28546,
+    "latency_sec": 2.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7076,
+    "output_tokens": 172,
+    "total_tokens": 7248,
+    "api_response_id": "2039a66c-511c-4c0e-a0ca-bcfd4f91f7eb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User21",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document explicitly targets a 40-45-year-old Shanghai entrepreneur with a Zhejiang University Economics degree and Fudan MBA—attributes that match Candidate B exactly. The report's focus on advanced technical/digital competence, elite executive networks, and cross-border strategic vision aligns with Candidate B's entrepreneurial role, international business travel patterns, and interest in leadership and market analysis content. Candidate A is too young and in a different occupation, while Candidate C has a different educational background and is a marketing manager rather than an entrepreneur.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30548,
+    "latency_sec": 1.64,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6009,
+    "output_tokens": 117,
+    "total_tokens": 6126,
+    "api_response_id": "082692cb-22cc-4f14-95f9-28c20e4887d0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

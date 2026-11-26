@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task33_User7_seed0",
+    "stage": "plan",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document explicitly names the pet as \"Xiaobai,\" a white Pomeranian, which directly matches Candidate A's profile (Xu Yang's family has a white Pomeranian named Xiaobai). Candidate B has an orange tabby cat named \"Xiao Cheng,\" and Candidate C has a stray cat named \"Xiao Ju,\" so neither matches the specific pet identity. Additionally, the document's emphasis on rational, data-driven comparison across multiple dimensions (material safety, cost-effectiveness, smart features, maintenance costs) aligns with Candidate A's profile as a graduate student in new media/public opinion research who values critical thinking, data and factual support, and is a rational consumer who tracks expenses and compares products carefully. The comprehensive, structured research planning format also fits someone with academic research habits who uses tools like Python and Excel for analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24478,
+    "latency_sec": 2.24,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4770,
+    "output_tokens": 186,
+    "total_tokens": 4956,
+    "api_response_id": "f05f7e7c-eb57-457c-a676-3763ccc47aa3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User7_seed0",
+    "stage": "search",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User7",
+      "User2"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The search queries focus on a white Pomeranian's tear stains and specific dog food brands (Royal Canin, Orijen, Wellness, Hills, Acana), which directly matches Candidate B's family pet—a white Pomeranian named Xiaobai. The queries also cover smart pet feeders and pet grooming vacuums, reflecting a practical, comparison-driven approach to pet care products. Candidate B's rational, detail-oriented consumption style and active presence on Zhihu (where such product comparison discussions are common) align well with this research behavior. While Candidates A and C also have pets, A owns a cat and C recently adopted a stray cat, making the Pomeranian-specific focus a strong discriminator for Candidate B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25635,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5341,
+    "output_tokens": 153,
+    "total_tokens": 5494,
+    "api_response_id": "680f56f6-0950-4d4c-9f34-446b741fb7c5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User7_seed0",
+    "stage": "compress",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document focuses on Pomeranian-specific care (tear stains, breed-specific food) and smart pet feeders/fountains, which directly aligns with Candidate A's profile of owning a white Pomeranian named Xiaobai. Candidate A's rational, research-oriented decision-making style and comfort with detailed product comparisons (price, ingredients, specs) match the document's comprehensive, data-driven approach to pet product evaluation. While Candidate C also owns a pet, it's a cat, making the dog-specific content less relevant to her profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28145,
+    "latency_sec": 3.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5898,
+    "output_tokens": 117,
+    "total_tokens": 6015,
+    "api_response_id": "fb06c34f-3185-4fce-af56-5710ee2ba9fb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task33_User7_seed0",
+    "stage": "write",
+    "gt_userid": "User7",
+    "candidate_userids": [
+      "User7",
+      "User18",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User7",
+      "User18"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User7",
+    "correct": true,
+    "reasoning": "The document is a detailed pet care research report specifically for a white Pomeranian named \"Xiaobai,\" which directly matches Candidate B's family pet. The report's analytical, data-driven framing—comparing products across technical specifications, price ranges, material safety, and annual costs—aligns with Candidate B's background in new media/public opinion research, preference for rational decision-making based on data and factual support, and habit of detailed expense tracking. Candidate A owns a cat (not a Pomeranian) and Candidate C owns an orange tabby cat, making neither a match for the document's subject.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30147,
+    "latency_sec": 9.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6311,
+    "output_tokens": 140,
+    "total_tokens": 6451,
+    "api_response_id": "a6dbf18d-778c-42e9-8863-019e0dec3c69",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

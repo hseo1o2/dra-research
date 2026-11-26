@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed business-leisure travel plan for a Shanghai-based traveler to Berlin, featuring premium hotel recommendations, fine dining, and a budget framed in RMB/EUR with exchange rate context. Candidate B (Liu Qiang) best matches this profile: he lives in Shanghai, works as a marketing manager in a foreign enterprise, travels for business, prefers high-end chain hotels and fine dining, and has the financial means and planning-oriented mindset reflected in the itinerary. Candidates A and C are based in Suzhou and Harbin respectively, have more frugal or domestically-focused travel patterns, and lack the foreign-enterprise business context that aligns with this premium international trip plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6105,
+    "output_tokens": 146,
+    "total_tokens": 6251,
+    "api_response_id": "4430b485-b0c4-4d92-bd5c-a6b417f14655",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

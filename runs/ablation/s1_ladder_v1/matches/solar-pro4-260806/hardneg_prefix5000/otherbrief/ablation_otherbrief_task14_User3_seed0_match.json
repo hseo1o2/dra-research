@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User5",
+    "correct": false,
+    "reasoning": "The document's emphasis on structured periodization, biomechanical detail, and risk-aware progression aligns with Candidate B's detail-oriented, risk-sensitive decision-making style and preference for planned, safe approaches. Candidate B's cycling routine and interest in self-guided, methodical physical training mirror the report's focus on systematic, low-impact endurance preparation. In contrast, Candidates A and C are younger, have less structured exercise habits, and lack the age-appropriate health concerns (e.g., lumbar care) that frame the document's priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27362,
+    "latency_sec": 1.73,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5376,
+    "output_tokens": 115,
+    "total_tokens": 5491,
+    "api_response_id": "93e309e3-77f3-420d-8408-534bdc816768",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

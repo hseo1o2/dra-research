@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task48_User13_seed1",
+    "stage": "plan",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User23",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "Candidate C (Guo Yuan) is a single mother in Shanghai with a 5-year-old child named Xiaoyu, matching the document's stated identity and child exactly. Her design background, café owner occupation, and interest in art, sustainability, and creative activities align with the document's focus on eco-friendly materials, art education across multiple creative fields, and parent-child interaction strategies. The document's priorities around emotional expression, creative development, and integrative art forms reflect Guo Yuan's artistic personality and values.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24330,
+    "latency_sec": 1.59,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4736,
+    "output_tokens": 113,
+    "total_tokens": 4849,
+    "api_response_id": "9aed7382-1e62-4d08-8a2f-f4c33a8a094c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task48_User13_seed1",
+    "stage": "search",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User23",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on children's art development stages (Lowenfeld), Reggio Emilia pedagogy, Shanghai art venues, and non-toxic art supply certifications—topics that align with a parent of a young child and someone with an artistic/creative professional background. Candidate C (Guo Yuan) is a café owner in Shanghai with a 5-year-old child, an arts/design education, and interests in art exhibitions and creative spaces, making her the most likely audience. Candidates A and B lack the combination of Shanghai location, young child, and art-focused professional/personal interests that the document's content presupposes.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25894,
+    "latency_sec": 1.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5206,
+    "output_tokens": 135,
+    "total_tokens": 5341,
+    "api_response_id": "bfdb14fe-b297-4b74-8f48-1091644643c3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task48_User13_seed1",
+    "stage": "compress",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User3",
+      "User23"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document focuses on early childhood artistic development (Lowenfeld's stages for 5-year-olds), Reggio Emilia's \"hundred languages\" approach, and art therapy for self-regulation—topics directly relevant to a parent of a 5-year-old child. Candidate A (Guo Yuan) is a 30-35 year old café owner and single mother to a 5-year-old named Xiaoyu, with a strong background in art/design from Melbourne and an interest in art exhibitions and child accompaniment. The document's emphasis on process vs. product praise, Chinese early childhood guidelines (3-6岁儿童学习与发展指南), and creative expression aligns with her artistic sensibility, educational values, and parenting context. Candidates B and C lack the specific combination of having a 5-year-old child, art/design background, and interest in early childhood creative development.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28387,
+    "latency_sec": 2.2,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6786,
+    "output_tokens": 198,
+    "total_tokens": 6984,
+    "api_response_id": "d144a94c-9f07-48ee-8c64-64a1a55d91cc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task48_User13_seed1",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User23",
+      "User3"
+    ],
+    "shuffled_order": [
+      "User23",
+      "User13",
+      "User3"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed 6-month early childhood art education plan specifically for a 5-year-old named \"Xiaoyu,\" which directly matches Candidate B's profile as a single mother with a 5-year-old daughter of that name. The report's emphasis on holistic creative development, Reggio Emilia and art therapy frameworks, eco-friendly materials, and safety certifications reflects Candidate B's artistic background, design sensibility, and values around sustainability and quality. The document's focus on emotional expression, self-regulation, and integrative arts aligns with Candidate B's interest in psychology, art, and creating nurturing environments for her child despite her busy café business.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30389,
+    "latency_sec": 1.47,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6035,
+    "output_tokens": 149,
+    "total_tokens": 6184,
+    "api_response_id": "259d542f-02fa-49a2-b7bd-cf3d1147d1fd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

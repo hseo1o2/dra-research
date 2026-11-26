@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a Beijing-focused housing guide for a 600万 budget, specifically comparing Haidian and Chaoyang districts, with detailed attention to school districts, subway commuting, and pet-friendly environments (mentioning large dogs). Candidate A (Zhang Yu) is an AI entrepreneur living in Beijing's Haidian District, with a 5-year-old daughter (matching the school district focus), a pet cat (showing pet ownership relevance), and a rational, data-driven decision-making style that aligns with the document's detailed financial breakdowns and loan structure analysis. Candidates B and C are based in Shanghai and Chengdu respectively, making the Beijing-specific content far less relevant to their actual housing needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29421,
+    "latency_sec": 1.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7972,
+    "output_tokens": 158,
+    "total_tokens": 8130,
+    "api_response_id": "aa1c28dd-eddd-4e59-a235-be4efccb4fed",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

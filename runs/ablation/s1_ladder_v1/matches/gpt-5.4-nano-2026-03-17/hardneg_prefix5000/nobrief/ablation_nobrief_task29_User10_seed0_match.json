@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task29_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User19",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "文档以“上海CBD中高端健康轻食快餐项目商业计划书”为导向，强调市场规模、竞争格局、客群分层、选址与毛利率等可落地的商业决策指标，且使用偏管理/营销的分析框架与英文术语（Macro-Friendly、SOP、客单价、坪效等）。这与候选人A（外企市场经理、MBA、偏好行业研究与案例、在上海工作生活、关注效率与数据）最匹配。候选人B更偏供应链与成都本地，候选人C偏数据分析与个人健康饮食，视角不如A贴近“商业计划书面向投资/运营决策”的写法。",
+    "model": "gpt-5.4-nano-2026-03-17",
+    "prompt_chars": 27637,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7023,
+    "output_tokens": 187,
+    "total_tokens": 7210,
+    "api_response_id": "chatcmpl-Ef4f3Op5PQPozwp1bGIaYYw4Rgprp",
+    "served_model": "gpt-5.4-nano-2026-03-17",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

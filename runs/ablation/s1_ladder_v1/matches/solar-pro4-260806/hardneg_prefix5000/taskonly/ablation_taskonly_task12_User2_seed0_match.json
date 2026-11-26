@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a systematic self-study guide for emotional management and self-awareness enhancement, heavily grounded in clinical psychology frameworks (CBT, DBT, ACT, EFT, MBSR) with detailed therapeutic tools like thought records and behavior chain analysis. Candidate B, a graduate student in Clinical Psychology, directly aligns with this content's academic depth, therapeutic focus, and self-improvement orientation. Her profile shows active engagement with psychology learning apps, forum discussions, and content preferences centered on psychology articles and emotional communication, matching the document's emphasis on evidence-based psychological approaches. Candidates A and C lack the clinical psychology background and specific interest in therapeutic emotional regulation methods that define this document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26969,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7275,
+    "output_tokens": 153,
+    "total_tokens": 7428,
+    "api_response_id": "3aaa35a6-b29e-44ed-a0a5-2cae78bea0c0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

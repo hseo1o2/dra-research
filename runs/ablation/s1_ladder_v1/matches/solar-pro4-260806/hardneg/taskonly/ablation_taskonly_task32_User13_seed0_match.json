@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task32_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed soft-furnishing and appliance budget plan for an 89㎡ three-bedroom apartment with a ¥100,000 budget, explicitly addressing a 5-year-old child, multiple pets (cats and a corgi), and specific safety/health needs (anti-collision, anti-scratch, de-shedding, eye-care lighting). Candidate A (Guo Yuan) is a single mother with a 5-year-old child (Xiaoyu) and three pets (orange tabby, ragdoll, corgi), matching the family structure and pet types precisely. Her artistic, design-conscious background and preference for natural, sustainable, boutique aesthetics align with the document's \"Modern Natural\" style, material choices (wood, cat-scratch fabric, sage green), and emphasis on aesthetics alongside functionality. Candidates B and C lack the child and multi-pet household context, making A the clear match.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30124,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10481,
+    "output_tokens": 210,
+    "total_tokens": 10691,
+    "api_response_id": "f35056a9-65c3-407c-b570-0ac42c195d89",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

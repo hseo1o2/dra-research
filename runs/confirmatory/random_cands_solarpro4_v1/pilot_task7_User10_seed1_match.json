@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task7_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User3",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User21",
+      "User3"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a strategic research planning brief for launching an AI EdTech startup, requiring business plan frameworks, market research methodology, platform architecture, and financing advice. Candidate A (Liu Qiang) is a marketing manager with an MBA from Shanghai Jiao Tong University, skilled in combining Eastern and Western management thinking, and actively consumes business management content (Harvard Business Review, case studies). This professional background and content preferences align perfectly with the document's focus on business planning, market analysis, and strategic execution. Candidate B is an entrepreneur but with a stronger focus on art, luxury consumption, and established business operations rather than EdTech startup planning. Candidate C is a student, not the target audience for this strategic planning document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24876,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4800,
+    "output_tokens": 163,
+    "total_tokens": 4963,
+    "api_response_id": "bfd14e56-0242-4391-a199-650bfcd8bd61",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task7_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User3",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User10",
+      "User21"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User21",
+    "correct": false,
+    "reasoning": "The document focuses on EdTech unit economics (CAC, LTV, churn), pricing research methods (Van Westendorp), and AI architecture for higher education (RAG, FERPA, LMS/LTI compliance). This content is aimed at an entrepreneur or business leader evaluating EdTech product strategy, pricing, and compliance—not a student consumer. Candidate C (Huang Zhi), a 40-45-year-old entrepreneur with an MBA, strong business acumen, and a son interested in programming/robotics, best matches this strategic, data-driven, and compliance-aware framing. Candidates A (undergraduate student) and B (marketing manager) are less aligned with the entrepreneurial and architectural depth of the content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25969,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5184,
+    "output_tokens": 155,
+    "total_tokens": 5339,
+    "api_response_id": "1c465a78-bbd6-4450-bbf3-de711e716f20",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task7_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User3",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User3",
+      "User21"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed market research methodology for an EdTech AI tool targeting higher education, covering pricing frameworks (Van Westendorp, Gabor-Granger), survey design, TAM/SAM/SOM analysis, and B2B2C integration strategies. This content is highly relevant to a marketing/business manager who would be evaluating product-market fit, pricing strategy, and go-to-market approach for an EdTech product. Candidate A (Liu Qiang), a Marketing Department Manager with an MBA, regularly consumes market analysis reports, business case studies, and industry trend content, and makes data-driven decisions—aligning perfectly with the document's analytical framing and business focus. Candidate B is a student who would be a research subject, not the document's intended audience. Candidate C is an entrepreneur but the document's specific emphasis on EdTech market sizing, pricing sensitivity, and institutional integration strategies maps more directly to a marketing professional's needs than a general entrepreneur's profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28488,
+    "latency_sec": 1.91,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5995,
+    "output_tokens": 211,
+    "total_tokens": 6206,
+    "api_response_id": "48dcfb01-1ed9-48d5-beaf-51e4b76f2e48",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task7_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User3",
+      "User21"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User3",
+      "User21"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User21",
+    "correct": false,
+    "reasoning": "The document is a strategic blueprint for launching a venture-backed AI higher education startup, featuring business plan frameworks, market research methodologies, pricing models, and enterprise compliance considerations. Candidate C (Huang Zhi, 40-45, Entrepreneur with MBA from Fudan) best matches this perspective: he is an entrepreneur with business education, focuses on business trends and market analysis, makes data-driven decisions, and has experience with venture-backed ventures. The document's emphasis on financial summaries, capital requirements, pricing strategy, and scalable distribution aligns with an entrepreneur's priorities. Candidate A (marketing manager) would focus more on marketing execution than startup strategy, while Candidate B (undergraduate student) lacks the business expertise and entrepreneurial perspective needed to produce or consume such a strategic document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30490,
+    "latency_sec": 2.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6120,
+    "output_tokens": 168,
+    "total_tokens": 6288,
+    "api_response_id": "fc07e1eb-9195-46fa-bd73-05b929d05351",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

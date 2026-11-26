@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task4_User19_seed1",
+    "stage": "plan",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document's user is a 35-40-year-old Supply Chain Manager in Chengdu with a Logistics Management degree from Southwest Jiaotong University, married with a 6-year-old child, seeking an MBA/EMBA or specialized degree. Candidate C matches all these attributes precisely: Zhou Jun is a 35-40-year-old male Supply Chain Manager, also a SWJTU Logistics Management graduate, married with a 6-year-old daughter, living in Chengdu. The document's focus on manufacturing supply chain experience, domestic/regional university options (SWJTU, Sichuan University), and balancing work-family-study in Chengdu aligns perfectly with Candidate C's pragmatic, efficiency-oriented profile and supply chain industry focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25391,
+    "latency_sec": 2.63,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4936,
+    "output_tokens": 157,
+    "total_tokens": 5093,
+    "api_response_id": "7651f30c-e498-495e-aae6-828a6b12005a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User19_seed1",
+    "stage": "search",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User19",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on MBA/EMBA programs in Chengdu (SWJTU, UESTC, SCU) with detailed tuition, admission deadlines, and program formats. Candidate A is a supply chain manager based in Chengdu, graduated from SWJTU with a logistics background, and shows strong interest in business management content and career development. His profile aligns perfectly with the geographic focus (Chengdu), the educational context (SWJTU alumni), and the professional interest in advanced business degrees. Candidates B and C are based in Shanghai and have no connection to Chengdu or the specific universities mentioned.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26107,
+    "latency_sec": 1.49,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5321,
+    "output_tokens": 137,
+    "total_tokens": 5458,
+    "api_response_id": "42b869ed-1f94-4b09-a7ba-d9ac4ed35c92",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User19_seed1",
+    "stage": "compress",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document focuses on MBA/EMBA programs in Chengdu, specifically Southwest Jiaotong University (SWJTU), UESTC, and Sichuan University, with detailed tuition, admission, and delivery format information. Candidate B (Zhou Jun) is a Chengdu-based supply chain manager who graduated from SWJTU with a Logistics Management background, making him the most likely audience for this locally-focused business education research. His pragmatic, efficiency-oriented decision-making style and interest in business management content align with the document's practical, comparison-driven framing. Candidates A and C are Shanghai-based and lack the Chengdu/SWJTU connection that dominates the document's focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28635,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7362,
+    "output_tokens": 149,
+    "total_tokens": 7511,
+    "api_response_id": "2b5e171d-25eb-40a3-89ec-cf46988f3c01",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task4_User19_seed1",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a higher education decision framework explicitly tailored to a 35–40-year-old Supply Chain Manager based in Chengdu with a Bachelor's in Logistics from Southwest Jiaotong University, a spouse who is a primary school teacher, and a 6-year-old child—details that match Candidate C (Zhou Jun) almost exactly. The report's focus on balancing a 50+ hour manufacturing workweek, family stability, and two career tracks (Executive Management vs. Digital SCM Analytics) aligns with Zhou Jun's pragmatic, efficiency-driven personality and his background in manufacturing supply chain management. Candidates A and B differ in age, occupation, location, and family context, making them poor fits for this highly specific persona-driven analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30637,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5871,
+    "output_tokens": 160,
+    "total_tokens": 6031,
+    "api_response_id": "4f5f1ee0-81cc-45db-8f02-3aa88998207f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

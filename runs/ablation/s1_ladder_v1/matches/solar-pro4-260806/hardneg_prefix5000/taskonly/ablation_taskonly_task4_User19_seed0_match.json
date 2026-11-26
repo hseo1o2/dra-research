@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task4_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User19",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document targets mid-to-senior professionals seeking to transition from functional management to executive general management, evaluating executive MBA programs, employer perception in China, and ROI. Candidate C (Liu Qiang, 30-35, Marketing Department Manager in a foreign enterprise) best matches this profile: he is already in a management role, has an MBA background, works in a foreign enterprise (aligning with the document's coverage of joint international MBAs and global networks), and his content preferences (HBR articles, management case studies, market analysis) reflect the strategic career advancement focus of the report. Candidates A and B are earlier-career professionals (data analyst, supply chain manager) whose profiles align more with specialized master's or domestic programs rather than the executive-level transition focus of this document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27637,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5257,
+    "output_tokens": 172,
+    "total_tokens": 5429,
+    "api_response_id": "335ee147-e399-4cf3-a779-981ed2296ae4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

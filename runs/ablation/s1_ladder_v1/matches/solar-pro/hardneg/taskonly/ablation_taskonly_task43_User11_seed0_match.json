@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on legal aspects of non-compete clauses, compensation, and rights of employees in tech/Internet industries, particularly targeting algorithm engineers or high-tech professionals. Candidate C is an Algorithm Engineer with a background in AI and recommendation systems, matching the document's technical focus. The document's emphasis on legal protections for employees handling core technical secrets aligns with Candidate C's role as a high-tech professional. Candidates A (marketing manager) and B (data analyst) lack the specific technical and legal context relevance seen in Candidate C's profile.",
+    "model": "solar-pro",
+    "prompt_chars": 28712,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9511,
+    "output_tokens": 130,
+    "total_tokens": 9641,
+    "api_response_id": "c35b6f58-6e9e-41a7-864d-05e4b5b18489",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

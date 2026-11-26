@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task47_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a comprehensive, evidence-based guide on children's and adolescents' sports planning, emphasizing scientific standards (WHO, ACSM, AAP), age-specific development, and family engagement strategies grounded in psychology (Self-Determination Theory). Candidate B (Liu Qiang) best matches this perspective: he is a marketing manager with an MBA, has two young children (ages 5 and 8) who are at the key developmental stages covered in the guide, and his profile shows a pragmatic, data-driven decision-making style with a focus on children's education and quality family activities. His interest in structured planning, self-guided family trips, and investment in children's extracurricular activities aligns with the document's emphasis on systematic planning, multi-sport participation, and fostering long-term exercise habits through family involvement. Candidates A and C have older children or different priorities that make them less aligned with the specific age-focused, science-heavy framing of this guide.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9208,
+    "output_tokens": 199,
+    "total_tokens": 9407,
+    "api_response_id": "2a824e6a-ab25-4b6b-b8c3-6b94e1899820",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, structured 6-month integrated art education and family interaction plan tailored for an 8-year-old girl (fine motor, visual expression, dance) and a 5-year-old boy (gross motor, 3D construction, kinetic energy). Candidate C is the only profile with exactly these two children with matching interests (daughter enjoys painting and dancing; son is interested in building toys and basketball), and as a marketing manager in a foreign enterprise with an MBA, he would value the evidence-based, systematic, and pedagogically framed approach. Candidates A and B have only one child of different ages/genders, making them a poor fit for this dual-child, age- and gender-specific plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29175,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5588,
+    "output_tokens": 156,
+    "total_tokens": 5744,
+    "api_response_id": "c59fb663-c097-49d2-acec-31c94d360ea6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

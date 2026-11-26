@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document explicitly targets a 25–30-year-old female professional in Shanghai, which directly matches Candidate C (Liu Lu, 25–30, female, data analyst in Shanghai). The report's focus on long-term retirement planning, dynamic allocation strategies, and systematic coverage adjustments aligns with Candidate C's detail-oriented, data-driven personality and her preference for thorough research and long-term value. Additionally, the plan's emphasis on early-career insurance accumulation and life-stage-based adjustments resonates with Candidate C's current life stage and forward-looking planning approach.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.64,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6034,
+    "output_tokens": 125,
+    "total_tokens": 6159,
+    "api_response_id": "67eb66af-e6ed-4d26-9698-8e37bb71cd2d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a Beijing-focused home-buying guide for a 600万 budget, 80-100㎡ second-hand home, explicitly targeting a family with two children and a large dog (Alaskan Malamute), with detailed analysis of Haidian vs Chaoyang districts, school district policies, and pet-friendly community environments. Candidate B (Liu Qiang) matches this profile precisely: he is a married father of two (8-year-old daughter, 5-year-old son), owns a yellow Labrador (large dog), works in marketing in a foreign enterprise (likely commuting to CBD/Chaoyang area), and values education and quality of life. Candidate A has only one child and a cat, not a large dog. Candidate C lives in Chengdu, not Beijing, and his profile doesn't align with the Beijing-specific school district and district comparison focus of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32421,
+    "latency_sec": 2.49,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10181,
+    "output_tokens": 192,
+    "total_tokens": 10373,
+    "api_response_id": "9b4df43e-2f59-4cdc-9c18-b1ffd7964c27",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

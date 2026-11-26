@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User14",
+      "User3",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User22",
+      "User14"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User14",
+    "correct": false,
+    "reasoning": "The document is explicitly titled as a training plan for 'Lin Nan,' matching Candidate C's name and identity as a freelance illustrator. It references specific details from Candidate C's profile, including his cat 'Mo Mo,' his freelance lifestyle requiring schedule flexibility, and his preference for park environments. The content framing—emphasizing injury prevention, gradual progression, and lifestyle integration over performance metrics—aligns with Candidate C's exercise goals of stress relief and health maintenance rather than the competitive or performance-oriented goals suggested for Candidates A and B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30450,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6146,
+    "output_tokens": 118,
+    "total_tokens": 6264,
+    "api_response_id": "c6da75ad-3d99-4794-b7f7-a624e2ddd9ae",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

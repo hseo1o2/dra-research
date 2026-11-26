@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis report on non-compete clauses in China, focusing on enforceability, compensation obligations, and practical strategies for employees to protect their rights. It specifically highlights that mid-level managers (e.g., market managers, sales directors) may not be subject to valid non-compete restrictions unless they can prove access to core trade secrets, and it provides detailed guidance on evidence collection, exercising termination rights, and negotiating with new employers. Candidate B, as a Marketing Department Manager in a foreign enterprise, is directly in the demographic most affected by such clauses—mid-to-senior management with potential access to confidential business information. His profile reflects a pragmatic, detail-oriented decision-making style, a focus on career development and risk management, and a habit of collecting business management and market analysis content, which aligns with the document's practical, risk-mitigation framing. Candidates A and C are individual contributors (data analyst, algorithm engineer) with less direct exposure to non-compete issues, and their content preferences lean more toward technical, personal growth, or lifestyle topics rather than employment law and career risk management.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27274,
+    "latency_sec": 2.74,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6823,
+    "output_tokens": 236,
+    "total_tokens": 7059,
+    "api_response_id": "d0d2fa37-e010-49e4-866a-65d5a3ff9b56",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

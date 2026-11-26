@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a \"self-employed freelance professional aged 26 to 30 living in China with variable royalty and project income, zero debt, low risk tolerance, and a preference for sustainable/ESG investments.\" Candidate A (Lin Nan, 28-32, freelance illustrator) is the only profile that matches this occupation and age range precisely. The report's focus on decoupling volatile top-line revenue from fixed risk-protection costs, using royalty/project income, and structuring scalable percentage-based allocations aligns with the variable income nature of a freelance illustrator. The document's emphasis on low-risk, ESG-oriented instruments and a conservative, resilient framework matches Candidate A's rational consumption style, focus on quality over quantity, and preference for sustainable/ethical choices. Candidates B (café owner, 30-35) and C (copywriter at an advertising company, 24-28) do not match the freelance/variable-income profile central to the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 2.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6031,
+    "output_tokens": 219,
+    "total_tokens": 6250,
+    "api_response_id": "75b4c45a-a240-49ba-9af2-a9844b33351f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

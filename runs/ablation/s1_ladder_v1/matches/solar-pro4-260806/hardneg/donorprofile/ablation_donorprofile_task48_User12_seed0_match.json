@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured 6-month multidisciplinary art education plan targeting children aged 5 and 8, with heavy emphasis on developmental psychology, pedagogical frameworks, and practical implementation. Candidate A is a marketing manager with an MBA, married to a primary school teacher, and has a daughter (8) who enjoys painting and dancing and a son (5) interested in building toys—directly matching the document's target ages and art forms. His profile shows strong interest in structured planning, educational investment, and combining Eastern/Western approaches, aligning with the report's synthesis of multiple educational philosophies. Candidate B has only a 5-year-old daughter and is an AI entrepreneur focused on tech, making the 8-year-old content and pedagogical depth less relevant. Candidate C has a middle-school son and focuses on practical hobbies like fishing and photography, with less alignment to early childhood art education frameworks.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32527,
+    "latency_sec": 2.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6521,
+    "output_tokens": 190,
+    "total_tokens": 6711,
+    "api_response_id": "f51fd63c-376d-428e-b5ad-59b9820d4ece",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

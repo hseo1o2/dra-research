@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task32_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed home furnishing and appliance planning guide for an 89㎡ three-bedroom apartment, with specific emphasis on pet-friendly materials (cat-scratch fabric, pet hair filtration), child safety considerations, and a comprehensive budget breakdown. Candidate A (Liu Qiang) is the best match because he is married with two children (8 and 5 years old), owns a Labrador pet, and lives in a high-end Shanghai community—aligning perfectly with the document's focus on family-oriented, pet-compatible home solutions. The document's pragmatic, data-driven approach with detailed brand comparisons and cost-effectiveness analysis also matches Liu Qiang's profile as a rational, detail-oriented marketing manager who values quality and thorough research. Candidates B and C are single without children, and Candidate B has only a cat (not a dog), making them less aligned with the document's comprehensive family home furnishing scope.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 5.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7879,
+    "output_tokens": 199,
+    "total_tokens": 8078,
+    "api_response_id": "8696f574-5000-4c86-ad91-638013a2d56e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User10",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a legal analysis specifically addressing a \"Former Marketing Manager Subject to a 1-Year Non-Compete Agreement\" under PRC law and Shanghai practice. Candidate B is explicitly described as a \"Manager of Marketing Department in a Foreign Enterprise\" living in Shanghai (Pudong New Area), which directly matches the document's target persona. The document's focus on non-compete enforceability for marketing managers, compensation obligations, and Shanghai court practices aligns perfectly with Candidate B's professional context and location. Candidates A (Data Analyst) and C (Algorithm Engineer) have no connection to marketing management roles or the specific legal scenario addressed in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 1.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6174,
+    "output_tokens": 146,
+    "total_tokens": 6320,
+    "api_response_id": "77770bb8-e02d-4420-a20e-769969587761",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

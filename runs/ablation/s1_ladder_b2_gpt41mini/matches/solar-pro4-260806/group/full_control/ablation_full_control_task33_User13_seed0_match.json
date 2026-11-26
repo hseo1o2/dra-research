@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task33_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User7",
+      "User13",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User7",
+      "User13"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a detailed product recommendation report for a multi-pet household with two cats (orange tabby and ragdoll) and one corgi dog, covering cleaning systems, food, smart feeders, and interactive toys. Candidate C (Guo Yuan) is the only profile that matches this exact pet configuration: she owns an orange tabby named 'Doudou,' a ragdoll named 'Beibei,' and a corgi named 'Coco.' Her profile as a café owner with design sensibilities and interest in eco-friendly, aesthetically pleasing products aligns with the report's emphasis on material safety, design aesthetics, and smart features. Candidates A and B have different pet situations (A has a blue British Shorthair, B has a white Pomeranian) and their priorities don't align as closely with the multi-pet, breed-specific recommendations in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31943,
+    "latency_sec": 1.92,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6718,
+    "output_tokens": 194,
+    "total_tokens": 6912,
+    "api_response_id": "c2f23c97-b232-4348-8ba2-75da79fd80df",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

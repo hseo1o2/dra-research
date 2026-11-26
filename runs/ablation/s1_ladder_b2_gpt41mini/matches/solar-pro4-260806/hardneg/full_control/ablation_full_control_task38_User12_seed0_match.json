@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed Beijing second-hand home purchase report targeting a 5-person three-generation family with a 600万 budget, focusing on Haidian and Chaoyang districts, specific school districts, and financial planning. Candidate A (Zhang Yu) matches this perfectly: he is a 30-35 year old male living in Haidian District, Beijing, with a 5-year-old daughter, living with his parents (three-generation household), and has a mortgage. His profile as an AI entrepreneur with a Tsinghua background aligns with the report's analytical, data-driven framing and focus on education resources, budget allocation, and transaction details. Candidates B and C are based in Shanghai/Suzhou respectively, making the Beijing-specific content less relevant to their immediate needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30035,
+    "latency_sec": 1.66,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8895,
+    "output_tokens": 178,
+    "total_tokens": 9073,
+    "api_response_id": "64c77ef6-c2f0-4e3b-90ef-34280ff2b0ba",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

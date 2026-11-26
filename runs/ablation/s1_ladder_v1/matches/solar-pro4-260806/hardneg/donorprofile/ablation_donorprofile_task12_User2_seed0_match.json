@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a systematic guide to emotional regulation that synthesizes five evidence-based therapeutic modalities (CBT, DBT, ACT, MBSR, EFT) with clinical-level depth, including detailed protocols like Behavior Chain Analysis and 7-Column Thought Records. Candidate B, a graduate student in Clinical Psychology, is the only profile whose academic background directly aligns with the clinical psychology frameworks, therapeutic modalities, and evidence-based treatment protocols featured throughout the document. Her content preferences (saving psychology articles, following psychology lectures, reading psychology books) and her field of study make her the natural audience for this specialized clinical self-help material, whereas Candidates A and C are focused on media/communication and computer science respectively, with only tangential interest in psychology.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 2.1,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5832,
+    "output_tokens": 158,
+    "total_tokens": 5990,
+    "api_response_id": "38b0d9b4-6564-4070-bdbc-ce3ef4f265c2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

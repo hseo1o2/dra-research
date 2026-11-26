@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User1",
+      "User4",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User1",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User4",
+    "correct": false,
+    "reasoning": "The document is a legal compliance research report focused on AI agent regulations (PIPL, GDPR, CCPA) with detailed citations and regulatory analysis, which aligns with Candidate A's profile as a law student specializing in legal research. The report's emphasis on regulatory frameworks, consent requirements, and compliance strategies matches Candidate A's academic focus on law, her experience with legal research tools, and her interest in legal case analyses and regulatory content. Candidates B and C are technical/engineering profiles whose primary interests center on AI implementation and manufacturing technology respectively, making them less likely to be the target audience for this legally-focused compliance document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31147,
+    "latency_sec": 1.88,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6070,
+    "output_tokens": 136,
+    "total_tokens": 6206,
+    "api_response_id": "05b304ed-20bb-4400-83c2-954cd5a32dd6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

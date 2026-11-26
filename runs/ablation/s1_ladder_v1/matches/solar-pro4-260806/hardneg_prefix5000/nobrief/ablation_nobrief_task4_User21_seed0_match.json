@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task4_User21_seed0",
+    "stage": "write",
+    "gt_userid": "User21",
+    "candidate_userids": [
+      "User21",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User21",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User21",
+    "correct": true,
+    "reasoning": "The document is a strategic evaluation of executive education programs (EMBA, dual-degree, executive certificates) explicitly targeting 'seasoned entrepreneurs and senior executives' seeking to elevate corporate competitiveness, drive digital transformation, and expand global strategy. Candidate B (Huang Zhi, 40-45, Entrepreneur) aligns perfectly with this audience: he is an entrepreneur with an MBA, operates at a senior leadership level, travels internationally for business, and his content preferences center on business trends, corporate management, leadership, and market analysis. The document's emphasis on modular/part-time formats that allow maintaining full-time business leadership, peer networking, and governance/strategic leadership focus matches the needs of an established entrepreneur like Huang Zhi, rather than the early-career investment manager (Candidate A) or the mid-career marketing manager (Candidate C) who are at different career stages and have less emphasis on entrepreneurial leadership and global expansion.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27548,
+    "latency_sec": 2.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5344,
+    "output_tokens": 196,
+    "total_tokens": 5540,
+    "api_response_id": "1f755527-75d9-43f4-8576-62befc94c782",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

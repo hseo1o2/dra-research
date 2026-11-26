@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed insurance evaluation report focused on a coastal residential property in Xiamen with approximately 300,000 RMB in indoor assets, targeting a premium budget of ¥3,000–¥5,000/year. Candidate C (Liu Qiang) is a married marketing manager in a foreign enterprise living in a high-end community in Shanghai with two children, a pet, and a pragmatic, detail-oriented decision-making style that values cost-effectiveness and quality of life—aligning well with the report's focus on family property protection, risk assessment, and value-added services. In contrast, Candidate A is a single young copywriter in Shanghai with no indication of coastal property ownership or family insurance needs, and Candidate B is an AI entrepreneur in Beijing whose profile emphasizes tech entrepreneurship and investment rather than residential property insurance for a coastal home. The report's framing around family asset protection, practical risk coverage, and budget-conscious premium selection best matches Candidate C's profile as a family-oriented professional managing household assets.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29617,
+    "latency_sec": 2.98,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8912,
+    "output_tokens": 219,
+    "total_tokens": 9131,
+    "api_response_id": "bc60007f-b508-4f67-a4f5-f80baf8acdb7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

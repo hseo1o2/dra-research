@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed, research-grounded six-month art education plan for a 5-year-old child, explicitly referencing Beijing-based cultural resources and integrating developmental psychology with multiple early-art frameworks. Candidate B is the only profile that matches this context: a Beijing-based parent with a 5-year-old daughter, a tech/AI background that aligns with the report's emphasis on cognitive neuroscience and structured, evidence-based planning, and a family-oriented, quality-focused lifestyle that would value such a comprehensive, low-resistance home art interaction system. Candidates A and C have children of different ages (8 and middle-school) and live in Shanghai and Harbin respectively, making them poor fits for a Beijing-targeted, 5-year-old-focused plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29527,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7421,
+    "output_tokens": 158,
+    "total_tokens": 7579,
+    "api_response_id": "9bac14b0-4bb9-4933-af77-8716f81e8188",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

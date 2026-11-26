@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task2_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a comprehensive analysis of overseas exchange and visiting programs specifically for Clinical Psychology graduate students, covering curriculum design, clinical practice restrictions, credit transfer, and funding opportunities. Candidate B is a graduate student in Clinical Psychology, making her the direct target audience for this report. The document's focus on clinical psychology programs, licensing restrictions (HIPAA, HCPC, etc.), and research lab access aligns perfectly with her academic background and potential interest in international exchange opportunities. Candidates A and C have completely different academic backgrounds (new media/public opinion and computer science, respectively) and would have no relevant use for this specialized clinical psychology program analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 2.6,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6106,
+    "output_tokens": 138,
+    "total_tokens": 6244,
+    "api_response_id": "52751557-470f-414b-bdea-fc075d44252c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

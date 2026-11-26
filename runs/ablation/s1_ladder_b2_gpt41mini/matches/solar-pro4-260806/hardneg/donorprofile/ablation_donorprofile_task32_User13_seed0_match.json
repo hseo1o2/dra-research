@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task32_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": false,
+    "reasoning": "The document explicitly targets a 28-32-year-old male algorithm engineer who values rational consumption, budget allocation, and technical specifications (e.g., CRI>95, E0/ENF standards, embedded dimensions). Candidate C (Liu Lu) is a 25-30-year-old female data analyst with a strong analytical mindset, rational shopping preferences, and a focus on data-driven decision-making, which closely aligns with the report's structured, specification-heavy, and budget-conscious framing. While the gender and exact age differ slightly, the professional background in data/technology, emphasis on efficiency, and preference for detailed research and cost-effectiveness make Candidate C the best match among the options. Candidates A and B are more design/art-oriented and less aligned with the technical, budget-optimized, and engineer-focused tone of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26184,
+    "latency_sec": 2.78,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7443,
+    "output_tokens": 182,
+    "total_tokens": 7625,
+    "api_response_id": "4a665dd6-356c-45e0-a091-f13c3b45ceb5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

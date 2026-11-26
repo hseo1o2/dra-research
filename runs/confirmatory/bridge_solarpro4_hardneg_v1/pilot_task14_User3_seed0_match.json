@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "plan",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User3",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document's emphasis on a tight daytime academic/lab schedule, evening training flexibility, nearby campus parks and botanical gardens, budget-friendly nutrition without expensive supplements, and a beginner's focus on injury prevention and finishing safely aligns closely with Candidate B's profile. Zhou Kai is a Chengdu-based undergraduate with a regular routine, pragmatic and frugal consumption habits, exercise goals centered on stress relief and health, and frequent use of the campus botanical garden for relaxation. Candidate A is in Jiangsu and has more advanced exercise habits and tech-focused interests, while Candidate C is a graduate student in Shandong who cycles and invests in professional gear, making B the best match for this beginner marathon plan's framing and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23561,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4550,
+    "output_tokens": 150,
+    "total_tokens": 4700,
+    "api_response_id": "c50ae1b9-7ce0-4a53-a384-ba0a089688ae",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "search",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User5",
+      "User3"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User1",
+    "correct": false,
+    "reasoning": "The document focuses on beginner marathon training using the Galloway run/walk method, dynamic warm-up/cool-down routines, and budget DIY electrolyte recipes. Candidate A is the best match because he is a student who recently started jogging and yoga, prioritizes cost-effectiveness (aligning with the budget electrolyte focus), and has a structured, plan-oriented approach to activities (matching the 12-week training plan framing). His exercise goals of enhancing fitness and relieving stress, along with his rational consumer profile, align well with the practical, beginner-friendly, and budget-conscious content of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24779,
+    "latency_sec": 2.22,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4930,
+    "output_tokens": 129,
+    "total_tokens": 5059,
+    "api_response_id": "126b51b6-246e-4a36-9245-29ddcaab0bf5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "compress",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User5",
+      "User1",
+      "User3"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User5",
+    "correct": false,
+    "reasoning": "The document's emphasis on budget-friendly nutrition, DIY electrolyte recipes, and cost-conscious training aligns with Candidate A's rational, cost-effective spending habits and practical approach to fitness. Candidate A's cycling routine, interest in structured planning (Trello, detailed schedules), and preference for self-guided, health-focused activities mirror the document's structured 12-week plan, injury prevention focus, and emphasis on safe progression. While Candidates B and C also value frugality and planning, Candidate A's combination of mechanical/engineering background (appreciating systematic training frameworks), active outdoor exercise habits, and budget-conscious lifestyle most closely matches the document's practical, detailed, and economically mindful framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28360,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6048,
+    "output_tokens": 149,
+    "total_tokens": 6197,
+    "api_response_id": "0cd10e78-0672-4145-9355-33172be34559",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document explicitly references a 'tight undergraduate schedule' balancing 'daily classes, laboratory commitments, and campus living in Chengdu,' which directly matches Candidate A's profile as a Mechanical Engineering undergraduate living in a Chengdu campus dormitory. The training program's emphasis on injury prevention, conservative progression, and the Galloway run/walk method aligns with Candidate A's cautious, pragmatic decision-making style and his existing moderate exercise habits (ping-pong, occasional jogging). The document's practical, budget-conscious framing—using campus facilities like botanical gardens and dorm rooms for workouts—reflects Candidate A's frugal, resource-conscious lifestyle shaped by his rural upbringing and limited living expenses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30362,
+    "latency_sec": 2.36,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6596,
+    "output_tokens": 145,
+    "total_tokens": 6741,
+    "api_response_id": "916eedf2-4e4f-4933-aed0-434f964a42c3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

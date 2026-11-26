@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a structured, evidence-based self-help guide on emotion regulation that references clinical frameworks (CBT, DBT, MBCT, REBT) and academic resources, which aligns closely with Candidate B's background as a clinical psychology graduate student. Candidate B's profile shows a strong focus on psychology learning, emotional communication, and self-improvement through structured routines and courses, matching the document's emphasis on systematic, theory-grounded practice. In contrast, Candidate A is primarily law-focused with only a minor in psychology, and Candidate C is an engineering graduate student with no indicated interest in clinical emotion-regulation frameworks, making B the best fit.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28998,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7395,
+    "output_tokens": 139,
+    "total_tokens": 7534,
+    "api_response_id": "d0daa464-97d3-4e1b-95f4-839aeca3ed8b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

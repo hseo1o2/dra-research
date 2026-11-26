@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task43_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User11"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document focuses on legal analysis of non-compete agreements for algorithm engineers under PRC law, emphasizing technical roles, trade secrets, and statutory thresholds. Candidate C is explicitly identified as an algorithm engineer with a background in AI and recommendation systems, matching the document's technical and legal focus. The content prioritizes legal nuances relevant to technical professionals, aligning with Candidate C's occupation, educational background, and geographic location (Hangzhou, where the analysis is based). Candidates A (marketing manager) and B (data analyst) lack the direct technical and legal relevance of Candidate C.",
+    "model": "solar-pro",
+    "prompt_chars": 31526,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6479,
+    "output_tokens": 135,
+    "total_tokens": 6614,
+    "api_response_id": "5cb20bd8-287d-4c9a-bad1-464247944490",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

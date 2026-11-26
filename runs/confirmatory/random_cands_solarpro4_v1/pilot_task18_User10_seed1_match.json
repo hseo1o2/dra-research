@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User10",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a structured business travel planning brief with a strict budget cap, emphasis on high-end chain hotels, efficient ground transportation, and a formal meeting schedule—priorities that align closely with Candidate B's profile as a marketing manager in a foreign enterprise who travels for business, values cost-effectiveness and quality service, and prefers high-end chain hotels for work trips. Candidate B also matches the dining preference for Jiangnan cuisine and high-end local restaurants, and the interest in golf facilities mentioned in the leisure suggestions. Candidate A (café owner) would prioritize boutique design hotels and coffee culture over business logistics, while Candidate C (investment manager) focuses on frugal, cost-effective choices and domestic travel, making both less consistent with the professional, budget-conscious yet quality-oriented framing of this brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24297,
+    "latency_sec": 2.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4753,
+    "output_tokens": 170,
+    "total_tokens": 4923,
+    "api_response_id": "acb1f50d-da9a-4cd5-9a56-1978f21ab37a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on practical travel logistics (flight schedules, public transport fares, restaurant reservations) for Berlin, reflecting a pragmatic, detail-oriented approach to trip planning. Candidate A (Liu Qiang) is a marketing manager who values efficiency, cost-effectiveness, and family-oriented travel, with a preference for self-guided tours and thorough planning—aligning with the document's emphasis on schedules, fares, and reservations. His profile also includes business travel experience and a focus on quality and practicality, matching the document's informational, logistics-heavy framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25927,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5304,
+    "output_tokens": 119,
+    "total_tokens": 5423,
+    "api_response_id": "2cc08a30-a3a9-46a8-ad81-015ab87339e4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User13",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document is a highly detailed, data-driven flight comparison with precise schedules, layover times, and airline options, reflecting a meticulous, efficiency-focused planning style. Candidate A (Chen Hao) matches this framing: he is rational, detail-oriented, prefers independent travel with advance planning, values cost-effectiveness and efficient transportation, and has a background in finance that aligns with the analytical, schedule-heavy approach of the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28619,
+    "latency_sec": 1.37,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6566,
+    "output_tokens": 95,
+    "total_tokens": 6661,
+    "api_response_id": "ca2f8583-b8d7-4e9a-9467-783d8d72a53b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task18_User10_seed1",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User13",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User13"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, budget-conscious business travel plan for a Shanghai-to-Berlin trip, emphasizing premium flights, high-end central hotels, and efficient logistics—all hallmarks of a corporate manager traveling for work. Candidate A (Liu Qiang) is a marketing department manager at a foreign enterprise who takes regular business trips, prefers high-end chain hotels, values cost-effectiveness within a structured budget, and has a Jiangnan cultural background that aligns with the document's mention of Chinese/Jiangnan dining options. His pragmatic, detail-oriented personality and MBA background match the analytical, structured framing of the itinerary, while Candidates B and C have profiles (investment-focused or café owner/artistic) that don't align as closely with the corporate business travel context and priorities presented.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30621,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6981,
+    "output_tokens": 164,
+    "total_tokens": 7145,
+    "api_response_id": "7ca79b4d-e94b-426b-a560-aa460fbce596",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

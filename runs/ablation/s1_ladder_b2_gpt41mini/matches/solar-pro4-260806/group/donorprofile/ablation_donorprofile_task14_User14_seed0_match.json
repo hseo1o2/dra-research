@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task14_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User3",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User3",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User3",
+    "correct": false,
+    "reasoning": "The document is explicitly personalized for Zhou Kai, a beginner runner and university student with limited running experience, basic equipment, and a student budget. Candidate B matches this identity exactly: a 17-20-year-old undergraduate in mechanical engineering living in a dormitory, with a pragmatic, frugal consumption style and beginner-level exercise habits (occasional jogging, ping-pong). The report's emphasis on safety, gradual progression, minimal equipment, affordable nutrition, and time-efficient sessions (about one hour, five days per week) aligns with a student's constraints and cautious, research-oriented decision-making style. Candidates A and C are older, more experienced in fitness (regular yoga/Pilates or established running routines), and have different financial and lifestyle contexts that do not fit the beginner, budget-conscious, campus-based framing of the plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30450,
+    "latency_sec": 2.19,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6329,
+    "output_tokens": 181,
+    "total_tokens": 6510,
+    "api_response_id": "e485fa16-896d-4ba3-83ca-4a15a09d8049",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

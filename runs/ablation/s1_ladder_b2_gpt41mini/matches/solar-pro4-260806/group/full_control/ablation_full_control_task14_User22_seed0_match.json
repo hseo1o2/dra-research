@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User14",
+      "User3",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User22",
+      "User14"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a personalized 12-week marathon training plan explicitly designed for a male beginner runner aged 50-55 with mild lumbar strain, emphasizing masters-specific physiology, gradual progression, and injury prevention. Candidate B (Ma Jianping) is the only profile matching this age range (50-55) and gender, and his exercise habits (running 3x/week, cycling, fitness equipment) align with the plan's target audience. The document's framing—pragmatic, structured, detail-oriented, and focused on safety and recovery—matches Candidate B's pragmatic, rational personality and decision-making style. Candidates A (17-20) and C (28-32) are far outside the target age range and have different exercise preferences (ping-pong, yoga/Pilates) that don't align with marathon training for masters runners.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30450,
+    "latency_sec": 2.42,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6286,
+    "output_tokens": 197,
+    "total_tokens": 6483,
+    "api_response_id": "2cc75867-5b44-4978-bc8b-ac55a5844ce5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

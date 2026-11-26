@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a technical compliance blueprint for deploying an AI Agent across China, EU, and US, requiring deep familiarity with data analysis tools, regulatory frameworks (PIPL, GDPR, CCPA), and structured audit roadmaps. Candidate C, a data analyst at an internet company who uses Python, R, SQL, and Tableau daily, shares this analytical, detail-oriented, and compliance-aware mindset. The report's focus on data classification, consent mechanisms, and risk governance aligns with C's professional background and preference for structured, evidence-based content, unlike the marketing-focused (A) or traditional engineering/management (B) profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30743,
+    "latency_sec": 1.8,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6166,
+    "output_tokens": 138,
+    "total_tokens": 6304,
+    "api_response_id": "56d63849-78e3-4848-ad42-336a4e39c7be",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

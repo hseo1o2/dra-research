@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "plan",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "Candidate A (Liu Qiang) is the best match because the document's detailed focus on Beijing school district policies (multi-school assignment, 1911 policy, 6-year quota rules) and the specific family configuration (wife as primary school teacher, 8-year-old daughter, 5-year-old son, dog) directly mirror his profile. His pragmatic, detail-oriented decision-making style and preference for in-depth, structured analysis align with the comprehensive, five-part research framework requested. The budget constraint (¥6M), target districts (Chaoyang/Haidian), subway proximity, and emphasis on educational quality and park access all correspond to his family's needs and his rational, cost-effectiveness-driven approach to major purchases.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26358,
+    "latency_sec": 2.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5243,
+    "output_tokens": 159,
+    "total_tokens": 5402,
+    "api_response_id": "a573cf7f-aee1-4db2-87d5-047288bc437f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "search",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing's housing market (Haidian, Chaoyang) with detailed price points, school district policies (1911, 630), and family-oriented considerations like '6年一学位' (six-year school placement). Candidate B (Liu Qiang) is a 30-35 year old marketing manager in Shanghai with two young children (8 and 5 years old) whose wife is a primary school teacher—this profile has the strongest alignment with concerns about school district housing, children's education, and property investment. The document's emphasis on specific price ranges (600万 for 80-100平), school enrollment policies, and neighborhood comparisons reflects a parent actively researching housing for family and educational purposes, which matches Candidate B's life stage and priorities far better than Candidate A (empty-nest parents, living in Suzhou) or Candidate C (child in middle school, living in Harbin).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25507,
+    "latency_sec": 3.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6400,
+    "output_tokens": 207,
+    "total_tokens": 6607,
+    "api_response_id": "0e10ea2b-90b7-4dd0-83f6-5b866255541f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "compress",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a highly detailed, data-driven real estate analysis focused on Beijing's Haidian and Chaoyang districts, with specific attention to unit prices, layout efficiency (得房率), building age, subway access, and dog-friendly parks. Candidate A (Ma Jianping) is the best match because he owns a German Shepherd, values parks for dog walking, prefers practical and rational decision-making, and has a technical/engineering background that aligns with the report's emphasis on specifications, efficiency metrics, and cost-effectiveness. The document's focus on older public housing, layout efficiency, and natural outdoor spaces for pets directly reflects A's lifestyle priorities and pragmatic, detail-oriented approach to housing decisions.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29375,
+    "latency_sec": 2.07,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6995,
+    "output_tokens": 151,
+    "total_tokens": 7146,
+    "api_response_id": "b036a4de-efc9-4c9b-bc0a-bab3fc40add3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a highly detailed Beijing second-hand housing research report focused on a 600万 budget, 80-100㎡ unit, a family of four (8-year-old daughter, 5-year-old son), and a Labrador dog. Candidate B (Liu Qiang) matches this profile precisely: he lives in Shanghai but the family structure (wife is a primary school teacher, daughter aged 8, son aged 5, Labrador dog named Xiao Huang) aligns perfectly with the document's stated household composition and pet. The report's deep analysis of school district policies (海淀1911/朝阳630), multi-school zoning risks, and the wife's sensitivity as a teacher all reflect a family prioritizing children's education—consistent with Candidate B's profile of investing generously in children's education and his wife focusing on education/household management. The emphasis on parks for dog walking, commercial amenities, and commute efficiency also matches Candidate B's lifestyle preferences for quality living environments and family-oriented planning. Candidates A and C have mismatched family structures (different children's ages, different pets, different permanent residences) and lack the specific Beijing school-district decision context that dominates the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 3.52,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10377,
+    "output_tokens": 260,
+    "total_tokens": 10637,
+    "api_response_id": "1f289bea-42e0-4712-8f02-80d23ddd636c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

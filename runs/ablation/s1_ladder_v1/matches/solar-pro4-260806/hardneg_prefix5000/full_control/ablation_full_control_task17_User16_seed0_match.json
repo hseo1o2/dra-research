@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a detailed, practical travel planning guide for a multi-generational family departing from Harbin, with specific emphasis on elderly accessibility, sea fishing, landscape photography, and cost-effective transport—all of which align closely with Candidate B's profile (Harbin-based, middle-school son, parents to visit, interests in photography and fishing, self-guided travel style, rational cost-conscious decision-making). Candidates A and C live in Shanghai/Suzhou, have younger children or adult children, and lack the Harbin departure point and multi-generational elderly-care framing that dominate the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 1.76,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5660,
+    "output_tokens": 127,
+    "total_tokens": 5787,
+    "api_response_id": "307c3e9b-7d56-4e35-8c79-f6e46e4b7733",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

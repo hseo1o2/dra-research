@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task38_User12_seed1",
+    "stage": "plan",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document's focus on purchasing a second-hand home in Beijing's Haidian or Chaoyang districts within a ¥6 million budget, with a 5-year-old daughter needing primary school enrollment and living with parents, directly matches Candidate B's profile: a 30-35 year old male AI entrepreneur living in Haidian, Beijing, with a 5-year-old daughter and parents in the household. The request for detailed school district policies (多校划片, 1911 policy), subway proximity, and financial breakdowns reflects a first-time or upgrade home buyer navigating Beijing's complex education-linked housing market—consistent with Candidate B's situation. Candidate A lives in Suzhou with adult children, and Candidate C lives in Shanghai with different family composition (two children, ages 8 and 5) and no Beijing housing intent, making them poor matches.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26839,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5260,
+    "output_tokens": 187,
+    "total_tokens": 5447,
+    "api_response_id": "61216a2c-3c4b-4b0e-91bd-5399e82e934f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User12_seed1",
+    "stage": "search",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document focuses on Beijing Haidian District real estate, specifically school district housing (学区房) for a young child, with detailed discussions of specific neighborhoods (当代城市家园, 业青家园, 橡树湾), price points around 600万, and trade-offs between suburban properties for hukou points versus Haidian properties for education. This aligns with Candidate A, who lives in Haidian District, Beijing, has a 5-year-old daughter, works near Xisanhuan Suzhou Bridge, and is a rational, data-driven decision-maker (AI entrepreneur with technical background) who would research school districts and property configurations carefully. Candidate B is based in Suzhou with adult children, and Candidate C lives in Shanghai with children of different ages, making neither a match for the Beijing Haidian school district housing focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26348,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6471,
+    "output_tokens": 194,
+    "total_tokens": 6665,
+    "api_response_id": "269b76dc-49e8-492f-bc11-16aed4fcc3e2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User12_seed1",
+    "stage": "compress",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed, data-driven real estate search analysis focused on Beijing's Haidian and Chaoyang districts, with specific emphasis on school district properties, budget constraints (¥6 million), and family-oriented housing needs (2-3 bedroom units for a 5-person family). Candidate A (Zhang Yu) is the best match because: (1) he lives in Haidian District, Beijing, making this local market directly relevant; (2) he has a 5-year-old daughter and lives with parents, aligning with the 5-person family and school district focus; (3) his profile as an AI entrepreneur with strong analytical skills matches the systematic, query-driven research approach evident in the document; (4) his financial situation (has mortgage, invests in tech, values quality of life) aligns with the budget-conscious but quality-focused property search. Candidates B and C are based in Shanghai and Suzhou respectively, making Beijing-specific Haidian/Chaoyang property research less relevant to their profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30327,
+    "latency_sec": 2.5,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6815,
+    "output_tokens": 215,
+    "total_tokens": 7030,
+    "api_response_id": "2ebae799-ab38-4aaf-9245-4ab0fe5a22eb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task38_User12_seed1",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a detailed Beijing housing guide focused on a 600万 budget, targeting a family with a 5-year-old daughter needing school district placement, with parents living together (5口之家). Candidate B matches this profile precisely: he is a 30-35 year old AI entrepreneur living in Haidian District, Beijing, with a 5-year-old daughter and parents living with him. The document's emphasis on Haidian and Chaoyang school districts, \"六年一学位\" policies, and specific community recommendations aligns with his location and family situation. Candidates A and C are based in Suzhou/Shanghai respectively, with different family structures (A has adult children, C has an 8-year-old daughter and 5-year-old son), making them poor matches for this Beijing-specific, school-district-focused housing guide.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32329,
+    "latency_sec": 2.27,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 10598,
+    "output_tokens": 191,
+    "total_tokens": 10789,
+    "api_response_id": "826bad1d-3f9e-45ee-a8a1-629332a6c40e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

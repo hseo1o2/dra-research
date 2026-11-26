@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task29_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User10",
+      "User15"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User15",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a business plan and market research report for launching a healthy fast-food store in Shanghai, featuring detailed market sizing, competitor benchmarking, and target consumer segmentation. Candidate A (Liu Qiang) is a Marketing Department Manager at a foreign enterprise with an MBA, who regularly consumes market analysis reports, saves business case studies, and uses data-driven decision-making—aligning perfectly with the document's professional business framing, Shanghai CBD focus, and strategic market analysis. His profile as a pragmatic, data-oriented manager who shares industry insights internally matches the report's purpose and audience far better than the freelance writer (B) or data analyst (C) profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26636,
+    "latency_sec": 1.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5421,
+    "output_tokens": 150,
+    "total_tokens": 5571,
+    "api_response_id": "428a41b0-d6fe-4417-bd8e-908199cca8f2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task9_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The report explicitly targets a 26-30-year-old Investment Manager in Shanghai with a Finance degree and CFA Level 1, which directly matches Candidate C's profile (Investment Manager at a securities company, 26-30, Finance major, Shanghai-based). The document's focus on leveraging financial analysis, quantitative modeling, and domain expertise for an AI PM transition aligns with Candidate C's background and data-driven, rational decision-making style. Candidate A is a marketing manager with an MBA, and Candidate B is a data analyst, neither of whom fit the investment management context central to the report.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5936,
+    "output_tokens": 134,
+    "total_tokens": 6070,
+    "api_response_id": "32e2bfe9-89ea-4ec1-9d81-0d3ebcdbdd01",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task12_User9_seed0",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User14",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document's author explicitly identifies as a young product operations professional with an advertising background and psychology minor, which directly matches Candidate A (Zhao Li). Both emphasize morning routines between 7-9 AM, interest in yoga and meditation, and a need for emotional management support. Candidate A's profile of low stress tolerance, creative personality, and focus on healthy lifestyle products aligns with the document's request for CBT, MBSR, and self-reflection resources to manage work-related anxiety and emotional fluctuations.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23145,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4540,
+    "output_tokens": 110,
+    "total_tokens": 4650,
+    "api_response_id": "383526be-8b25-402a-ae97-9286fde46213",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User9_seed0",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User9",
+      "User11"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document focuses on emotional wellbeing, mental health resources (DBT emotion regulation, MBSR mindfulness), and accessible self-help tools—all framed around managing stress and improving mental health. Candidate B (Zhao Li) is a product operations professional with a psychology minor, low stress tolerance, and explicit interest in mental health content, meditation, yoga, and healthy living. Her profile aligns closely with the document's emphasis on emotional regulation, accessible mindfulness programs, and self-care resources, whereas Candidate A is more art/creativity-focused and Candidate C is more technology/logic-oriented with only incidental interest in wellness.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25158,
+    "latency_sec": 2.18,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5096,
+    "output_tokens": 132,
+    "total_tokens": 5228,
+    "api_response_id": "08731c1d-49de-47a0-9e32-f10260cee4f4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User9_seed0",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User14",
+      "User9"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a structured, evidence-based research summary focused on emotional regulation and CBT techniques, with explicit emphasis on workplace stress applications, verified credentials, and practical frameworks. Candidate A (Algorithm Engineer) aligns best: he is rational, data-driven, works in a high-pressure technical environment where emotional regulation for performance matters, and his content preferences include technology, education, and AI in social fields. The document's systematic categorization, focus on measurable techniques (RULER, DBT skills, cognitive distortions), and workplace stress framing match his analytical mindset and professional needs. Candidates B and C are more creative/artistic and emotionally expressive, with less emphasis on structured workplace emotional regulation tools.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27835,
+    "latency_sec": 1.96,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5660,
+    "output_tokens": 149,
+    "total_tokens": 5809,
+    "api_response_id": "82894cfa-3834-4db7-a9e7-aab56495cb37",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User14",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly targets professionals in 'internet product operations' dealing with high-pressure corporate environments, cross-functional alignment, and workplace stress—directly matching Candidate A's occupation and self-described low stress tolerance. The content's emphasis on emotional regulation, self-awareness, and psychological resilience aligns with Candidate A's creative but stress-sensitive personality and her interest in mental health content. While Candidate C is also in tech, he is an algorithm engineer with a more rational, data-driven profile and only occasional work stress, making the intensive emotional regulation focus less central to his needs than it is for Candidate A.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29837,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5911,
+    "output_tokens": 130,
+    "total_tokens": 6041,
+    "api_response_id": "3d3ce447-674f-40d2-b0c0-8148a5594c26",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task14_User22_seed0",
+    "stage": "write",
+    "gt_userid": "User22",
+    "candidate_userids": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": true,
+    "reasoning": "The document is a highly structured, safety-focused beginner marathon plan emphasizing injury prevention, progressive load management, and time-efficient scheduling (5 days/week, 60-minute weekday cap). Candidate C (Ma Jianping, 50-55, Technical Director in Manufacturing) best matches this framing: he is pragmatic, detail-oriented, and values practical, cost-effective solutions with high quality standards. His exercise profile (running 3x/week, recently started cycling, aims to improve physical strength and endurance while relieving stress) aligns with a beginner endurance goal, and his preference for parks and home fitness equipment matches the document's emphasis on local parks, residential roads, and basic running shoes. The document's systematic, methodology-driven approach (Galloway method, 10% rule, periodization, cutback weeks) mirrors a technical/engineering mindset that Candidate C exhibits. Candidate A's golf/yoga focus and marketing background don't align with beginner marathon training, while Candidate B's fishing/chess/photography interests and more casual exercise approach are less consistent with the structured, physiology-heavy training plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28377,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5684,
+    "output_tokens": 240,
+    "total_tokens": 5924,
+    "api_response_id": "e6e5ccd9-7a1e-4381-8815-43983aaf3fa3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

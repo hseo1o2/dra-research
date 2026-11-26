@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User9",
+      "User2",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User5",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": false,
+    "reasoning": "The document explicitly targets '赵丽女士' (Zhao Li), a 22-25 year old female product operations professional at an internet company with a psychology background—matching Candidate C's profile exactly. The report's focus on self-awareness, emotional management, and practical daily strategies aligns with Candidate C's low stress tolerance, need for emotional support, and morning routine preferences (7-9 AM for exercise/meditation/reading). The recommended resources (CBT workbooks, mindfulness apps, Coursera courses) suit a non-clinical learner seeking self-improvement rather than a clinical psychology graduate student (Candidate A) or a mechanical engineering male (Candidate B).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27879,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7505,
+    "output_tokens": 146,
+    "total_tokens": 7651,
+    "api_response_id": "d2879edd-015a-48bd-a40f-c79827cb6e1c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

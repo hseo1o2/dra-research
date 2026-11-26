@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task9_User9_seed0",
+    "stage": "plan",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document explicitly names Zhao Li and matches her profile exactly: a 22-25 year old Product Operations specialist in Beijing with an Advertising/New Media Communication background and Psychology minor. The research brief's focus on transitioning into an AI PM role through skill gap analysis, portfolio projects, and networking aligns with Candidate A's career stage and goals. Candidate B is an Algorithm Engineer and Candidate C is an AI entrepreneur, neither of whom match the stated identity or career transition needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24967,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4934,
+    "output_tokens": 108,
+    "total_tokens": 5042,
+    "api_response_id": "f0bfe9e3-0acc-44fd-995f-45389dbd97a4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User9_seed0",
+    "stage": "search",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User9",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document focuses on AI Product Manager PRD frameworks, probabilistic LLM evaluation, and portfolio projects using low-code platforms like Dify and Coze, which aligns with Candidate A's background as an AI company entrepreneur with a Master's in Computer Science and active engagement in AI trends and technical development. Candidate A's profile shows high-frequency use of tools like GitHub and Notion, content consumption centered on AI application cases, and a career trajectory involving technical leadership and entrepreneurship, all of which match the document's emphasis on practical AI product requirements and building AI PM portfolios. Candidates B and C lack the specific AI product management focus and entrepreneurial context reflected in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 26934,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5497,
+    "output_tokens": 143,
+    "total_tokens": 5640,
+    "api_response_id": "306b6b8d-db36-44f3-a0f6-baaf12b0986f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User9_seed0",
+    "stage": "compress",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User12",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is a skill-mapping guide for transitioning into an AI Product Manager role from Product Operations, Advertising, New Media, and Psychology backgrounds. Candidate A (Zhao Li) directly matches this profile: she works in Product Operations, studied Advertising with a New Media specialization and Psychology minor, and her creative, user-behavior-focused background aligns with the document's emphasis on bridging human-centered skills to AI PM competencies. The document's framing around qualitative evaluation, prompt engineering as 'structured operational instructions,' and designing for user trust/uncertainty reflects the exact transition path this candidate would need.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29504,
+    "latency_sec": 2.06,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5885,
+    "output_tokens": 126,
+    "total_tokens": 6011,
+    "api_response_id": "b6204586-8981-4152-bef6-f5c57ac28d64",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User12",
+      "User9"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is a career transition guide explicitly written for someone moving from Product Operations with a background in Advertising, New Media Communication, and Psychology into an AI Product Manager role. Candidate C (Zhao Li) matches this profile exactly: she is a Product Operations professional with a degree in Advertising and New Media Communication and a minor in Psychology, currently based in Beijing. The document's framing—emphasizing user psychology, behavioral science, content strategy, and qualitative research as transferable strengths—directly aligns with Candidate C's educational and professional background. In contrast, Candidates A and B are both algorithm/technical engineers with Computer Science backgrounds, making them a poor fit for a guide that assumes a non-technical, operations-and-psychology foundation as the starting point.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31506,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6148,
+    "output_tokens": 168,
+    "total_tokens": 6316,
+    "api_response_id": "aaa058df-6b28-48f5-9f81-fd07045c12b6",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

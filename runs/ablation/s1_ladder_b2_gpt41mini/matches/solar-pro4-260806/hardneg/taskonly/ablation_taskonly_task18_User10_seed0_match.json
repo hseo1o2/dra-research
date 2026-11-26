@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a detailed, self-planned business trip itinerary with strong emphasis on cost efficiency, practical logistics, and a balanced mix of business meetings and cultural leisure—hallmarks of a pragmatic, detail-oriented planner. Candidate A (Ma Jianping) is a technical director who travels quarterly, prefers self-guided trips, values cost-effectiveness and quality, and has a son in Germany, making a business trip to Berlin highly plausible. His preference for comfortable business hotels with good service, rational budgeting, and interest in both historical sites and modern urban experiences aligns closely with the report's framing. Candidate B is a marketing manager in Shanghai with family-focused travel patterns and less direct connection to Germany, while Candidate C is a state-owned enterprise manager from Harbin with no clear link to this specific Berlin business trip context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 2.17,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6846,
+    "output_tokens": 173,
+    "total_tokens": 7019,
+    "api_response_id": "333f589e-f855-437c-8868-6f0a2d4d15b1",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

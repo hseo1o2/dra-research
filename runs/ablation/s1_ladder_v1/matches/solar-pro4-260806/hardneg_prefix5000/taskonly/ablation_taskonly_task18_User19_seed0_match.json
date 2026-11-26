@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task18_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User19",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document's departure origin (Chengdu), budget-conscious yet quality-focused planning, emphasis on eco-certified accommodations, and self-planned itinerary with cultural immersion align closely with Candidate C's profile as a Chengdu-based supply chain manager who values efficiency, sustainability, and detailed personal planning. Candidate A is based in Shanghai and travels to Chengdu rather than from it, while Candidate B is in Harbin and shows less focus on sustainability and international business travel logistics.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28469,
+    "latency_sec": 1.86,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6017,
+    "output_tokens": 102,
+    "total_tokens": 6119,
+    "api_response_id": "70520aa2-9b7e-4f44-929c-f31145d4aef5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": false,
+    "reasoning": "The document is a highly practical, budget-constrained (600万) guide for a Beijing second-hand home purchase, emphasizing financial precision (down payment, tax breakdowns), family living quality (4-person household + large dog), school district policies, and specific community/park environments for pet walking. Candidate A (Zhang Jianguo) aligns closely: he is a rational, detail-oriented family man with a middle-school son, a large dog (golden retriever), a preference for practical cost-effectiveness, and a habit of thorough research and planning—matching the guide's focus on budget optimization, multi-generational/family space, and pet-friendly community features. Candidates B and C are based in Shanghai/Suzhou, lack the Beijing-specific relocation/purchase context, and their profiles (younger marketing manager or older technical director with adult children) do not fit the document's target demographic of a mid-40s family head planning a concrete Beijing home purchase under a tight budget.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31377,
+    "latency_sec": 3.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9985,
+    "output_tokens": 207,
+    "total_tokens": 10192,
+    "api_response_id": "e6598dee-11e3-4084-b7c1-7d762a9b72bd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

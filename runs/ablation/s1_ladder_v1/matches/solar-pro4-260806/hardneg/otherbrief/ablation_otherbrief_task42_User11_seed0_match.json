@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_otherbrief_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a technical compliance report focused on AI agent deployment, covering algorithmic profiling, model training consent, and AI-specific regulations like CAC filings and EU AI Act transparency requirements. Candidate B, an Algorithm Engineer with a background in AI and recommendation systems, would be the most likely audience for this content, as it directly addresses technical implementation concerns around data processing for AI models, algorithmic decision-making, and the engineering implications of cross-border privacy compliance. The document's emphasis on technical standards (TC260-0003), training data legality, and algorithmic transparency aligns with an engineer's perspective rather than a data analyst's (A) or marketing manager's (C) priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 1.82,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6080,
+    "output_tokens": 150,
+    "total_tokens": 6230,
+    "api_response_id": "b700f4c4-aead-443b-a6eb-72562915d29f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

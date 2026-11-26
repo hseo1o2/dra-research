@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task24_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User20"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User12",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, pragmatic insurance configuration guide focused on property risk management, budget planning (¥3,000–5,000), and family coverage needs. Candidate C (Liu Qiang) best matches this perspective: he is a married marketing manager with two children, a pet, and a high-end home in Shanghai, who values cost-effectiveness, practical risk management, and family-oriented decision-making. The report's emphasis on comprehensive household coverage (earthquake, typhoon, third-party liability for pets), structured product comparison, and rational budget allocation aligns with his profile as a pragmatic, family-focused consumer who makes data-driven decisions and prioritizes quality of life and risk protection for his household. Candidates A and B are less aligned—A is a single creative professional with no family insurance needs, and B, while having a family, is more tech-focused and less oriented toward the detailed, practical insurance planning framing presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29617,
+    "latency_sec": 2.43,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8222,
+    "output_tokens": 209,
+    "total_tokens": 8431,
+    "api_response_id": "8e9c4e80-9e1f-4de7-8825-acf1eef6cc1d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

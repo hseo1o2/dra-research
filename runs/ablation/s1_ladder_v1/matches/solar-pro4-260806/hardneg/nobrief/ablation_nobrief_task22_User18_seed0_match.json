@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_nobrief_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is explicitly titled \"刘露专属30年全周期养老安全与保障综合规划方案\" and directly references the client as \"刘露女士\" with a profile matching Candidate C: a 25-30 year old female data analyst at a well-known Shanghai internet company with a statistics background from Shanghai University of Finance and Economics, a cautious/conservative risk preference, high savings rate, no debt, and parents (retired engineer and teacher) living in Hefei. Candidate C is the only profile that matches all these identity, occupational, educational, family, and risk-profile details. The document's framing around tax-advantaged personal pension planning, commercial medical insurance, long-term care insurance, and retirement community access reflects a single-person professional woman's long-term financial security and filial care priorities, consistent with Candidate C's profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8558,
+    "output_tokens": 196,
+    "total_tokens": 8754,
+    "api_response_id": "e0b099ca-daf1-447f-8c9b-38d320d08b66",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User22"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, data-driven guide for purchasing a second-hand home in Beijing under 6 million RMB, specifically targeting families with a 5-year-old child needing school placement and three-generation living arrangements. Candidate A (Zhang Yu) matches this profile precisely: he is a 30-35-year-old male in Beijing (Haidian District), married with a 5-year-old daughter, lives with his parents (three-generation household), and has a technical/analytical background that aligns with the report's emphasis on policy details, financial calculations, and logical decision-making. Candidates B and C are based in Shanghai and Suzhou respectively, with children of different ages, making them inconsistent with the Beijing-specific, 5-year-old-focused, three-generation housing scenario described in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29329,
+    "latency_sec": 2.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7795,
+    "output_tokens": 172,
+    "total_tokens": 7967,
+    "api_response_id": "14547b3c-6531-4a88-891e-2ed6a798d293",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

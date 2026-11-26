@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User1_seed0",
+    "stage": "write",
+    "gt_userid": "User1",
+    "candidate_userids": [
+      "User11",
+      "User18",
+      "User1"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": false,
+    "reasoning": "The document is a technical compliance roadmap for a Beijing-based AI team, requiring deep expertise in AI architecture, data privacy regulations (PIPL, GDPR, CCPA), and cross-border implementation. Candidate B (Li Zhuo) is an algorithm engineer with a graduate degree in AI and recommendation systems, extensive programming experience, and active engagement in technical forums and open-source projects—aligning closely with the document's technical depth and AI governance focus. Candidate A is a data analyst with a statistics background but less direct AI engineering experience, while Candidate C is an undergraduate student still building foundational knowledge. The document's emphasis on legal-technical integration, RAG architectures, and compliance budgeting best matches B's professional profile as a seasoned AI practitioner.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27966,
+    "latency_sec": 2.01,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5407,
+    "output_tokens": 157,
+    "total_tokens": 5564,
+    "api_response_id": "633400c2-cde7-4b2b-b837-30c3a59f1283",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

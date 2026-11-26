@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task9_User18_seed0",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document's author is explicitly identified as a Data Analyst in Shanghai with a Statistics degree from Shanghai University of Finance and Economics, proficient in Python, SQL, Tableau, and data modeling, with project management certification—all of which directly match Candidate B's profile. The research brief's focus on transitioning to an AI Product Manager role, building a portfolio through hands-on projects, targeting Shanghai-based companies, and leveraging LinkedIn and Zhihu for networking aligns perfectly with Candidate B's career development goals, active use of these platforms, and location. Candidates A and C have different occupations (Investment Manager and Marketing Manager), different educational backgrounds, and different primary platform usage patterns, making them poor matches for this document's specific framing and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23841,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4663,
+    "output_tokens": 156,
+    "total_tokens": 4819,
+    "api_response_id": "3509e2ec-93e4-483a-8151-7af801409bb8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User18_seed0",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document focuses on AI Product Manager competency frameworks, skills gaps, and career transition strategies (e.g., from data analyst to AI PM), which directly aligns with Candidate B's profile as a data analyst actively pursuing certifications and aiming to transition into product management roles. Candidate B's content preferences for technology, business analysis, and career development articles, along with her use of LinkedIn and Zhihu for industry insights, match the document's emphasis on skill-building and portfolio projects for career pivots. In contrast, Candidate A is a marketing manager with no indicated interest in AI PM transitions, and Candidate C is an investment manager focused on finance, making Candidate B the most relevant audience.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25309,
+    "latency_sec": 2.03,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5344,
+    "output_tokens": 146,
+    "total_tokens": 5490,
+    "api_response_id": "0c26d728-4daa-408f-99f4-ab382022df14",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User18_seed0",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a research summary focused on transitioning from a Data Analyst role to an AI Product Manager, with specific emphasis on technical frameworks (RAGAS, G-Eval, token economics), portfolio projects (RAG agents, analytics copilots), and a background in Statistics from SUFE. Candidate C is a Data Analyst with a Statistics degree from Shanghai University of Finance and Economics, currently seeking to transition into product roles, and demonstrates the analytical, detail-oriented mindset reflected in the document's technical depth. Candidates A and B have marketing and finance backgrounds respectively, which do not align with the data-to-AI-PM transition focus or the specific technical vocabulary used.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 1.85,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5852,
+    "output_tokens": 142,
+    "total_tokens": 5994,
+    "api_response_id": "4ae6aff5-f4b2-434f-acf5-9ab6b1b63195",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document is a career transition blueprint specifically targeting a Data Analyst with a Statistics degree from Shanghai University of Finance and Economics (SUFE) and PMP certification, aiming to become an AI Product Manager. Candidate C matches this profile exactly: she is a Data Analyst, graduated from SUFE with a Statistics major, is obtaining project management certifications, and has a stated goal of transitioning to product roles. The document's technical depth (LLMs, RAG, evals, probabilistic UX) and focus on bridging analytics to AI product management align with her analytical background and career aspirations, whereas Candidates A and B have unrelated occupations and educational backgrounds.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5772,
+    "output_tokens": 137,
+    "total_tokens": 5909,
+    "api_response_id": "63450b4f-d0ad-4c26-8fb6-298392a49310",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

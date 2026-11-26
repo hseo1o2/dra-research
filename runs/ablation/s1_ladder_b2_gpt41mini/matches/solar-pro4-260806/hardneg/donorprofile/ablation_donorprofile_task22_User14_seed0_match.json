@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a 26-30-year-old freelance writer in Beijing, and Candidate A (Lin Nan, 28-32, freelance illustrator) is the only profile that matches the freelance occupation, similar age range, and Shanghai-based urban creative lifestyle. The report's focus on flexible income planning, personal pension tax advantages, and staged savings targets aligns with the financial realities and rational consumption patterns of a freelance creative professional, whereas Candidates B and C have different occupations, family structures, and life-stage priorities that do not fit the document's framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31046,
+    "latency_sec": 1.71,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6194,
+    "output_tokens": 129,
+    "total_tokens": 6323,
+    "api_response_id": "f79da9a0-1330-4bae-9220-5b97abed3cad",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

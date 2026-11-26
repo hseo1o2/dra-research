@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task32_User13_seed0",
+    "stage": "write",
+    "gt_userid": "User13",
+    "candidate_userids": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User13",
+      "User14",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User13",
+    "correct": true,
+    "reasoning": "The document is a soft furnishing budget and shopping plan for a Shanghai 89㎡ modern-style 3-bedroom apartment, explicitly targeting a 30-35-year-old female with a 5-year-old child, two cats, and a corgi, with a ¥100,000 budget emphasizing child safety, pet-friendliness, and eco-friendly modern natural aesthetics. Candidate A (Guo Yuan) matches this profile precisely: she is a 30-35-year-old female in Shanghai, a single mother with a 5-year-old child, owns an orange tabby, a ragdoll, and a corgi, and has strong design/artistic sensibilities with a focus on sustainability and local designer brands. Candidate B is male with only one cat and no child, and Candidate C is a 25-30-year-old single female data analyst with only one recently adopted cat and no child, making both inconsistent with the document's core demographic and household composition.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29120,
+    "latency_sec": 2.62,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9002,
+    "output_tokens": 224,
+    "total_tokens": 9226,
+    "api_response_id": "72f851b2-4290-4025-b6dc-b2e9a5fe8e04",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task18_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User22",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document reflects a high-level business traveler focused on efficiency, luxury, and cultural experiences, aligning with Candidate B's profile. Key indicators include the emphasis on premium hotels (e.g., Hilton, Westin), executive dining, and structured itineraries balancing business and leisure. Candidate B, a marketing manager in a foreign enterprise, values quality of life, cost-effectiveness, and family-oriented travel, which matches the document's focus on budget-conscious luxury (¥30,000 RMB cap) and cultural sightseeing. Unlike Candidate A (technical director with limited travel frequency) or Candidate C (state-owned enterprise manager with rural hometown ties), Candidate B's urban, modern lifestyle and interest in international business align with the Shanghai-to-Berlin route, premium service preferences, and blend of professional and leisure activities described.",
+    "model": "solar-pro",
+    "prompt_chars": 31377,
+    "latency_sec": 1.72,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7274,
+    "output_tokens": 188,
+    "total_tokens": 7462,
+    "api_response_id": "b8b76129-d43a-4c52-86cd-54481d461067",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

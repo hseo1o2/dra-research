@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a Beijing-specific housing and financial planning report targeting a 5-person three-generation family (couple, 5-year-old daughter, retired parents) with a 600万 budget, focusing on school districts, subway access, and multi-generational living needs. Candidate B matches this precisely: he lives in Haidian District, Beijing, has a 5-year-old daughter, lives with his parents, and his wife is a freelancer managing family affairs. His financial sophistication (dividends, investments, mortgage management) aligns with the report's financial planning angle, and his Beijing-based, family-oriented profile directly mirrors the target audience described in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29421,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7583,
+    "output_tokens": 149,
+    "total_tokens": 7732,
+    "api_response_id": "ad74a7f7-885d-4ede-a157-93ce0b07ea2f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

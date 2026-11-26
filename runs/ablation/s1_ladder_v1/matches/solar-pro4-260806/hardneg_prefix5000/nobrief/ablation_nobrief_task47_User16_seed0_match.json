@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task47_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a detailed, practical health and exercise plan tailored for a 11-14-year-old adolescent in Harbin (North China), featuring winter-specific cold-weather protocols, local references like the Songhua River and Sun Island, and family-oriented weekend activities involving pets. Candidate C (Zhang Jianguo) is a 40-45-year-old male state-owned enterprise manager living in Harbin with a middle-school son who enjoys football, a golden retriever, and a pragmatic, family-focused lifestyle—aligning closely with the document's regional specificity, age-targeted guidance, pet-inclusive routines, and emphasis on structured, health-conscious family planning. Candidates A and B are based in Beijing and Shanghai respectively, with different family compositions and exercise preferences that do not match the document's North China winter context or adolescent-focused framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27008,
+    "latency_sec": 2.4,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8145,
+    "output_tokens": 181,
+    "total_tokens": 8326,
+    "api_response_id": "8cf53d89-349b-406c-83a9-10aad25bb711",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

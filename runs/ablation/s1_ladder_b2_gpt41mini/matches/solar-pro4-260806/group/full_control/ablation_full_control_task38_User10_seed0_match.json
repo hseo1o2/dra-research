@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User12",
+      "User10",
+      "User19"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User12",
+    "correct": false,
+    "reasoning": "The document is a Beijing-focused (Haidian & Chaoyang) second-hand housing research report with deep analysis of Beijing-specific school district policies (1911/630 policies), subway lines, and pet-friendly community features. Candidate A is the only profile based in Beijing (Haidian District), matching the geographic focus. Candidate A has a 5-year-old daughter (matching the 幼升小/5岁幼升小 risk analysis), a pet (British Shorthair cat, aligning with the pet-friendly park/green space emphasis), and a tech/AI background consistent with the Haidian/tech-park orientation. Candidates B and C are based in Shanghai and Chengdu respectively, making the Beijing-specific policy and location analysis irrelevant to their profiles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29528,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8821,
+    "output_tokens": 176,
+    "total_tokens": 8997,
+    "api_response_id": "c7b3a815-64b2-4164-bbc3-04c9dafe79b2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

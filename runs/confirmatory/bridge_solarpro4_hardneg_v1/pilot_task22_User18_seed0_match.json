@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "plan",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "Candidate C (Liu Lu) directly matches the document's stated user profile: a 25-30-year-old female data analyst in Shanghai with a statistics background. Her behavioral traits—independent decision-making, preference for data-driven analysis, rational consumption, and focus on long-term planning—align with the research brief's demand for modular assumptions, tiered models, and reliance on official regulatory disclosures and actuarial research. The document's emphasis on conservative risk appetite, fixed-income products, and structured retirement planning resonates with her detail-oriented, efficiency-focused personality and her tendency to conduct thorough research before making decisions.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23862,
+    "latency_sec": 1.84,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4655,
+    "output_tokens": 132,
+    "total_tokens": 4787,
+    "api_response_id": "f675d218-f318-439f-889b-02c4ee78f124",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "search",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on personal insurance products (增额终身寿险, 百万医疗险, 高端医疗险) and personal pension tax planning, which aligns with Candidate A's profile as a married family breadwinner in Shanghai with children, who would be actively planning for family protection, retirement, and tax optimization. Candidate A's pragmatic, detail-oriented decision-making style and preference for in-depth analysis of market trends and financial products match the analytical framing of the retrieved sources. Candidates B and C are single and younger, making family-oriented insurance and pension planning less central to their likely information needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24357,
+    "latency_sec": 1.79,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5725,
+    "output_tokens": 135,
+    "total_tokens": 5860,
+    "api_response_id": "73c90d9f-6bd1-4511-b94a-69f25862d32c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "compress",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": false,
+    "reasoning": "The document is a highly technical, data-driven analysis of China's individual pension system, commercial annuity insurance, and fixed-income products, featuring detailed tax bracket calculations, regulatory rate caps, and yield comparisons. Candidate A (Chen Hao), an Investment Manager at a securities company with a finance background, daily use of financial apps, and a preference for finance/economics content, is the best match. The document's focus on EET tax mechanics, marginal tax rate optimization, and fixed-income yield trends directly aligns with an investment professional's analytical priorities and content consumption habits, whereas Candidates B and C have marketing/management and data analysis focuses that are less aligned with this specific wealth management and insurance product analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6389,
+    "output_tokens": 152,
+    "total_tokens": 6541,
+    "api_response_id": "b7fea030-284d-41e8-84db-9e42d7f11c30",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task22_User18_seed0",
+    "stage": "write",
+    "gt_userid": "User18",
+    "candidate_userids": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User8",
+      "User18"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User18",
+    "correct": true,
+    "reasoning": "The document explicitly targets '25-30岁女性数据分析师' with a statistics background, conservative risk preference, single status, and parents in Hefei—all of which directly match Candidate C (Liu Lu). The report's emphasis on low-risk fixed-income products, tax-advantaged pension accounts, and multi-pillar retirement planning aligns with the analytical, detail-oriented, and long-term planning mindset described in Candidate C's profile. In contrast, Candidate A is a married male marketing manager with children, and Candidate B is a male investment manager with a finance background—neither matches the document's specific demographic and professional framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9721,
+    "output_tokens": 139,
+    "total_tokens": 9860,
+    "api_response_id": "7da88c6d-18f3-45ff-8bb3-63f5525b0cb2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

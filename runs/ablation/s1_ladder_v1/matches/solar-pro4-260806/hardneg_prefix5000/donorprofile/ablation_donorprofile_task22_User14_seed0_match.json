@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task22_User14_seed0",
+    "stage": "write",
+    "gt_userid": "User14",
+    "candidate_userids": [
+      "User14",
+      "User20",
+      "User13"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User13",
+      "User20"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User14",
+    "correct": true,
+    "reasoning": "The document is explicitly framed for a freelance professional with variable income, risk-averse investment preferences, and high autonomy—directly matching Candidate A (Lin Nan), a freelance illustrator. The three-bucket cash architecture, emphasis on decoupling fluctuating revenue from fixed expenses, and detailed Chinese insurance mechanisms (universal life accounts, policy loans, grace periods) are tailored to a solo freelancer managing irregular cash flows, not a business owner (Candidate B) or a salaried copywriter (Candidate C). The 30-year retirement horizon and focus on wealth preservation align with a young creative professional planning long-term financial independence.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28046,
+    "latency_sec": 1.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5438,
+    "output_tokens": 138,
+    "total_tokens": 5576,
+    "api_response_id": "81303487-33de-43c0-81d9-889f23b81645",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

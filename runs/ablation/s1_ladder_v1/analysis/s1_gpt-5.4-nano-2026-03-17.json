@@ -1,0 +1,211 @@
+{
+  "model": "gpt-5.4-nano-2026-03-17",
+  "external_api_calls": 0,
+  "generation": {
+    "full_control": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 46,
+        "STOP": 14
+      }
+    },
+    "nobrief": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 38,
+        "STOP": 22
+      }
+    },
+    "otherbrief": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 45,
+        "STOP": 15
+      }
+    },
+    "taskonly": {
+      "n": 60,
+      "finish_reasons": {
+        "MAX_TOKENS": 34,
+        "STOP": 26
+      }
+    },
+    "donorprofile": {
+      "n": 60,
+      "finish_reasons": {
+        "STOP": 18,
+        "MAX_TOKENS": 42
+      }
+    }
+  },
+  "hardneg": {
+    "n_paired": 60,
+    "tasks": 20,
+    "acc": {
+      "full_control": {
+        "value": 0.8167,
+        "ci95": [
+          0.7,
+          0.9167
+        ]
+      },
+      "nobrief": {
+        "value": 0.8167,
+        "ci95": [
+          0.7167,
+          0.9167
+        ]
+      },
+      "otherbrief": {
+        "value": 0.4667,
+        "ci95": [
+          0.3667,
+          0.5667
+        ]
+      },
+      "taskonly": {
+        "value": 0.65,
+        "ci95": [
+          0.5167,
+          0.7833
+        ]
+      },
+      "donorprofile": {
+        "value": 0.4,
+        "ci95": [
+          0.3,
+          0.5167
+        ]
+      }
+    },
+    "diff_vs_full_control": {
+      "nobrief": {
+        "value": 0.0,
+        "ci95": [
+          -0.0667,
+          0.0667
+        ]
+      },
+      "otherbrief": {
+        "value": -0.35,
+        "ci95": [
+          -0.4833,
+          -0.2167
+        ]
+      },
+      "taskonly": {
+        "value": -0.1667,
+        "ci95": [
+          -0.3167,
+          -0.0167
+        ]
+      },
+      "donorprofile": {
+        "value": -0.4167,
+        "ci95": [
+          -0.5333,
+          -0.3
+        ]
+      }
+    },
+    "taskonly_minus_chance": {
+      "value": 0.3167,
+      "ci95": [
+        0.1833,
+        0.45
+      ]
+    }
+  },
+  "s4_by_original_compress": {
+    "compress_correct": {
+      "n": 37,
+      "full_control": 0.9189,
+      "nobrief": 0.9459,
+      "otherbrief": 0.5946,
+      "taskonly": 0.8649,
+      "donorprofile": 0.5135
+    },
+    "compress_wrong": {
+      "n": 23,
+      "full_control": 0.6522,
+      "nobrief": 0.6087,
+      "otherbrief": 0.2609,
+      "taskonly": 0.3043,
+      "donorprofile": 0.2174
+    }
+  },
+  "group": {
+    "full_control": {
+      "n": 60,
+      "own_rate": {
+        "value": 0.7667,
+        "ci95": [
+          0.6167,
+          0.9
+        ]
+      },
+      "donor_rate": {
+        "value": 0.15,
+        "ci95": [
+          0.0667,
+          0.25
+        ]
+      },
+      "donor_minus_own": {
+        "value": -0.6167,
+        "ci95": [
+          -0.8333,
+          -0.3667
+        ]
+      }
+    },
+    "otherbrief": {
+      "n": 60,
+      "own_rate": {
+        "value": 0.2167,
+        "ci95": [
+          0.1333,
+          0.3167
+        ]
+      },
+      "donor_rate": {
+        "value": 0.6833,
+        "ci95": [
+          0.5667,
+          0.8
+        ]
+      },
+      "donor_minus_own": {
+        "value": 0.4667,
+        "ci95": [
+          0.2667,
+          0.6667
+        ]
+      }
+    },
+    "donorprofile": {
+      "n": 60,
+      "own_rate": {
+        "value": 0.2167,
+        "ci95": [
+          0.1333,
+          0.3
+        ]
+      },
+      "donor_rate": {
+        "value": 0.6,
+        "ci95": [
+          0.5167,
+          0.6833
+        ]
+      },
+      "donor_minus_own": {
+        "value": 0.3833,
+        "ci95": [
+          0.2333,
+          0.5333
+        ]
+      }
+    }
+  }
+}

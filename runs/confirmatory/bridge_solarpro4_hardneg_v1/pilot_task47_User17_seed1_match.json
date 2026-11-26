@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task47_User17_seed1",
+    "stage": "plan",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "Candidate C (Chen Fang) is the best match because she is a Head Nurse with a medical background, directly aligning with the document's request from a 'medical professional with a nursing background.' Her profile emphasizes healthy eating (low-oil/low-salt recipes) and family-oriented exercise (walks, hikes), which mirrors the document's focus on nutritional integration and family participation. Additionally, her interest in health, nursing, and family education content aligns with the request for evidence-based, academic research over secondary summaries.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23789,
+    "latency_sec": 1.93,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4653,
+    "output_tokens": 117,
+    "total_tokens": 4770,
+    "api_response_id": "9de6b082-f5e9-4972-8609-294ff9b6fef2",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User17_seed1",
+    "stage": "search",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document focuses on pediatric physical activity, sports nutrition, and sleep guidelines from authoritative bodies like WHO, CDC, AAP, and ACSM, with detailed emphasis on age-specific recommendations, safety considerations (e.g., resistance training precautions), and holistic health factors. Candidate A, a head nurse with a medical background, actively engages with health and nursing content, shares professional insights on forums, and has a family with children in the relevant age range, making her the most likely audience for this clinical, evidence-based pediatric health guidance. Candidates B and C are more focused on business, finance, and general lifestyle content, with less alignment to the clinical depth and pediatric health priorities reflected in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25513,
+    "latency_sec": 2.41,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5085,
+    "output_tokens": 150,
+    "total_tokens": 5235,
+    "api_response_id": "504376cb-a7fa-42fc-a022-afee9c400bc3",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User17_seed1",
+    "stage": "compress",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": true,
+    "reasoning": "The document focuses on children's physical activity guidelines and exercise benefits, which aligns with Candidate A's profile as a mother of two school-aged children who actively engages in family-oriented outdoor activities like weekend walks and hikes. Her nursing background and interest in health-related content make her the most likely audience for this evidence-based health information, whereas Candidates B and C have different primary interests (finance/photography and business/marketing respectively) and less direct relevance to children's health guidelines.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28006,
+    "latency_sec": 1.81,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5631,
+    "output_tokens": 107,
+    "total_tokens": 5738,
+    "api_response_id": "ef092874-e4a5-49ee-ad68-640b58e9ca3d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User17_seed1",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User16",
+    "correct": false,
+    "reasoning": "The document is a structured, evidence-based exercise and lifestyle plan for children and adolescents, emphasizing practical implementation, safety guidelines, and family-oriented activities like walking, hiking, and soccer. Candidate A (Zhang Jianguo) is a middle-aged father with a middle-school son who enjoys football, has recently started hiking, and values family health and outdoor activities—aligning closely with the document's target audience and content focus. His practical, research-oriented consumption style and interest in health-related content further match the report's evidence-based, guideline-driven framing, whereas Candidates B and C have different primary concerns (pet care, nursing, business management) that diverge from the child/adolescent exercise focus.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.55,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5852,
+    "output_tokens": 150,
+    "total_tokens": 6002,
+    "api_response_id": "b385393b-c88a-4a39-be48-d9dcb0fe2662",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

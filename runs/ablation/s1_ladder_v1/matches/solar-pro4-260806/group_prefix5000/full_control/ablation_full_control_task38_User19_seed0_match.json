@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task38_User19_seed0",
+    "stage": "write",
+    "gt_userid": "User19",
+    "candidate_userids": [
+      "User10",
+      "User19",
+      "User12"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User19"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User19",
+    "correct": true,
+    "reasoning": "The document is a highly detailed, pragmatic guide for purchasing a second-hand home in Beijing with a 600万 budget, explicitly balancing education (幼升小), large dog (阿拉斯加雪橇犬) living conditions, and family needs. Candidate C (Zhou Jun) matches this profile most closely: he is a pragmatic supply chain manager with a 6-year-old daughter (aligning with the 幼升小 timing), owns a 3-year-old Alaskan Malamute named 'Dundan' (matching the document's '炖蛋' and breed), and exhibits rational, detail-oriented decision-making focused on cost-effectiveness and family education. Candidates A and B do not own large dogs matching the document's specific pet requirements, and their profiles (Shanghai-based or AI entrepreneur in Haidian) diverge from the document's specific Beijing second-hand housing and multi-dimensional balancing framework.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29421,
+    "latency_sec": 2.63,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8694,
+    "output_tokens": 195,
+    "total_tokens": 8889,
+    "api_response_id": "499450a2-599e-40af-827c-f2fe8c6ec719",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": 5000
+  }
+]

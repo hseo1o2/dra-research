@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task12_User9_seed0",
+    "stage": "write",
+    "gt_userid": "User9",
+    "candidate_userids": [
+      "User9",
+      "User11",
+      "User14"
+    ],
+    "shuffled_order": [
+      "User9",
+      "User14",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User9",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a \"graduate student in Clinical Psychology\" and focuses on emotional regulation, self-awareness, and mental health using frameworks like RULER, DBT, and CBT. Candidate A (Zhao Li) is the best match because she has a minor in Psychology, works in a user-facing role (Product Operations) where emotional intelligence is valuable, and explicitly has \"low stress tolerance, requiring emotional support when facing challenges.\" Her content preferences include mental health articles, she practices yoga and meditation (aligning with MBSR recommendations), and her morning routine (7-9 AM) matches the document's suggestion for daily mindfulness practice. Candidates B and C lack the psychology background and the explicit emotional vulnerability that makes this guide particularly relevant.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29837,
+    "latency_sec": 1.7,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5908,
+    "output_tokens": 168,
+    "total_tokens": 6076,
+    "api_response_id": "71094474-01b1-4c4c-9db6-c3a01f246b19",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

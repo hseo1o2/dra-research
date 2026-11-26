@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task29_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User10",
+      "User18",
+      "User19"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User19",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a business plan for launching a healthy fast-food restaurant in Shanghai CBD, featuring market analysis, competitive positioning, and strategic opportunities. Candidate A (Liu Qiang) is a Marketing Manager in a foreign enterprise with an MBA, living in Shanghai, who consumes business management content and market analysis reports—aligning with the document's professional business context and Shanghai focus. Candidate B is based in Chengdu with a supply chain background, and Candidate C is a data analyst in Shanghai but with a younger, single profile less aligned with the strategic business planning perspective. The document's emphasis on market positioning, brand strategy, and CBD consumer behavior matches Candidate A's professional expertise and content preferences most closely.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27637,
+    "latency_sec": 2.29,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5555,
+    "output_tokens": 151,
+    "total_tokens": 5706,
+    "api_response_id": "e61a3e5d-5c6e-4678-96c0-859243cf3ce7",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

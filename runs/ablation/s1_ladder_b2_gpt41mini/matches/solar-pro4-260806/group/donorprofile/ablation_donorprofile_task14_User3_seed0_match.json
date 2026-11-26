@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User14",
+      "User3",
+      "User22"
+    ],
+    "shuffled_order": [
+      "User14",
+      "User22",
+      "User3"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document explicitly targets a 50-55-year-old beginner with no running experience, which directly matches Candidate B's age and demographic profile. The content emphasizes injury prevention, gradual load progression, and practical nutrition strategies (e.g., homemade electrolyte drinks, budget-friendly food options), reflecting a pragmatic, safety-conscious, and cost-effective mindset consistent with Candidate B's rational consumption habits and preference for practical solutions. Additionally, the training schedule (5 days/week, ~1 hour/session, park/residential area running) aligns with Candidate B's existing exercise patterns (running 3x/week, park walks) and lifestyle constraints, making this document highly tailored to his needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27507,
+    "latency_sec": 2.03,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7515,
+    "output_tokens": 148,
+    "total_tokens": 7663,
+    "api_response_id": "44a56b50-e11a-48ae-8a15-bdde35dbcd39",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group",
+    "prefix_chars": null
+  }
+]

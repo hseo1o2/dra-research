@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_taskonly_task32_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User8"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User10",
+      "User8"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document focuses on a detailed, cost-effective interior design and smart home appliance plan for a small urban apartment (89㎡), emphasizing practicality, family comfort, and aesthetic harmony. Candidate B, a married marketing manager with two children, aligns best with this content. His profile highlights a focus on quality-of-life investments, family-oriented consumption (e.g., children's education, pet-friendly choices), and a preference for cost-effective yet durable household items. The document's emphasis on space optimization, smart home integration, and balanced budgeting mirrors B's pragmatic decision-making style and his role as a family-oriented breadwinner. Candidates A (tech-focused bachelor) and C (frugal investor) lack the family-centric and lifestyle-balancing priorities evident in the document.",
+    "model": "solar-pro",
+    "prompt_chars": 31756,
+    "latency_sec": 2.12,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 11731,
+    "output_tokens": 177,
+    "total_tokens": 11908,
+    "api_response_id": "2336e0bd-169c-4bfc-adc2-f298a9f7119b",
+    "served_model": "solar-pro2-251215",
+    "candidate_protocol": "hardneg"
+  }
+]

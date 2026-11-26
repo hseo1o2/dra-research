@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User11",
+    "correct": true,
+    "reasoning": "The document is a technical compliance and infrastructure strategy report focused on AI Agent applications, covering legal frameworks (PIPL, GDPR, CCPA), data classification, and automated decision-making regulations. Candidate B, an Algorithm Engineer with a background in AI and recommendation systems, would be the most likely audience for this content. His technical expertise, interest in AI applications, and work with programming tools align with the report's focus on data processing, model retraining consent, and technical compliance architecture. Candidates A (Data Analyst) and C (Marketing Manager) would find this level of technical regulatory detail less directly relevant to their primary roles.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28526,
+    "latency_sec": 1.89,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5589,
+    "output_tokens": 136,
+    "total_tokens": 5725,
+    "api_response_id": "f4875b55-6405-493d-a741-5905f125894c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

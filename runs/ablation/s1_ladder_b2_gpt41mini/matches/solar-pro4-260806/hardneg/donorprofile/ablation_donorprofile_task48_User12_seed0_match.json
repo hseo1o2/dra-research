@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a detailed, structured 6-month art education plan for children aged 5-8, with specific activities referencing artists like Monet, Kusama, Qi Baishi, Matisse, and Dunhuang Flying Apsaras. It emphasizes family involvement, open-ended questioning, and cultural experiences. Candidate A (Liu Qiang) matches this perfectly: he has an 8-year-old daughter who enjoys painting and dancing, a 5-year-old son interested in building and basketball, a wife who is a primary school teacher, lives in Shanghai with access to cultural resources, and values high-quality educational investments. The document's focus on combining Eastern and Western art, structured planning, and family-centered activities aligns with his pragmatic, detail-oriented, and family-focused profile. Candidates B and C have different family structures (B has only a 5-year-old daughter; C has a middle-school son) and different priorities that don't align as closely with this specific child-focused, culturally rich art education plan.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28723,
+    "latency_sec": 2.35,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7553,
+    "output_tokens": 213,
+    "total_tokens": 7766,
+    "api_response_id": "30b46973-dc18-489f-98d4-f6686e216fb8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

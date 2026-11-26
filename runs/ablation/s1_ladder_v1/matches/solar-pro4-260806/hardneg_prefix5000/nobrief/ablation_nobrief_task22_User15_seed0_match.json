@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task22_User15_seed0",
+    "stage": "write",
+    "gt_userid": "User15",
+    "candidate_userids": [
+      "User15",
+      "User20",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User20",
+      "User18",
+      "User15"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User15",
+    "correct": true,
+    "reasoning": "The document is a detailed retirement security plan specifically designed for a self-employed professional in Beijing with non-local household registration (外地户籍) managed via a Beijing Residence Permit. Candidate C (Qiu Wen) is a freelance writer living in Beijing (Chaoyang District) with a background that aligns with the self-employed/freelance profile, and her location and lifestyle match the Beijing-centric planning. The document's focus on variable income cash flows, flexible employment social security, and long-term retirement planning for a non-local resident in Beijing directly corresponds to Candidate C's situation as a freelancer in Beijing, while Candidates A and B are based in Shanghai and have different occupational profiles (copywriter and data analyst at companies, not self-employed/freelance in Beijing).",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27176,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5548,
+    "output_tokens": 167,
+    "total_tokens": 5715,
+    "api_response_id": "801bbe84-dc1a-47e2-8c1a-8a6d13c07b28",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

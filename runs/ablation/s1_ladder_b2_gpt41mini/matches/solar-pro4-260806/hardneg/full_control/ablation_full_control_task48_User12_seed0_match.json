@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task48_User12_seed0",
+    "stage": "write",
+    "gt_userid": "User12",
+    "candidate_userids": [
+      "User12",
+      "User10",
+      "User16"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User12",
+      "User16"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User12",
+    "correct": true,
+    "reasoning": "The document is a research-based, structured 6-month art education plan for a 5-year-old, explicitly set in a Beijing home environment and integrating multiple disciplines with theoretical frameworks. Candidate B is the only profile that matches all these key signals: he lives in Haidian District, Beijing, with a 5-year-old daughter, and his profile reflects an analytical, research-oriented mindset (Master's in CS, AI entrepreneur, saves technical articles) that aligns with the report's evidence-based framing citing developmental theories and structured curriculum design. Candidates A and C have children of different ages (8 and middle-school) and live in Shanghai and Harbin respectively, making them poor matches for a Beijing-based plan targeting a 5-year-old.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 32527,
+    "latency_sec": 1.94,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6438,
+    "output_tokens": 160,
+    "total_tokens": 6598,
+    "api_response_id": "661d7fcf-2d3c-4bd8-a001-b8d9e366ee12",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

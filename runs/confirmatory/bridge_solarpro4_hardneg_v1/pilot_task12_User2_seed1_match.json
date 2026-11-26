@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "plan",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User7",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document explicitly identifies the user as a graduate student in Clinical Psychology seeking evidence-based self-help resources (CBT, DBT, ACT, mindfulness) for emotional regulation and interpersonal improvement. Candidate A matches this identity exactly, with a background in Clinical Psychology, a morning study/evening reading routine, cost-effective academic resource preferences, and a focus on emotional communication and self-awareness. Candidates B and C have different academic backgrounds (new media/public opinion and computer science) and do not align with the clinical psychology focus, therapeutic framework interests, or the specific self-regulation goals outlined in the brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23219,
+    "latency_sec": 2.09,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4468,
+    "output_tokens": 129,
+    "total_tokens": 4597,
+    "api_response_id": "43837359-1f61-4b31-9e74-fb3d2f39343e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "search",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document focuses on clinical psychology training resources (DBT, ACT, CBT manuals and courses), which directly aligns with Candidate B's identity as a Clinical Psychology graduate student. Her behavioral profile shows active engagement with psychology learning apps, academic resources, and forum discussions, matching the document's emphasis on evidence-based therapy training. The other candidates (new media graduate student, computer science undergraduate) have no relevant background for this clinical psychology content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25419,
+    "latency_sec": 1.57,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5036,
+    "output_tokens": 99,
+    "total_tokens": 5135,
+    "api_response_id": "d778fcb6-b5ff-4ad6-9ee1-9c48623d4c0e",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "compress",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User2",
+      "User7",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is a highly specialized research compilation focused on clinical psychology treatment manuals (DBT, ACT, CBT, Unified Protocol), with detailed attention to authors, publishers, editions, and theoretical/clinical value. This content framing directly aligns with Candidate A, a graduate student in Clinical Psychology who spends ~3 hours daily on psychology learning apps, actively saves psychology research materials, and purchases psychology books. The document's academic depth, emphasis on therapeutic frameworks, and clinical application focus match her graduate-level training and content preferences. Candidates B (new media/public opinion) and C (computer science/AI) have no relevant background or content interests that would explain engagement with this clinical psychology literature.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27967,
+    "latency_sec": 2.28,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5658,
+    "output_tokens": 148,
+    "total_tokens": 5806,
+    "api_response_id": "fb516e4b-1497-4585-8acf-38e06026ce08",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task12_User2_seed1",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User1",
+      "User7",
+      "User2"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a graduate student in Clinical Psychology, focusing on advanced self-awareness, emotional regulation, and interpersonal relationships through clinical literature and therapeutic modalities (DBT, ACT, CBT, MBCT/MBSR, MBT). Candidate C is the only profile that matches this occupation and educational background (master's in Clinical Psychology). Her content preferences (saving psychology articles, watching psychology lectures), behavioral patterns (using psychology learning apps, visiting counseling centers), and personality traits (empathetic, strong communication skills, interested in emotional communication) align closely with the document's clinical and self-development focus. Candidates A and B have backgrounds in computer science and new media/journalism respectively, with no indication of clinical psychology training or the specific therapeutic focus presented in the document.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 2.0,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5863,
+    "output_tokens": 167,
+    "total_tokens": 6030,
+    "api_response_id": "2c626114-0122-46e0-ba3c-10a5532b4f59",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

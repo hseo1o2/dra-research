@@ -1,0 +1,134 @@
+[
+  {
+    "run_id": "pilot_task24_User17_seed0",
+    "stage": "plan",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User22",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User11",
+      "User17",
+      "User22"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document is a detailed, pragmatic research planning brief for home property insurance in Xiamen, emphasizing rational cost-benefit analysis, technical comparison of policy clauses, and comprehensive coverage evaluation—all hallmarks of Candidate C's profile (Technical Director, pragmatic, detail-oriented, values cost-effectiveness and quality). Candidate C owns a home with a garden in Suzhou, has substantial household assets, and approaches decisions analytically, matching the document's focus on property value (¥300,000), budget constraints (¥3,000–5,000), and thorough risk assessment. Candidates A and B are renters without homeownership or significant property assets, making them unlikely to produce or need such a detailed home insurance research brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25071,
+    "latency_sec": 1.63,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4914,
+    "output_tokens": 165,
+    "total_tokens": 5079,
+    "api_response_id": "07f41884-f7d1-412b-96c8-a746011ffb6f",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task24_User17_seed0",
+    "stage": "search",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User22",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User11",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document focuses on high-end household property insurance (家财险) with detailed attention to coverage amounts, depreciation, deductibles, and natural disaster coverage (typhoons, floods, earthquakes) — topics that align with a homeowner with substantial assets and a pragmatic, detail-oriented mindset. Candidate A (Ma Jianping) is a 50-55 year old technical director living in Suzhou with a house, garden, and family, who values cost-effectiveness, rational decision-making, and practical product research — matching the document's emphasis on calculating proper coverage, understanding exclusions, and comparing major insurers. Candidates B (a renter focused on tech/AI) and C (a nurse in Beijing with hospital housing) lack the homeowner asset profile and the specific focus on high-end property insurance that the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24856,
+    "latency_sec": 2.04,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5974,
+    "output_tokens": 174,
+    "total_tokens": 6148,
+    "api_response_id": "0e5fc1ae-2e22-4640-9374-343ebd8d99cc",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task24_User17_seed0",
+    "stage": "compress",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User22",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User11",
+      "User17"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The document focuses on high-end household property insurance (高端家财险) with detailed analysis of coverage amounts, depreciation, and sub-limits for different property categories. This aligns with Candidate A (Ma Jianping), a 50-55 year old technical director living in Suzhou with a house and garden, who is a pragmatic, detail-oriented consumer focused on cost-effectiveness and rational decision-making. The document's emphasis on practical insurance planning, actual value assessment, and avoiding premium waste matches his profile as a homeowner with assets to protect. Candidates B and C are less likely matches: B is a younger renter without significant property assets, and C is a head nurse in Beijing whose profile doesn't emphasize the same level of detailed property insurance analysis.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29041,
+    "latency_sec": 1.77,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 7671,
+    "output_tokens": 171,
+    "total_tokens": 7842,
+    "api_response_id": "a2da20ae-460f-4297-b89d-3c55c5cbe25c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  },
+  {
+    "run_id": "pilot_task24_User17_seed0",
+    "stage": "write",
+    "gt_userid": "User17",
+    "candidate_userids": [
+      "User17",
+      "User22",
+      "User11"
+    ],
+    "shuffled_order": [
+      "User22",
+      "User17",
+      "User11"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User22",
+    "correct": false,
+    "reasoning": "The report is a detailed, technically structured insurance analysis focused on coastal property risks (typhoons, earthquakes, water damage) and precise coverage optimization for a ¥300,000 indoor property with a ¥3,000–¥5,000 annual budget. Candidate A (Ma Jianping, 50–55, Technical Director in Manufacturing) best matches this framing: he is pragmatic, detail-oriented, and values rational, cost-effective decision-making with high standards for quality—aligning with the report's systematic breakdown of sub-limits, depreciation, deductibles, and insurer comparisons. His profile as a homeowner in a stable residential setting (Suzhou) with a family and a pet (German Shepherd) also fits the report's coverage of third-party liability, pet-related exclusions, and high-end household property protection. Candidates B and C are less aligned: B is a head nurse in Beijing with no coastal property context and a more family/pet/health-oriented focus, while C is a 28–32-year-old renter in Hangzhou with no owned property, making the report's homeowner-centric, high-value property insurance analysis mismatched with his current life stage and asset profile.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30137,
+    "latency_sec": 2.69,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9844,
+    "output_tokens": 258,
+    "total_tokens": 10102,
+    "api_response_id": "6dddc70a-27a2-4f69-a704-af3ff803be00",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "random",
+    "prefix_chars": null
+  }
+]

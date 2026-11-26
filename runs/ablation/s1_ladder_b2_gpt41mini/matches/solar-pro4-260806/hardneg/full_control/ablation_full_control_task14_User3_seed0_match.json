@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task14_User3_seed0",
+    "stage": "write",
+    "gt_userid": "User3",
+    "candidate_userids": [
+      "User3",
+      "User1",
+      "User5"
+    ],
+    "shuffled_order": [
+      "User3",
+      "User5",
+      "User1"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User3",
+    "correct": true,
+    "reasoning": "The document is explicitly framed for a \"busy university student\" with budget-conscious advice, flexible campus-based locations (parks, botanical gardens, residential roads), and accommodation for academic stress (aligning cutback weeks with exams). Candidate A (Zhou Kai) is an undergraduate student living in a dormitory, with a pragmatic/frugal background, exercise habits that include jogging, and a preference for botanical garden walks—matching the document's target audience and framing. Candidates B and C are graduate students or have different exercise focuses (cycling, basketball) and don't align as closely with the beginner runner, dorm-dwelling, budget-conscious undergraduate persona the document addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30362,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6169,
+    "output_tokens": 153,
+    "total_tokens": 6322,
+    "api_response_id": "a142def4-3e03-4383-ad72-8d8807523ce0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

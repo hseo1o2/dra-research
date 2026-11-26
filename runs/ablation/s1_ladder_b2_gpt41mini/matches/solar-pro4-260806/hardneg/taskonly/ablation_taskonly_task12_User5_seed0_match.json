@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task12_User5_seed0",
+    "stage": "write",
+    "gt_userid": "User5",
+    "candidate_userids": [
+      "User5",
+      "User4",
+      "User2"
+    ],
+    "shuffled_order": [
+      "User4",
+      "User2",
+      "User5"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": false,
+    "reasoning": "The document is a research-based guide on emotional awareness and regulation that heavily references clinical psychology frameworks (CBT, DBT, MBCT, Gross's Process Model) and recommends academic textbooks, workbooks, and university-level online courses. Candidate B, a graduate student in Clinical Psychology, has the professional background, academic focus, and content preferences (psychology articles, Coursera courses, emotional communication topics) that directly align with this document's depth, terminology, and purpose. Candidates A and C lack the clinical psychology expertise and would be less likely to produce or consume a report of this specialized, research-oriented nature.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31998,
+    "latency_sec": 2.16,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6326,
+    "output_tokens": 135,
+    "total_tokens": 6461,
+    "api_response_id": "fb4055bb-1fc6-47b0-96a3-14df51fdb7fd",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

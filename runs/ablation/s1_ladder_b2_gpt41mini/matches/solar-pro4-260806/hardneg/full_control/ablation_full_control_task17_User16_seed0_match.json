@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task17_User16_seed0",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User22",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User16",
+      "User22"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a multi-generational family beach vacation report specifically designed for departure from Harbin, targeting a 40+ photography and fishing enthusiast, his wife, a middle school son, and an elderly parent with slower mobility. Candidate B (Zhang Jianguo) matches this profile precisely: he is a 40-45 year old male living in Harbin, with a middle school son, parents in his hometown, and hobbies that include photography (recently bought a DSLR) and fishing. The report's emphasis on self-guided travel, cost-effectiveness, detailed itineraries, and accommodations with accessibility features aligns with his preference for practical, family-oriented trips and his recent interest in landscape photography. Candidates A and C are based in Shanghai/Suzhou respectively, have younger children or adult children, and lack the specific Harbin departure point and the combination of photography/fishing interests with a middle school-aged son and elderly parent care needs.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28624,
+    "latency_sec": 2.68,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 8182,
+    "output_tokens": 202,
+    "total_tokens": 8384,
+    "api_response_id": "74df78b4-fffe-4d93-bb11-febdca142daa",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

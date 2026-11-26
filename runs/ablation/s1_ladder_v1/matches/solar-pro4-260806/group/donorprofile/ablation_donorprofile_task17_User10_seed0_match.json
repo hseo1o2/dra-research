@@ -1,0 +1,34 @@
+[
+  {
+    "run_id": "ablation_donorprofile_task17_User10_seed0",
+    "stage": "write",
+    "gt_userid": "User10",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User16",
+      "User17",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": true,
+    "reasoning": "The document is a detailed, customized multi-generational family vacation plan for a 7-day/6-night island trip in July, specifically addressing an 8-year-old girl and a 5-year-old boy, with emphasis on elder care, child-friendly activities, health-conscious dining, and seamless logistics. Candidate C (Liu Qiang) is the only profile that matches these family demographics (married with an 8-year-old daughter and 5-year-old son), and his profile reflects a pragmatic, detail-oriented decision-making style, preference for high-quality accommodations and self-guided planning, and focus on family bonding during school holidays—all of which align with the report's structured, customized, and quality-focused framing. Candidates A and B do not match the child ages or the specific multi-generational travel scenario described.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.26,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9720,
+    "output_tokens": 173,
+    "total_tokens": 9893,
+    "api_response_id": "6c6a320f-72f7-48b5-9126-8bf497b5e029",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "group"
+  }
+]

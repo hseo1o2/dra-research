@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_nobrief_task9_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for an Investment Manager at a Shanghai securities firm transitioning to an AI Product Manager role, which directly matches Candidate C's occupation and location. The report's emphasis on financial modeling, equity research, CSRC regulations, and ROI assessment aligns with Candidate C's finance background, data-driven decision-making style, and content preferences for financial analysis and market data. Candidate A is a marketing manager and Candidate B is a data analyst—neither matches the specific securities firm investment management context that the document is built around.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 27141,
+    "latency_sec": 1.87,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5192,
+    "output_tokens": 117,
+    "total_tokens": 5309,
+    "api_response_id": "ff2b4c3b-5faa-4d83-b05a-6881c5d208bb",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": 5000
+  }
+]

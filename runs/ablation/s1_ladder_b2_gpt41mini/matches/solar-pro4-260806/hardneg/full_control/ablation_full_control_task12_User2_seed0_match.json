@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_full_control_task12_User2_seed0",
+    "stage": "write",
+    "gt_userid": "User2",
+    "candidate_userids": [
+      "User2",
+      "User1",
+      "User7"
+    ],
+    "shuffled_order": [
+      "User7",
+      "User2",
+      "User1"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User2",
+    "correct": true,
+    "reasoning": "The document is explicitly tailored for a \"22-25 Year-Old Master's Student in Clinical Psychology\" and focuses on therapeutic modalities (CBT, DBT, ACT, MBSR, EFT) for self-awareness and emotional regulation. Candidate B is the only profile matching this identity exactly—a female graduate student in Clinical Psychology aged 22-25, with behavioral traits like saving psychology articles, using Coursera for learning, and an interest in emotional communication. The document's clinical depth and self-improvement focus align perfectly with her academic background and content preferences, whereas Candidates A (new media) and C (computer science undergraduate) lack the relevant clinical psychology context.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 29969,
+    "latency_sec": 2.21,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6150,
+    "output_tokens": 154,
+    "total_tokens": 6304,
+    "api_response_id": "980ef2d0-c477-4fed-93f4-f3b48ec60cab",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

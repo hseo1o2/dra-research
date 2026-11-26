@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "plan",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User10",
+      "User16"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "Candidate C (Zhang Jianguo) is the best match because his profile explicitly includes a middle-school-aged son who is outgoing, performs moderately in academics, and enjoys football and video games—directly mirroring the child described in the research brief. His family owns a golden retriever (Wangcai), aligning with the brief's mention of neighborhood walks with a family dog, and his exercise preferences (walking, jogging, hiking, cycling) and interest in health-related content reflect the evidence-based, family-oriented, and practical framing of the document. In contrast, Candidate A has older children and focuses on square dancing and pet cats, while Candidate B has younger children (8 and 5) and focuses on golf and yoga, making neither a strong fit for a plan targeting a 12-15-year-old boy's soccer and gaming interests.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 24003,
+    "latency_sec": 2.31,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4702,
+    "output_tokens": 181,
+    "total_tokens": 4883,
+    "api_response_id": "63229393-1f2b-4fb3-9105-4cda290550e0",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "search",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": false,
+    "reasoning": "The document focuses on youth physical activity guidelines, resistance training safety, and sports nutrition for adolescents—topics that align with a health-conscious parent or caregiver concerned about children's development. Candidate A (Chen Fang) is a head nurse with medical training, a mother of two (one in high school), and actively engages with health, family education, and wellness content. Her professional background and parental role make her the most likely audience for evidence-based guidance on youth exercise and nutrition, whereas Candidates B and C have less direct relevance to pediatric health guidelines.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25513,
+    "latency_sec": 1.58,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5141,
+    "output_tokens": 121,
+    "total_tokens": 5262,
+    "api_response_id": "12af8468-0f42-43e4-91d7-6289a61502f8",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "compress",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User17",
+    "correct": false,
+    "reasoning": "The document focuses on evidence-based physical activity guidelines for adolescents aged 12–15, emphasizing health benefits, safety, and developmental considerations—content that aligns closely with Candidate A's profile as a head nurse with a medical background who actively engages with health-related content, saves health articles, and has children in high school and college (fitting the 12–15 age range). The clinical, research-oriented framing (citing WHO, AAP, ACSM, NSCA) and focus on pediatric health and safety reflect a healthcare professional's perspective, whereas Candidates B and C are more oriented toward finance, management, and lifestyle content rather than clinical youth health guidelines.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28006,
+    "latency_sec": 1.75,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5676,
+    "output_tokens": 153,
+    "total_tokens": 5829,
+    "api_response_id": "8de390db-ab68-4082-8c65-7ebec3b5e26b",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task47_User16_seed1",
+    "stage": "write",
+    "gt_userid": "User16",
+    "candidate_userids": [
+      "User16",
+      "User10",
+      "User17"
+    ],
+    "shuffled_order": [
+      "User17",
+      "User16",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User16",
+    "correct": true,
+    "reasoning": "The document is a comprehensive, evidence-based guide for parents of 12–15-year-olds, emphasizing structured weekly schedules, family-integrated weekend activities, and gamification strategies to balance a child's interest in football and video games. Candidate B (Zhang Jianguo) is the best match because he has a middle-school son who enjoys football and video games, owns a dog (aligning with the document's 'community dog-walking' and family activity suggestions), and his profile reflects a rational, planning-oriented decision-making style consistent with the report's detailed scheduling and nutritional guidance. The other candidates either have children outside the target age range (A's children are in high school/college; C's are 8 and 5) or lack the specific child interest profile that the document directly addresses.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30008,
+    "latency_sec": 2.45,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 9584,
+    "output_tokens": 174,
+    "total_tokens": 9758,
+    "api_response_id": "b21e14a8-6090-4b52-b95e-47b1a072b87a",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]

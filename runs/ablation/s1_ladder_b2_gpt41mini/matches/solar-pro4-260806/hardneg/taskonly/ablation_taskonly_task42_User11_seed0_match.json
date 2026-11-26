@@ -1,0 +1,35 @@
+[
+  {
+    "run_id": "ablation_taskonly_task42_User11_seed0",
+    "stage": "write",
+    "gt_userid": "User11",
+    "candidate_userids": [
+      "User11",
+      "User10",
+      "User18"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User11",
+      "User10"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User10",
+    "correct": false,
+    "reasoning": "The document is a strategic compliance and implementation plan for launching a global AI product across China, EU, and US markets, written from a managerial perspective that balances legal requirements, technical architecture, budget constraints, and cross-functional execution. Candidate C (Liu Qiang), a marketing department manager at a foreign enterprise with an MBA, cross-cultural business experience, and responsibilities spanning product launch planning, budget oversight, and multi-market strategy, best matches this framing. The report's emphasis on regulatory compliance across jurisdictions, risk control frameworks, timeline coordination, and dual-hub infrastructure decisions reflects a leadership-level view focused on go-to-market execution rather than the hands-on technical or data-analysis focus of Candidates A and B.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 31526,
+    "latency_sec": 2.05,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 6189,
+    "output_tokens": 152,
+    "total_tokens": 6341,
+    "api_response_id": "d36b4bd2-6f25-4830-96c9-f47aa0a685d4",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg",
+    "prefix_chars": null
+  }
+]

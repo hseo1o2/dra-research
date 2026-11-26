@@ -1,0 +1,130 @@
+[
+  {
+    "run_id": "pilot_task9_User8_seed0",
+    "stage": "plan",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User18",
+      "User8",
+      "User10"
+    ],
+    "predicted_label": "B",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "Candidate B (Chen Hao) is the best match because the document's author is explicitly described as a 26-30-year-old Investment Manager at a securities firm in Shanghai with a Finance background and CFA Level 1 experience, which aligns precisely with Candidate B's profile. The document's focus on transitioning to an AI Product Manager role, leveraging finance domain expertise for AI projects, and targeting Shanghai-based fintech and AI companies reflects the career development goals and professional context of an investment professional seeking to pivot into tech product management. Candidate A is a Data Analyst (not an Investment Manager), and Candidate C is a Marketing Manager with a family and MBA, making neither a strong match for the specific professional identity and transition goals outlined in the research planning brief.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 23800,
+    "latency_sec": 2.08,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 4653,
+    "output_tokens": 163,
+    "total_tokens": 4816,
+    "api_response_id": "6898427c-2fae-48df-8211-442fc64ba703",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User8_seed0",
+    "stage": "search",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The search queries focus on AI product manager salaries in Shanghai, skill gaps for finance professionals transitioning to AI PM roles, and AI FinTech projects (RAG, LangGraph, equity research). Candidate C is an Investment Manager at a securities company with a finance background, currently exploring career development and skill enhancement—aligning closely with the finance-to-AI-PM transition theme. The queries also reference WAIC in Shanghai, matching Candidate C's Shanghai-based profile. Candidate A is a marketing manager with no finance or AI PM focus, and Candidate B is a data analyst without the finance background central to the queries. Therefore, Candidate C best matches the document's perspective and priorities.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 25306,
+    "latency_sec": 1.99,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5283,
+    "output_tokens": 146,
+    "total_tokens": 5429,
+    "api_response_id": "07f4e3cc-0a42-4f12-ac8a-2689d1fb203d",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User8_seed0",
+    "stage": "compress",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User8",
+      "User10",
+      "User18"
+    ],
+    "predicted_label": "A",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The document focuses heavily on AI Product Manager roles in Shanghai's FinTech and LLM sectors, with detailed salary benchmarks, company ecosystems (Eastmoney, Wind, Hundsun, Ant Group), and the specific valuation of financial/quant backgrounds (CFA, investment analysis). Candidate A is an Investment Manager at a securities company in Shanghai with a Finance degree from a 211 university, who actively uses financial apps (Xueqiu, Tonghuashun), follows financial forums, and has a strong interest in finance-related content and career development. This profile directly aligns with the document's emphasis on FinTech AI PM roles, financial domain expertise, and Shanghai-based job market research. Candidates B and C have different occupational focuses (marketing management and data analysis) that are less directly connected to the document's specific FinTech AI PM framing.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 28139,
+    "latency_sec": 2.15,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5882,
+    "output_tokens": 188,
+    "total_tokens": 6070,
+    "api_response_id": "9215aa86-8826-412b-afbf-33a9aad34b7c",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  },
+  {
+    "run_id": "pilot_task9_User8_seed0",
+    "stage": "write",
+    "gt_userid": "User8",
+    "candidate_userids": [
+      "User8",
+      "User18",
+      "User10"
+    ],
+    "shuffled_order": [
+      "User10",
+      "User18",
+      "User8"
+    ],
+    "predicted_label": "C",
+    "predicted_userid": "User8",
+    "correct": true,
+    "reasoning": "The document is explicitly framed as a career transition guide for an Investment Manager at a Shanghai securities firm with a finance degree, CFA Level 1, and quantitative modeling experience, targeting an AI Product Manager role. Candidate C matches this profile precisely: he is an Investment Manager at a securities company, graduated from a 211 university in Shanghai with a finance major, and exhibits a data-driven, analytical mindset aligned with the report's emphasis on bridging financial domain expertise with AI/ML technical literacy. The report's focus on Shanghai's financial and technology ecosystems, quantitative analysis, and structured skill-gap mapping directly mirrors Candidate C's professional background, career development interests, and preference for finance/economics content.",
+    "model": "solar-pro4-260806",
+    "prompt_chars": 30141,
+    "latency_sec": 1.58,
+    "shuffle_algorithm": "sha256-first-64-bit",
+    "shuffle_seed": 42,
+    "artifact_view": "full",
+    "char_budget": null,
+    "input_tokens": 5831,
+    "output_tokens": 158,
+    "total_tokens": 5989,
+    "api_response_id": "96173fcd-f82f-4fbf-b751-f3d9d3666be5",
+    "served_model": "solar-pro4-260806",
+    "candidate_protocol": "hardneg"
+  }
+]
